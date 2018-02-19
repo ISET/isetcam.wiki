@@ -1,19 +1,18 @@
-The Image Systems Engineering Toolbox for Cameras (**ISETCAM**) code was initially developed by [Imageval](https://imageval.com).  The purpose of the commercial software was to support our colleagues in industry to design and evaluate imaging systems including cameras and displays. 
+The Image Systems Engineering Toolbox for Cameras (**ISETCAM**) is a Matlab toolbox that was initially developed by [Imageval](https://imageval.com).  The commercial software supported our colleagues in industry as they designed and evaluated imaging systems.  The notion of Image Systems includes the a pipeline from scene spectral radiance, through the optics to spectral irradiance at the sensor, sensor geometric and electrical properties, the image processing pipeline, and displays.
 
-Over the years, we shared the software (freely) with many academic colleagues including all of the students who took our Stanford course in Image Systems Engineering. as well as labs around the world. Our colleagues are using the software in innovative ways, integrating ISETCAM with quantitative computer graphics (PBRT), AR/VR design, machine learning applications for rendering (L3) and automotive sensor design. There is a growing number of extensions, and we believe that keeping ISET commercial would slow progress. 
+The software was sold through Imageval, but we shared the software (freely) with many academic colleagues including all of the students who took our Stanford course in Image Systems Engineering and academic labs around the world. At this point in time our colleagues are using the software in innovative ways, integrating ISETCAM with quantitative computer graphics (PBRT), AR/VR design, machine learning applications for rendering (L3) and automotive sensor design. 
 
-This view was reinforced by our experience with the [ISETBIO project](https://github.com/isetbio/isetbio/wiki), an effort to model the biology of the human visual system. A large section of the ISETCAM code was provided to help that project get started, and our colleagues have really made great strides.  
+As the number of extensions increases, we believe that keeping ISET commercial would slow progress.  This view was reinforced by our experience with the [ISETBIO project](https://github.com/isetbio/isetbio/wiki), an effort to model the biology of the human visual system. A section of the ISETCAM code was provided to help that project get started, and our colleagues have made great strides.  If they had to wait for us, their progress would have been slowed.  
 
-We hope to replicate that experience here. The ISETCAM project includes the portion of the original Imageval code that pertains to sensor and display models. We hope that this repository will support engineering reproducibility, help new people entering the field, and benefit both us and others.
+By providing this ISETCAM repository, which includes the Imageval code that pertains to sensor and display models, we hope to support engineering reproducibility, provide educational tools for people entering the field, and speed progress in the exciting field of image systems engineering.
 
 Brian Wandell and Joyce Farrell
 
-## What is ISET
+## ISET
 
 ## Examples
 
-## References
-How to cite us.
+## Citing
 
 
 
