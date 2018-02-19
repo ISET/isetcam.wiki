@@ -6,6 +6,8 @@ This view was reinforced by our experience with the [ISETBIO project](https://gi
 
 We hope to replicate that experience here. The ISETCAM project includes the portion of the original Imageval code that pertains to sensor and display models. We hope that this repository will support engineering reproducibility, help new people entering the field, and benefit both us and others.
 
+Brian Wandell and Joyce Farrell
+
 ## What is ISET
 
 ## Examples
