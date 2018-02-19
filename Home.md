@@ -1,4 +1,4 @@
-The Image Systems Engineering Toolbox for Camera (**ISETCAM**) code was initially developed by [Imageval](https://imageval.com).  The purpose of the commercial software was to support our colleagues in industry to design and evaluate imaging systems including cameras and displays. 
+The Image Systems Engineering Toolbox for Cameras (**ISETCAM**) code was initially developed by [Imageval](https://imageval.com).  The purpose of the commercial software was to support our colleagues in industry to design and evaluate imaging systems including cameras and displays. 
 
 Over the years, we shared the software (freely) with many academic colleagues including all of the students who took our Stanford course in Image Systems Engineering. as well as labs around the world. Our colleagues are using the software in innovative ways, integrating ISETCAM with quantitative computer graphics (PBRT), AR/VR design, machine learning applications for rendering (L3) and automotive sensor design. There is a growing number of extensions, and we believe that keeping ISET commercial would slow progress. 
 
