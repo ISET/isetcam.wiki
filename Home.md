@@ -12,12 +12,13 @@ By providing this ISETCAM repository, which includes the Imageval code that pert
 
 Brian Wandell and Joyce Farrell
 
-## ISET
+## How to cite this work
 
-## Examples
+If you use this toolbox in your published work, please cite this repository and at least one of the articles below.  We list them in order of preference:
 
-## Citing
+* A simulation tool for evaluating digital camera image quality.  J. E. Farrell, F. Xiao, P. Catrysse, B. Wandell (2004). Proc. SPIE vol. 5294, p. 124-131, Image Quality and System Performance, Miyake and Rasmussen (Eds). January 2004
 
+* Image Systems Simulation (2015). J.E. Farrell and B.A. Wandell Handbook of Digital Imaging (Edited by Kriss). Chapter 8. ISBN: 978-0-470-51059-9
 
-
+* Digital camera simulation . J. E. Farrell, P. B. Catrysse, B.A. Wandell (2012). Applied Optics Vol. 51 , Iss. 4, pp. A80–A90
 
