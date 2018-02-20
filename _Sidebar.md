@@ -6,6 +6,6 @@
 * [Image processing](image-processing)
 
 ***
-* [Related work](Related-work)
+* [Related work](Related-published-work)
 
 
