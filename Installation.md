@@ -1,15 +1,23 @@
-The ISETCAM repository itself contains many fundamental image systems routines for simulation.  If you are here, you probably know that you can download the repository using 
+Download from [the ISETCAM github repository](https://github.com/imageval/isetcam). 
+Add the toolbox to your Matlab path.
 
-    git clone https://github.com/imageval/isetcam.git
+ISETCAM uses methods from the following Matlab toolboxes
 
-There are several other github repositories that work closely with ISETBIO and ISETCAM.  None are required to run ISETCAM, but if you would like to verify your installation, take advantage of data sets that we maintain online, create 3D computer graphics images as inputs, or print and run various examples, then these toolboxes are for you.
+* [Statistics and Machine Learning Toolbox](https://www.mathworks.com/products/statistics/)
+* [Image Processing Toolbox](http://www.mathworks.com/products/image/)
+* [Signal Processing Toolbox](http://www.mathworks.com/products/signal/)
 
-### Validation (UnitTestToolbox)
+## Installation options
 
-### Online data set (RemoteDataToolbox and JSONio)
+Using _git clone_ to download the repository on your machine is a simple way to install the toolbox and stay up-to-date. You can use _git pull_ the repository to stay up-to-date as we fix bugs and add new computations. If you find errors we should fix, or you wish to add a new function, you can make a git pull request.
 
-### 3D images (pbrt2ISET)
+Downloading a zipped copy of the distribution (see Download ZIP button on gitHub page) is a second way to obtain the code. This approach makes it harder to stay coordinated as the code evolves. 
 
-### Examples
+If you are comfortable with git, and you want to develop extensively, you might fork the repository.  You can still pull from our repository to stay in sync with our developing code, and when you have suggestions about changes you can submit pull requests.
 
-Testing the installation described here.
+## Related toolboxes
+
+* [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2ISET/wiki).  Needed to render and calculate with three dimensional scenes.  This toolbox requires that you install [docker](https://github.com/RenderToolbox/pbrt2ISET/wiki/Installation). 
+* [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox). Needed to access data stored on a Cloud (AWS) storage.
+* [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox). Needed to run the validation code, which downloads validation data from the Cloud site.
+* [ExampleTestToolbox](https://github.com/isetbio/ExampleTestToolbox).  Prints or runs examples embedded in the code
