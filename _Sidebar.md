@@ -7,6 +7,6 @@
 
 ***
 * [Related work](Related-published-work)
-* [License](License--in-English)
+* [License explanation](License)
 
 
