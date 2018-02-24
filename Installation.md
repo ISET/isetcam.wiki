@@ -19,7 +19,7 @@ If you are comfortable with git, and you want to develop extensively, you might 
 
 ## Related toolboxes
 
-* [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2ISET/wiki).  Needed to render and calculate with three dimensional scenes.  This toolbox requires that you install [docker](https://github.com/RenderToolbox/pbrt2ISET/wiki/Installation). 
-* [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki). Needed to access data stored on a Cloud (AWS) storage.
+* [pbrt2ISET toolbox](https://github.com/RenderToolbox/pbrt2ISET/wiki).  Used to create 3D scenes.  This toolbox requires that you install [docker](https://github.com/RenderToolbox/pbrt2ISET/wiki/Installation). 
+* [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki). Used to access data stored on our Cloud storage (AWS).
 * [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox/wiki). Needed to run the validation code, which downloads validation data from the Cloud site.
-* [ExampleTestToolbox](https://github.com/isetbio/ExampleTestToolbox).  Prints or runs examples embedded in the code
+* [ExampleTestToolbox](https://github.com/isetbio/ExampleTestToolbox).  Lists or runs examples that are embedded in the code
