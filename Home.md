@@ -1,4 +1,4 @@
-The Image Systems Engineering Toolbox for Cameras (**ISETCAM**) is a Matlab toolbox that was developed by [Imageval](https://imageval.com).  That commercial software used by our colleagues in industry as they designed and evaluated imaging systems. The idea of Image Systems includes the a pipeline from scene spectral radiance, through the optics to spectral irradiance at the sensor, sensor geometric and electrical properties, the image processing pipeline, and displays.
+The Image Systems Engineering Toolbox for Cameras (**ISETCAM**) is a Matlab toolbox that was developed by [Imageval](https://imageval.com).  That commercial software was used by our colleagues in industry as they designed and evaluated imaging systems. The idea of Image Systems includes the a pipeline from scene spectral radiance, through the optics to spectral irradiance at the sensor, sensor geometric and electrical properties, the image processing pipeline, and displays.
 
 <p align="center">
 <img src="https://github.com/imageval/isetcam/wiki/images/ISETCAM-1.png" width="576" height="192">
