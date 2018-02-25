@@ -1,5 +1,5 @@
 ### Sensor basics
-    * [[http://imageval.com/Scripts/sensor/s_sensorExposureBracket.html | s_sensorExposureBracket]] Simulate exposure bracketing with sensorCompute
+    * [s_sensorExposureBracket](http://imageval.com/Scripts/sensor/s_sensorExposureBracket.html) Simulate exposure bracketing with sensorCompute
   * [[http://imageval.com/Scripts/sensor/s_sensorCountingPhotons.html | s_sensorCountingPhotons ]]Calculate the number of photons at a pixel
   * [[http://imageval.com/Scripts/sensor/t_sensorInputRefer.html | t_sensorInputRefer ]] Calculate the mean absorption rate at a detector
 
