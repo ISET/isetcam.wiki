@@ -2,7 +2,6 @@
 ### Tutorials and scene basics
 
   * [t_sceneIntroduction](http://imageval.com/Scripts/scene/t_sceneIntroduction.html) Describing the scene structure
-  * [t_sceneRGB2Radiance](http://imageval.com/Scripts/scene/t_sceneRGB2Radiance.html) Generate a scene from an RGB image
   * [t_sceneSurfaceModels](http://imageval.com/Scripts/scene/t_sceneSurfaceModels.html) Use linear models to approximate surface reflectances
   * [s_sceneDemo](http://imageval.com/Scripts/scene/s_sceneDemo.html) Create and modify with scene parameters
   * [s_sceneExamples](http://imageval.com/Scripts/scene/s_sceneExamples.html) Examples of built-in scenes
@@ -11,6 +10,7 @@
   
 ### RGB, multiband and hyperspectral
   * [s_sceneWavelength](http://imageval.com/Scripts/scene/s_sceneWavelength.html) Adjust the scene wavelength representation
+  * [t_sceneRGB2Radiance](http://imageval.com/Scripts/scene/t_sceneRGB2Radiance.html) Generate a scene from an RGB image
   * [s_sceneFromRGB](http://imageval.com/Scripts/scene/s_sceneFromRGB.html ) Converting typical images to spectral radiance
   * [s_sceneFromRGBvsMultispectral](http://imageval.com/Scripts/scene/s_sceneFromRGBvsMultispectral.html ) How well does sceneFromRGB perform?
   * [s_sceneFromMultispectral](http://imageval.com/Scripts/scene/s_sceneFromMultispectral.html) Reading multispectral and hyperspectral scenes
