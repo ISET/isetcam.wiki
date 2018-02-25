@@ -7,7 +7,7 @@ Color Matching
   * [[http://imageval.com/Scripts/color/t_colorMetamerism.html | t_colorMetamerism ]] Illustrate a metameric matching and chromatic aberration
 
 Illuminant
-  * [[http://imageval.com/Scripts/color/s_colorIlluminantTransforms.html | s_colorIlluminantTransforms]] Find linear transforms for blackbody illuminant corrections
+  * [s_colorIlluminantTransforms]() Find linear transforms for blackbody illuminant corrections
 
 Standards
   * [[http://imageval.com/Scripts/color/t_cieChromaticity.html | t_cieChromaticity ]] Illustrate CIE xy chromaticity calculations and plots
