@@ -1,0 +1,309 @@
+
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+   <!--
+This HTML was auto-generated from MATLAB code.
+To make changes, update the MATLAB code and republish this document.
+      --><title>Illustrate sRGB gamut for natural and synthetic surfaces</title><meta name="generator" content="MATLAB 9.2"><link rel="schema.DC" href="http://purl.org/dc/elements/1.1/"><meta name="DC.date" content="2018-02-25"><meta name="DC.source" content="s_srgbGamut.m"><style type="text/css">
+html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,font,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none}:focus{outine:0}ins{text-decoration:none}del{text-decoration:line-through}table{border-collapse:collapse;border-spacing:0}
+
+html { min-height:100%; margin-bottom:1px; }
+html body { height:100%; margin:0px; font-family:Arial, Helvetica, sans-serif; font-size:10px; color:#000; line-height:140%; background:#fff none; overflow-y:scroll; }
+html body td { vertical-align:top; text-align:left; }
+
+h1 { padding:0px; margin:0px 0px 25px; font-family:Arial, Helvetica, sans-serif; font-size:1.5em; color:#d55000; line-height:100%; font-weight:normal; }
+h2 { padding:0px; margin:0px 0px 8px; font-family:Arial, Helvetica, sans-serif; font-size:1.2em; color:#000; font-weight:bold; line-height:140%; border-bottom:1px solid #d6d4d4; display:block; }
+h3 { padding:0px; margin:0px 0px 5px; font-family:Arial, Helvetica, sans-serif; font-size:1.1em; color:#000; font-weight:bold; line-height:140%; }
+
+a { color:#005fce; text-decoration:none; }
+a:hover { color:#005fce; text-decoration:underline; }
+a:visited { color:#004aa0; text-decoration:none; }
+
+p { padding:0px; margin:0px 0px 20px; }
+img { padding:0px; margin:0px 0px 20px; border:none; }
+p img, pre img, tt img, li img, h1 img, h2 img { margin-bottom:0px; } 
+
+ul { padding:0px; margin:0px 0px 20px 23px; list-style:square; }
+ul li { padding:0px; margin:0px 0px 7px 0px; }
+ul li ul { padding:5px 0px 0px; margin:0px 0px 7px 23px; }
+ul li ol li { list-style:decimal; }
+ol { padding:0px; margin:0px 0px 20px 0px; list-style:decimal; }
+ol li { padding:0px; margin:0px 0px 7px 23px; list-style-type:decimal; }
+ol li ol { padding:5px 0px 0px; margin:0px 0px 7px 0px; }
+ol li ol li { list-style-type:lower-alpha; }
+ol li ul { padding-top:7px; }
+ol li ul li { list-style:square; }
+
+.content { font-size:1.2em; line-height:140%; padding: 20px; }
+
+pre, code { font-size:12px; }
+tt { font-size: 1.2em; }
+pre { margin:0px 0px 20px; }
+pre.codeinput { padding:10px; border:1px solid #d3d3d3; background:#f7f7f7; }
+pre.codeoutput { padding:10px 11px; margin:0px 0px 20px; color:#4c4c4c; }
+pre.error { color:red; }
+
+@media print { pre.codeinput, pre.codeoutput { word-wrap:break-word; width:100%; } }
+
+span.keyword { color:#0000FF }
+span.comment { color:#228B22 }
+span.string { color:#A020F0 }
+span.untermstring { color:#B20000 }
+span.syscmd { color:#B28C00 }
+
+.footer { width:auto; padding:10px 0px; margin:25px 0px 0px; border-top:1px dotted #878787; font-size:0.8em; line-height:140%; font-style:italic; color:#878787; text-align:left; float:none; }
+.footer p { margin:0px; }
+.footer a { color:#878787; }
+.footer a:hover { color:#878787; text-decoration:underline; }
+.footer a:visited { color:#878787; }
+
+table th { padding:7px 5px; text-align:left; vertical-align:middle; border: 1px solid #d6d4d4; font-weight:bold; }
+table td { padding:7px 5px; text-align:left; vertical-align:top; border:1px solid #d6d4d4; }
+
+
+
+
+
+  </style></head><body><div class="content"><h1>Illustrate sRGB gamut for natural and synthetic surfaces</h1><!--introduction--><p>The parameters of an srgb display can be returned with this function</p><p>In this script we load surfaces that are stored in</p><pre>   iset/data/surfaces/reflectances</pre><p>directory and then calculate the XYZ values of these surfaces when they are illuminated by a D65 illuminant.</p><p>We convert the XYZ values into sRGB values and plot them as a 3D graph. To the extent the points fall within the unit cube, the data could be displayed on a sRGB display</p><p>See also:     xySRGB    = srgbParameters('val','chromaticity')     adobeSRGB = adobergbParameters('val','chromaticity')</p><p>Copyright Imageval Consulting, LLC 2016</p><!--/introduction--><h2>Contents</h2><div><ul><li><a href="#1">Initialize</a></li><li><a href="#2">Load many natural surfaces</a></li><li><a href="#3">Calculate out the XYZ</a></li><li><a href="#4">Have a look at the objects under a yellow light (tungsten)</a></li><li><a href="#5">Load all the synthetic surfaces</a></li><li><a href="#6">Synthetic surfaces under D65 on chromaticity plot</a></li></ul></div><h2 id="1">Initialize</h2><pre class="codeinput">ieInit;
+
+wave = 400:10:700;
+
+<span class="comment">% Store up the sRGB and Adobe RGB chromaticity parameters for plotting the</span>
+<span class="comment">% chromaticities, later</span>
+srgbxy = srgbParameters(<span class="string">'val'</span>,<span class="string">'chromaticity'</span>);
+srgbxy = cat(2,srgbxy,srgbxy(:,1));
+
+adobergbxy = adobergbParameters(<span class="string">'val'</span>,<span class="string">'chromaticity'</span>);
+adobergbxy = cat(2,adobergbxy,adobergbxy(:,1));
+</pre><h2 id="2">Load many natural surfaces</h2><pre class="codeinput">sFiles{1} = fullfile(isetRootPath,<span class="string">'data'</span>,<span class="string">'surfaces'</span>,<span class="string">'reflectances'</span>,<span class="string">'Nature_Vhrel.mat'</span>);
+sFiles{2} = fullfile(isetRootPath,<span class="string">'data'</span>,<span class="string">'surfaces'</span>,<span class="string">'reflectances'</span>,<span class="string">'Objects_Vhrel.mat'</span>);
+sFiles{3} = fullfile(isetRootPath,<span class="string">'data'</span>,<span class="string">'surfaces'</span>,<span class="string">'reflectances'</span>,<span class="string">'Food_Vhrel.mat'</span>);
+sFiles{4} = fullfile(isetRootPath,<span class="string">'data'</span>,<span class="string">'surfaces'</span>,<span class="string">'reflectances'</span>,<span class="string">'Clothes_Vhrel.mat'</span>);
+sFiles{5} = fullfile(isetRootPath,<span class="string">'data'</span>,<span class="string">'surfaces'</span>,<span class="string">'reflectances'</span>,<span class="string">'Hair_Vhrel.mat'</span>);
+
+<span class="comment">% To see how many samples in each of the files, you can do this</span>
+<span class="comment">% foo = load(sFiles{5});</span>
+<span class="comment">% size(foo.data,2)</span>
+
+sSamples  = {1:79,1:170,1:27,1:41,1:7};
+pSize = 32;
+grayFlag = 1;   <span class="comment">% Add a gray strip, why not</span>
+
+<span class="comment">% To make a scene chart ....</span>
+<span class="comment">%   [scene, sampleList, reflectances, rcSize] = ...</span>
+<span class="comment">%      sceneReflectanceChart(sFiles,sSamples,pSize,[wave],[grayFlag=1],[sampling])</span>
+[scene, ~, reflectances] = sceneReflectanceChart(sFiles,sSamples,pSize,wave, grayFlag);
+scene = sceneSet(scene,<span class="string">'name'</span>,<span class="string">'D65 Natural'</span>);
+scene = sceneAdjustIlluminant(scene,<span class="string">'D65'</span>);
+ieAddObject(scene); sceneWindow;
+</pre><img vspace="5" hspace="5" src="s_srgbGamut_01.png" alt=""> <h2 id="3">Calculate out the XYZ</h2><pre class="codeinput"><span class="comment">% Calculate the radiance energy from the scene points</span>
+light = sceneGet(scene,<span class="string">'illuminant energy'</span>);
+E = diag(light)*reflectances;
+
+<span class="comment">% Convert to XYZ</span>
+XYZ = ieXYZFromEnergy(E',wave);
+XYZ = XW2RGBFormat(XYZ,size(XYZ,1),1);
+
+<span class="comment">% Plot the chromaticity and the two gamuts</span>
+chromaticityPlot(chromaticity(XYZ));
+line(srgbxy(1,:),srgbxy(2,:),<span class="string">'linewidth'</span>,1)
+line(adobergbxy(1,:),adobergbxy(2,:),<span class="string">'color'</span>,<span class="string">'white'</span>,<span class="string">'linewidth'</span>,2);
+title(<span class="string">'Natural surfaces under D65'</span>)
+
+<span class="comment">% vcNewGraphWin;</span>
+<span class="comment">% subplot(1,2,1), plot(wave,light); grid on; xlabel('Wavelength (nm)');</span>
+<span class="comment">% subplot(1,2,2), plot(wave,reflectances); grid on; xlabel('Wavelength (nm)');</span>
+</pre><img vspace="5" hspace="5" src="s_srgbGamut_02.png" alt=""> <h2 id="4">Have a look at the objects under a yellow light (tungsten)</h2><pre class="codeinput"><span class="comment">% Adjust</span>
+light = blackbody(wave,3000);
+scene = sceneAdjustIlluminant(scene,light);
+scene = sceneSet(scene,<span class="string">'name'</span>,<span class="string">'Yellow Natural'</span>);
+ieAddObject(scene); sceneWindow;
+
+E = diag(light)*reflectances;
+XYZ = ieXYZFromEnergy(E',wave);
+XYZ = XW2RGBFormat(XYZ,size(XYZ,1),1);
+
+<span class="comment">% Plot chromaticity and gamuts</span>
+chromaticityPlot(chromaticity(XYZ));
+line(srgbxy(1,:),srgbxy(2,:),<span class="string">'linewidth'</span>,1)
+line(adobergbxy(1,:),adobergbxy(2,:),<span class="string">'color'</span>,<span class="string">'white'</span>,<span class="string">'linewidth'</span>,2);
+
+title(<span class="string">'Natural surfaces yellow illuminant'</span>)
+
+<span class="comment">% vcNewGraphWin;</span>
+<span class="comment">% subplot(1,2,1), plot(wave,light); grid on; xlabel('Wavelength (nm)');</span>
+<span class="comment">% subplot(1,2,2), plot(wave,reflectances); grid on; xlabel('Wavelength (nm)');</span>
+</pre><img vspace="5" hspace="5" src="s_srgbGamut_03.png" alt=""> <img vspace="5" hspace="5" src="s_srgbGamut_04.png" alt=""> <h2 id="5">Load all the synthetic surfaces</h2><pre class="codeinput">clear <span class="string">sFiles</span>
+sFiles{1} = fullfile(isetRootPath,<span class="string">'data'</span>,<span class="string">'surfaces'</span>,<span class="string">'reflectances'</span>,<span class="string">'DupontPaintChip_Vhrel.mat'</span>);
+sFiles{2} = fullfile(isetRootPath,<span class="string">'data'</span>,<span class="string">'surfaces'</span>,<span class="string">'reflectances'</span>,<span class="string">'MunsellSamples_Vhrel.mat'</span>);
+sFiles{3} = fullfile(isetRootPath,<span class="string">'data'</span>,<span class="string">'surfaces'</span>,<span class="string">'reflectances'</span>,<span class="string">'esserChart.mat'</span>);
+sFiles{4} = fullfile(isetRootPath,<span class="string">'data'</span>,<span class="string">'surfaces'</span>,<span class="string">'reflectances'</span>,<span class="string">'gretagDigitalColorSG.mat'</span>);
+sSamples  = {1:120,1:64,1:113,1:140};
+pSize = 32;
+grayFlag = 1;   <span class="comment">% Add a gray strip, why not</span>
+
+<span class="comment">%   [scene, sampleList, reflectances, rcSize] = ...</span>
+<span class="comment">%      sceneReflectanceChart(sFiles,sSamples,pSize,[wave],[grayFlag=1],[sampling])</span>
+[scene, sampleList, reflectances] = sceneReflectanceChart(sFiles,sSamples,pSize,wave, grayFlag);
+scene = sceneSet(scene,<span class="string">'name'</span>,<span class="string">'D65 Synthetic'</span>);
+scene = sceneAdjustIlluminant(scene,<span class="string">'D65'</span>);
+ieAddObject(scene); sceneWindow;
+</pre><img vspace="5" hspace="5" src="s_srgbGamut_05.png" alt=""> <h2 id="6">Synthetic surfaces under D65 on chromaticity plot</h2><pre class="codeinput">light = sceneGet(scene,<span class="string">'illuminant energy'</span>);
+E = diag(light)*reflectances;
+XYZ = ieXYZFromEnergy(E',wave);
+XYZ = XW2RGBFormat(XYZ,size(XYZ,1),1);
+
+chromaticityPlot(chromaticity(XYZ));
+line(srgbxy(1,:),srgbxy(2,:),<span class="string">'linewidth'</span>,1)
+line(adobergbxy(1,:),adobergbxy(2,:),<span class="string">'color'</span>,<span class="string">'white'</span>,<span class="string">'linewidth'</span>,2);
+title(<span class="string">'Synthetic surfaces under D65'</span>)
+
+<span class="comment">% vcNewGraphWin;</span>
+<span class="comment">% subplot(1,2,1), plot(wave,light); grid on; xlabel('Wavelength (nm)');</span>
+<span class="comment">% subplot(1,2,2), plot(wave,reflectances); grid on; xlabel('Wavelength (nm)');</span>
+<span class="comment">%</span>
+</pre><img vspace="5" hspace="5" src="s_srgbGamut_06.png" alt=""> <p class="footer"><br><a href="http://www.mathworks.com/products/matlab/">Published with MATLAB&reg; R2017a</a><br></p></div><!--
+##### SOURCE BEGIN #####
+%% Illustrate sRGB gamut for natural and synthetic surfaces
+%
+% The parameters of an srgb display can be returned with this function
+%
+% In this script we load surfaces that are stored in
+% 
+%     iset/data/surfaces/reflectances
+%
+% directory and then calculate the XYZ values of these surfaces when they
+% are illuminated by a D65 illuminant.
+%
+% We convert the XYZ values into sRGB values and plot them as a 3D graph.
+% To the extent the points fall within the unit cube, the data could be
+% displayed on a sRGB display
+%
+% See also:
+%     xySRGB    = srgbParameters('val','chromaticity')
+%     adobeSRGB = adobergbParameters('val','chromaticity')
+%
+% Copyright Imageval Consulting, LLC 2016
+
+%% Initialize
+
+ieInit;
+
+wave = 400:10:700;
+
+% Store up the sRGB and Adobe RGB chromaticity parameters for plotting the
+% chromaticities, later
+srgbxy = srgbParameters('val','chromaticity');
+srgbxy = cat(2,srgbxy,srgbxy(:,1));
+
+adobergbxy = adobergbParameters('val','chromaticity');
+adobergbxy = cat(2,adobergbxy,adobergbxy(:,1));
+
+%% Load many natural surfaces
+
+sFiles{1} = fullfile(isetRootPath,'data','surfaces','reflectances','Nature_Vhrel.mat');
+sFiles{2} = fullfile(isetRootPath,'data','surfaces','reflectances','Objects_Vhrel.mat');
+sFiles{3} = fullfile(isetRootPath,'data','surfaces','reflectances','Food_Vhrel.mat');
+sFiles{4} = fullfile(isetRootPath,'data','surfaces','reflectances','Clothes_Vhrel.mat');
+sFiles{5} = fullfile(isetRootPath,'data','surfaces','reflectances','Hair_Vhrel.mat');
+
+% To see how many samples in each of the files, you can do this
+% foo = load(sFiles{5});
+% size(foo.data,2)
+
+sSamples  = {1:79,1:170,1:27,1:41,1:7};
+pSize = 32;
+grayFlag = 1;   % Add a gray strip, why not
+
+% To make a scene chart ....
+%   [scene, sampleList, reflectances, rcSize] = ...
+%      sceneReflectanceChart(sFiles,sSamples,pSize,[wave],[grayFlag=1],[sampling])
+[scene, ~, reflectances] = sceneReflectanceChart(sFiles,sSamples,pSize,wave, grayFlag);
+scene = sceneSet(scene,'name','D65 Natural');
+scene = sceneAdjustIlluminant(scene,'D65');
+ieAddObject(scene); sceneWindow;
+
+%%  Calculate out the XYZ
+
+% Calculate the radiance energy from the scene points
+light = sceneGet(scene,'illuminant energy'); 
+E = diag(light)*reflectances;
+
+% Convert to XYZ
+XYZ = ieXYZFromEnergy(E',wave);
+XYZ = XW2RGBFormat(XYZ,size(XYZ,1),1);
+
+% Plot the chromaticity and the two gamuts
+chromaticityPlot(chromaticity(XYZ));
+line(srgbxy(1,:),srgbxy(2,:),'linewidth',1)
+line(adobergbxy(1,:),adobergbxy(2,:),'color','white','linewidth',2);
+title('Natural surfaces under D65')
+
+% vcNewGraphWin; 
+% subplot(1,2,1), plot(wave,light); grid on; xlabel('Wavelength (nm)');
+% subplot(1,2,2), plot(wave,reflectances); grid on; xlabel('Wavelength (nm)');
+
+%% Have a look at the objects under a yellow light (tungsten)
+
+% Adjust
+light = blackbody(wave,3000);
+scene = sceneAdjustIlluminant(scene,light);
+scene = sceneSet(scene,'name','Yellow Natural');
+ieAddObject(scene); sceneWindow;
+
+E = diag(light)*reflectances;
+XYZ = ieXYZFromEnergy(E',wave);
+XYZ = XW2RGBFormat(XYZ,size(XYZ,1),1);
+
+% Plot chromaticity and gamuts
+chromaticityPlot(chromaticity(XYZ));
+line(srgbxy(1,:),srgbxy(2,:),'linewidth',1)
+line(adobergbxy(1,:),adobergbxy(2,:),'color','white','linewidth',2);
+
+title('Natural surfaces yellow illuminant')
+
+% vcNewGraphWin; 
+% subplot(1,2,1), plot(wave,light); grid on; xlabel('Wavelength (nm)');
+% subplot(1,2,2), plot(wave,reflectances); grid on; xlabel('Wavelength (nm)');
+
+%% Load all the synthetic surfaces
+
+clear sFiles
+sFiles{1} = fullfile(isetRootPath,'data','surfaces','reflectances','DupontPaintChip_Vhrel.mat');
+sFiles{2} = fullfile(isetRootPath,'data','surfaces','reflectances','MunsellSamples_Vhrel.mat');
+sFiles{3} = fullfile(isetRootPath,'data','surfaces','reflectances','esserChart.mat');
+sFiles{4} = fullfile(isetRootPath,'data','surfaces','reflectances','gretagDigitalColorSG.mat');
+sSamples  = {1:120,1:64,1:113,1:140};
+pSize = 32;
+grayFlag = 1;   % Add a gray strip, why not
+
+%   [scene, sampleList, reflectances, rcSize] = ...
+%      sceneReflectanceChart(sFiles,sSamples,pSize,[wave],[grayFlag=1],[sampling])
+[scene, sampleList, reflectances] = sceneReflectanceChart(sFiles,sSamples,pSize,wave, grayFlag);
+scene = sceneSet(scene,'name','D65 Synthetic');
+scene = sceneAdjustIlluminant(scene,'D65');
+ieAddObject(scene); sceneWindow;
+
+%%  Synthetic surfaces under D65 on chromaticity plot
+
+light = sceneGet(scene,'illuminant energy');
+E = diag(light)*reflectances;
+XYZ = ieXYZFromEnergy(E',wave);
+XYZ = XW2RGBFormat(XYZ,size(XYZ,1),1);
+
+chromaticityPlot(chromaticity(XYZ));
+line(srgbxy(1,:),srgbxy(2,:),'linewidth',1)
+line(adobergbxy(1,:),adobergbxy(2,:),'color','white','linewidth',2);
+title('Synthetic surfaces under D65')
+
+% vcNewGraphWin; 
+% subplot(1,2,1), plot(wave,light); grid on; xlabel('Wavelength (nm)');
+% subplot(1,2,2), plot(wave,reflectances); grid on; xlabel('Wavelength (nm)');
+% 
+
+%%
+
+##### SOURCE END #####
+--></body></html>

@@ -1,0 +1,282 @@
+
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+   <!--
+This HTML was auto-generated from MATLAB code.
+To make changes, update the MATLAB code and republish this document.
+      --><title>Find linear transforms for blackbody illuminant corrections</title><meta name="generator" content="MATLAB 9.2"><link rel="schema.DC" href="http://purl.org/dc/elements/1.1/"><meta name="DC.date" content="2018-02-25"><meta name="DC.source" content="s_colorIlluminantTransforms.m"><style type="text/css">
+html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,font,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none}:focus{outine:0}ins{text-decoration:none}del{text-decoration:line-through}table{border-collapse:collapse;border-spacing:0}
+
+html { min-height:100%; margin-bottom:1px; }
+html body { height:100%; margin:0px; font-family:Arial, Helvetica, sans-serif; font-size:10px; color:#000; line-height:140%; background:#fff none; overflow-y:scroll; }
+html body td { vertical-align:top; text-align:left; }
+
+h1 { padding:0px; margin:0px 0px 25px; font-family:Arial, Helvetica, sans-serif; font-size:1.5em; color:#d55000; line-height:100%; font-weight:normal; }
+h2 { padding:0px; margin:0px 0px 8px; font-family:Arial, Helvetica, sans-serif; font-size:1.2em; color:#000; font-weight:bold; line-height:140%; border-bottom:1px solid #d6d4d4; display:block; }
+h3 { padding:0px; margin:0px 0px 5px; font-family:Arial, Helvetica, sans-serif; font-size:1.1em; color:#000; font-weight:bold; line-height:140%; }
+
+a { color:#005fce; text-decoration:none; }
+a:hover { color:#005fce; text-decoration:underline; }
+a:visited { color:#004aa0; text-decoration:none; }
+
+p { padding:0px; margin:0px 0px 20px; }
+img { padding:0px; margin:0px 0px 20px; border:none; }
+p img, pre img, tt img, li img, h1 img, h2 img { margin-bottom:0px; } 
+
+ul { padding:0px; margin:0px 0px 20px 23px; list-style:square; }
+ul li { padding:0px; margin:0px 0px 7px 0px; }
+ul li ul { padding:5px 0px 0px; margin:0px 0px 7px 23px; }
+ul li ol li { list-style:decimal; }
+ol { padding:0px; margin:0px 0px 20px 0px; list-style:decimal; }
+ol li { padding:0px; margin:0px 0px 7px 23px; list-style-type:decimal; }
+ol li ol { padding:5px 0px 0px; margin:0px 0px 7px 0px; }
+ol li ol li { list-style-type:lower-alpha; }
+ol li ul { padding-top:7px; }
+ol li ul li { list-style:square; }
+
+.content { font-size:1.2em; line-height:140%; padding: 20px; }
+
+pre, code { font-size:12px; }
+tt { font-size: 1.2em; }
+pre { margin:0px 0px 20px; }
+pre.codeinput { padding:10px; border:1px solid #d3d3d3; background:#f7f7f7; }
+pre.codeoutput { padding:10px 11px; margin:0px 0px 20px; color:#4c4c4c; }
+pre.error { color:red; }
+
+@media print { pre.codeinput, pre.codeoutput { word-wrap:break-word; width:100%; } }
+
+span.keyword { color:#0000FF }
+span.comment { color:#228B22 }
+span.string { color:#A020F0 }
+span.untermstring { color:#B20000 }
+span.syscmd { color:#B28C00 }
+
+.footer { width:auto; padding:10px 0px; margin:25px 0px 0px; border-top:1px dotted #878787; font-size:0.8em; line-height:140%; font-style:italic; color:#878787; text-align:left; float:none; }
+.footer p { margin:0px; }
+.footer a { color:#878787; }
+.footer a:hover { color:#878787; text-decoration:underline; }
+.footer a:visited { color:#878787; }
+
+table th { padding:7px 5px; text-align:left; vertical-align:middle; border: 1px solid #d6d4d4; font-weight:bold; }
+table td { padding:7px 5px; text-align:left; vertical-align:top; border:1px solid #d6d4d4; }
+
+
+
+
+
+  </style></head><body><div class="content"><h1>Find linear transforms for blackbody illuminant corrections</h1><!--introduction--><p>We create pairs of scenes illuminated by different <b>blackbody</b> radiators.  Then we find the best 3x3 transform between the different scenes.</p><p>Then we measure how similar each of the large set of 3x3 transforms is to examples we found in another imaging project (L3).</p><p>NOTE: We used this script to assess the color transform for the L3 algorithm and the Buddha image.  If you don't know what that means, just enjoy the table and images we produce below.</p><p>See also:  blackbody, sceneAdjustIlluminant, sceneCreate,            unitLength, RGB2XWFormat</p><p>HJ/BW Vistasoft Team, 2015</p><!--/introduction--><h2>Contents</h2><div><ul><li><a href="#2">Make a table of transforms that convert between these blackbody temperatures</a></li><li><a href="#3">Set the base illuminant as D65</a></li><li><a href="#5">Find the linear transform</a></li><li><a href="#7">Reconfigure the table into a matrix</a></li><li><a href="#8">Buddha image transform</a></li><li><a href="#9">Red flower transform</a></li></ul></div><pre class="codeinput">ieInit
+</pre><h2 id="2">Make a table of transforms that convert between these blackbody temperatures</h2><pre class="codeinput"><span class="comment">% These are the blackbody color temperatures (degrees Kelvin)</span>
+bbRange = (3500:500:8000);
+nbb = length(bbRange);
+T = cell(nbb,nbb);   <span class="comment">% This is the transform table</span>
+
+<span class="comment">% We calculate using about 100 different reflectances</span>
+s = sceneCreate(<span class="string">'reflectance chart'</span>);
+wave = sceneGet(s,<span class="string">'wave'</span>);
+</pre><h2 id="3">Set the base illuminant as D65</h2><pre class="codeinput"><span class="keyword">for</span> jj = 1:nbb   <span class="comment">% To jj</span>
+    bb = blackbody(wave,bbRange(jj));
+    s1 = sceneAdjustIlluminant(s,bb);
+
+    XYZ1 = sceneGet(s1,<span class="string">'XYZ'</span>);
+    XYZ1 = RGB2XWFormat(XYZ1);
+
+    <span class="keyword">for</span> ii = 1:nbb   <span class="comment">% From ii</span>
+</pre><pre class="codeinput">        bb = blackbody(wave,bbRange(ii));
+        s2 = sceneAdjustIlluminant(s,bb);
+
+        <span class="comment">% ieAddObject(s); ieAddObject(s2); sceneWindow;</span>
+</pre><h2 id="5">Find the linear transform</h2><pre class="codeinput">        XYZ2 = sceneGet(s2,<span class="string">'XYZ'</span>);
+        XYZ2 = RGB2XWFormat(XYZ2);
+
+        <span class="comment">% Convert from this bb to the base</span>
+        <span class="comment">% XYZ1 = XYZ2*T</span>
+        T{jj,ii} = XYZ2 \ XYZ1;  <span class="comment">% From ii to jj</span>
+</pre><pre class="codeinput">    <span class="keyword">end</span>
+<span class="keyword">end</span>
+</pre><h2 id="7">Reconfigure the table into a matrix</h2><pre class="codeinput"><span class="comment">% Put the 3x3 transforms in the columns</span>
+<span class="comment">% Force them to be unit length vectors</span>
+tList = zeros(9,nbb*nbb);
+<span class="keyword">for</span> ii=1:nbb*nbb
+    tList(:,ii) = unitLength(T{ii}(:));
+<span class="keyword">end</span>
+
+comment = <span class="string">'3x3 transforms between different blackbody illuminants.  See s_colorILluminantTransforms.m'</span>;
+fname = fullfile(isetRootPath,<span class="string">'data'</span>,<span class="string">'lights'</span>,<span class="string">'transformTable.mat'</span>);
+save(fname,<span class="string">'bbRange'</span>,<span class="string">'tList'</span>,<span class="string">'comment'</span>);
+</pre><h2 id="8">Buddha image transform</h2><pre class="codeinput"><span class="comment">% This was the 3x3 transform we found for the Buddha image</span>
+B = [0.9245    0.0241   -0.0649
+    0.2679    0.9485    0.1341
+   -0.1693    0.0306    0.9078];
+
+<span class="comment">% C is the cosine of the angle between the transforms</span>
+B = unitLength(B(:));
+C = tList'* B(:);
+C = reshape(C,nbb,nbb);
+
+<span class="comment">% Show the cosines as an image.</span>
+<span class="comment">% N.B. We are not sure about the From/To labeling.  But this is</span>
+<span class="comment">% consistent with the Buddha color becoming more yellow</span>
+vcNewGraphWin;
+imagesc(bbRange,bbRange,C); colorbar
+xlabel(<span class="string">'From Temp'</span>); ylabel(<span class="string">'To Temp'</span>); identityLine
+</pre><pre class="codeoutput">
+ans = 
+
+  Line with properties:
+
+              Color: [0.5000 0.5000 0.5000]
+          LineStyle: '--'
+          LineWidth: 2
+             Marker: 'none'
+         MarkerSize: 6
+    MarkerFaceColor: 'none'
+              XData: [3250 8250]
+              YData: [3250 8250]
+              ZData: [1&times;0 double]
+
+  Use GET to show all properties
+
+</pre><img vspace="5" hspace="5" src="s_colorIlluminantTransforms_01.png" alt=""> <h2 id="9">Red flower transform</h2><pre class="codeinput"><span class="comment">% This was the transform we found for a red flower image</span>
+F = [ 0.9570   -0.0727   -0.0347
+    0.0588    0.9682   -0.1848
+    0.0423    0.1489    1.2323];
+
+<span class="comment">% C is the cosine of the angle between the transforms</span>
+F = unitLength(F(:));
+C = tList'* F(:);
+C = reshape(C,nbb,nbb);
+
+<span class="comment">% Show the cosines as an image.</span>
+vcNewGraphWin;
+imagesc(bbRange,bbRange,C); colorbar
+xlabel(<span class="string">'From Temp'</span>); ylabel(<span class="string">'To Temp'</span>); identityLine
+</pre><pre class="codeoutput">
+ans = 
+
+  Line with properties:
+
+              Color: [0.5000 0.5000 0.5000]
+          LineStyle: '--'
+          LineWidth: 2
+             Marker: 'none'
+         MarkerSize: 6
+    MarkerFaceColor: 'none'
+              XData: [3250 8250]
+              YData: [3250 8250]
+              ZData: [1&times;0 double]
+
+  Use GET to show all properties
+
+</pre><img vspace="5" hspace="5" src="s_colorIlluminantTransforms_02.png" alt=""> <p class="footer"><br><a href="http://www.mathworks.com/products/matlab/">Published with MATLAB&reg; R2017a</a><br></p></div><!--
+##### SOURCE BEGIN #####
+%% Find linear transforms for blackbody illuminant corrections
+%
+% We create pairs of scenes illuminated by different *blackbody*
+% radiators.  Then we find the best 3x3 transform between the
+% different scenes.
+%
+% Then we measure how similar each of the large set of 3x3
+% transforms is to examples we found in another imaging project
+% (L3).
+%
+% NOTE: We used this script to assess the color transform for the
+% L3 algorithm and the Buddha image.  If you don't know what that
+% means, just enjoy the table and images we produce below.
+%
+% See also:  blackbody, sceneAdjustIlluminant, sceneCreate,
+%            unitLength, RGB2XWFormat
+%
+% HJ/BW Vistasoft Team, 2015
+
+%%
+ieInit
+
+%% Make a table of transforms that convert between these blackbody temperatures
+
+% These are the blackbody color temperatures (degrees Kelvin)
+bbRange = (3500:500:8000);
+nbb = length(bbRange);
+T = cell(nbb,nbb);   % This is the transform table
+
+% We calculate using about 100 different reflectances
+s = sceneCreate('reflectance chart'); 
+wave = sceneGet(s,'wave');
+
+%% Set the base illuminant as D65
+for jj = 1:nbb   % To jj
+    bb = blackbody(wave,bbRange(jj));
+    s1 = sceneAdjustIlluminant(s,bb);
+
+    XYZ1 = sceneGet(s1,'XYZ');
+    XYZ1 = RGB2XWFormat(XYZ1);
+
+    for ii = 1:nbb   % From ii
+        bb = blackbody(wave,bbRange(ii));
+        s2 = sceneAdjustIlluminant(s,bb);
+        
+        % ieAddObject(s); ieAddObject(s2); sceneWindow;
+        
+        %%  Find the linear transform
+        XYZ2 = sceneGet(s2,'XYZ');
+        XYZ2 = RGB2XWFormat(XYZ2);
+        
+        % Convert from this bb to the base
+        % XYZ1 = XYZ2*T
+        T{jj,ii} = XYZ2 \ XYZ1;  % From ii to jj
+    end
+end
+
+
+%% Reconfigure the table into a matrix
+
+% Put the 3x3 transforms in the columns
+% Force them to be unit length vectors
+tList = zeros(9,nbb*nbb);
+for ii=1:nbb*nbb
+    tList(:,ii) = unitLength(T{ii}(:));
+end
+
+comment = '3x3 transforms between different blackbody illuminants.  See s_colorILluminantTransforms.m';
+fname = fullfile(isetRootPath,'data','lights','transformTable.mat');
+save(fname,'bbRange','tList','comment');
+%% Buddha image transform 
+
+% This was the 3x3 transform we found for the Buddha image 
+B = [0.9245    0.0241   -0.0649
+    0.2679    0.9485    0.1341
+   -0.1693    0.0306    0.9078];
+   
+% C is the cosine of the angle between the transforms
+B = unitLength(B(:));
+C = tList'* B(:);
+C = reshape(C,nbb,nbb);
+
+% Show the cosines as an image.
+% N.B. We are not sure about the From/To labeling.  But this is
+% consistent with the Buddha color becoming more yellow
+vcNewGraphWin;
+imagesc(bbRange,bbRange,C); colorbar
+xlabel('From Temp'); ylabel('To Temp'); identityLine
+
+%% Red flower transform
+
+% This was the transform we found for a red flower image
+F = [ 0.9570   -0.0727   -0.0347
+    0.0588    0.9682   -0.1848
+    0.0423    0.1489    1.2323];
+
+% C is the cosine of the angle between the transforms
+F = unitLength(F(:));
+C = tList'* F(:);   
+C = reshape(C,nbb,nbb);
+
+% Show the cosines as an image.
+vcNewGraphWin;
+imagesc(bbRange,bbRange,C); colorbar
+xlabel('From Temp'); ylabel('To Temp'); identityLine
+%%
+
+##### SOURCE END #####
+--></body></html>
