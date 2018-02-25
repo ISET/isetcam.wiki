@@ -7,6 +7,6 @@
 ***
 * [Tutorials and scripts](Tutorials-and-scripts)
 * [Related work](Related-published-work)
-* [Spectral scenes (2D)](Spectral-scene-2D-database)
+* [Spectral scenes](Spectral-scene-database)
 * [License explanation](License)
 
