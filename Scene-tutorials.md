@@ -4,10 +4,10 @@ Tutorials and scene basics
   * [t_sceneIntroduction](http://imageval.com/Scripts/scene/t_sceneIntroduction.html) Tutorial describing the scene structure
   * [t_sceneRGB2Radiance](http://imageval.com/Scripts/scene/t_sceneRGB2Radiance.html) Generate a scene from a typical image (RGB) file.
   * [t_sceneSurfaceModels](http://imageval.com/Scripts/scene/t_sceneSurfaceModels.html) Use linear models to approximate surface reflectances
-  * [s_sceneDemo]([http://imageval.com/Scripts/scene/s_sceneDemo.html) Illustrate how to create and interact with scenes
-  * [s_sceneExamples](http://imageval.com/Scripts/scene/s_sceneExamples.html | ) Show examples of built-in scenes
-  * [s_sceneDataExtractionAndPlotting](http://imageval.com/Scripts/scene/s_sceneDataExtractionAndPlotting.html |) Interacting with the scene Window
-  * [s_sceneRoi]([http://imageval.com/Scripts/scene/s_sceneRoi.html) Extracting region of interest (ROI) scene data
+  * [s_sceneDemo](http://imageval.com/Scripts/scene/s_sceneDemo.html) Illustrate how to create and interact with scenes
+  * [s_sceneExamples](http://imageval.com/Scripts/scene/s_sceneExamples.html) Show examples of built-in scenes
+  * [s_sceneDataExtractionAndPlotting](http://imageval.com/Scripts/scene/s_sceneDataExtractionAndPlotting.html) Interacting with the scene Window
+  * [s_sceneRoi](http://imageval.com/Scripts/scene/s_sceneRoi.html) Extracting region of interest (ROI) scene data
   
 RGB, multiband and hyperspectral
   * [[http://imageval.com/Scripts/scene/s_sceneWavelength.html | s_sceneWavelength]] Adjust the scene wavelength representation
