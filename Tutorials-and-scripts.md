@@ -1,6 +1,7 @@
 * [Scene](Scene-tutorials-and-scripts)
 * [Optical image](OI-tutorials-and-scripts)
 * [Sensor](Sensor-tutorials-and-scripts)
+* [Image processing](Image-processing-tutorials-and-scripts)
 * [Display](Display-tutorials-and-scripts)
 * [Color](Color-tutorials-and-scripts)
 * [Metrics](Metrics-tutorials-and-scripts)
