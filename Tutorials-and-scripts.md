@@ -1,4 +1,4 @@
-* [Scene](Scene-tutorials-and-scripts)
+* [Scene](Scene-tutorials-and-scripts) Introduction, spatial resolution, color and illumination, depth
 * [Optical image](OI-tutorials-and-scripts)
 * [Sensor](Sensor-tutorials-and-scripts)
 * [Image processing](Image-processing-tutorials-and-scripts)
