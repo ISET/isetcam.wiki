@@ -10,11 +10,11 @@
   * [s_sceneRoi](http://imageval.com/Scripts/scene/s_sceneRoi.html) Extracting region of interest (ROI) scene data
   
 ### RGB, multiband and hyperspectral
-  * [[http://imageval.com/Scripts/scene/s_sceneWavelength.html | s_sceneWavelength]] Adjust the scene wavelength representation
-  * [[http://imageval.com/Scripts/scene/s_sceneFromRGB.html | s_sceneFromRGB]] Converting typical images to spectral radiance
-  * [[http://imageval.com/Scripts/scene/s_sceneFromRGBvsMultispectral.html | s_sceneFromRGBvsMultispectral]] How well does sceneFromRGB perform?
-  * [[http://imageval.com/Scripts/scene/s_sceneFromMultispectral.html |s_sceneFromMultispectral]] Reading multispectral and hyperspectral scenes
-  * [[http://imageval.com/Scripts/scene/s_sceneHCCompress.html | s_sceneHCCompress]] Compressing hyperspectral data (hypercube)
+  * [s_sceneWavelength](http://imageval.com/Scripts/scene/s_sceneWavelength.html) Adjust the scene wavelength representation
+  * [s_sceneFromRGB](http://imageval.com/Scripts/scene/s_sceneFromRGB.html ) Converting typical images to spectral radiance
+  * [s_sceneFromRGBvsMultispectral](http://imageval.com/Scripts/scene/s_sceneFromRGBvsMultispectral.html ) How well does sceneFromRGB perform?
+  * [s_sceneFromMultispectral](http://imageval.com/Scripts/scene/s_sceneFromMultispectral.html) Reading multispectral and hyperspectral scenes
+  * [s_sceneHCCompress](http://imageval.com/Scripts/scene/s_sceneHCCompress.html) Compressing hyperspectral data (hypercube)
 
 ### Spatial properties
   * [[http://imageval.com/Scripts/scene/s_sceneHarmonics.html | s_sceneHarmonics]] Creating scenes with spatial frequency (harmonic) patterns
