@@ -11,7 +11,7 @@
 ### RGB, multiband and hyperspectral
   * [s_sceneWavelength](http://imageval.com/Scripts/scene/s_sceneWavelength.html) Adjust the scene wavelength representation
   * [t_sceneRGB2Radiance](http://imageval.com/Scripts/scene/t_sceneRGB2Radiance.html) Generate a scene from an RGB image
-  * [s_sceneFromRGB](http://imageval.com/Scripts/scene/s_sceneFromRGB.html ) Converting typical images to spectral radiance
+  * [s_sceneFromRGB](http://imageval.com/Scripts/scene/s_sceneFromRGB.html ) Algorithm that converts RGB image to spectral radiance
   * [s_sceneFromRGBvsMultispectral](http://imageval.com/Scripts/scene/s_sceneFromRGBvsMultispectral.html ) How well does sceneFromRGB perform?
   * [s_sceneFromMultispectral](http://imageval.com/Scripts/scene/s_sceneFromMultispectral.html) Reading multispectral and hyperspectral scenes
   * [s_sceneHCCompress](http://imageval.com/Scripts/scene/s_sceneHCCompress.html) Compressing hyperspectral data (hypercube)
