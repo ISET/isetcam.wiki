@@ -3,7 +3,7 @@
 
 We have collected a set of multi- and hyper-spectral data resources that you can freely download. These are two-dimensional spectral scenes that you might find useful for testing with ISETCAM.  Please see this [Imageval page](http://www.imageval.com/scene-database/) for more information about how to download the ISETCAM scenes.
 
-These 2D spectral scenes include images of human faces, fruits, objects, and some outdoor scenes.  Most of the scenes were measured in the visible range, but there are also some scenes that extend into the range a little beyond 900 nm.
+These 2D spectral scenes include images of human faces, fruits, objects, and some outdoor scenes.  Most of the scenes were measured in the visible range, but there are also some scene data that extend into the range a little beyond 900 nm.
 
 ### Quantitative computer graphics (3D spectral scenes)
 
