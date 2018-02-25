@@ -7,5 +7,6 @@
 ***
 * [Tutorials and scripts](Tutorials-and-scripts)
 * [Related work](Related-published-work)
+* [Hyperspectral data](Hyperspectral-database)
 * [License explanation](License)
 
