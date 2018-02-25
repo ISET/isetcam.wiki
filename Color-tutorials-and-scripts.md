@@ -1,6 +1,6 @@
 Physics and spectra
-  * [[http://imageval.com/Scripts/color/t_colorEnergyQuanta.html | t_colorEnergyQuanta ]] Convert between energy and quanta using Planck's relation
-  * [[http://imageval.com/Scripts/color/t_colorSpectrum.html | t_colorSpectrum ]]  Use color principles to create a spectrum (Psych 221)
+  * [t_colorEnergyQuanta](http://imageval.com/Scripts/color/t_colorEnergyQuanta.html ) Convert between energy and quanta using Planck's relation
+  * [t_colorSpectrum](http://imageval.com/Scripts/color/t_colorSpectrum.html)  Use color principles to create a spectrum (Psych 221)
 
 Color Matching
   * [[http://imageval.com/Scripts/color/t_colorMatching.html | t_colorMatching ]] Tutorial on color matching (Psych 221)
