@@ -35,7 +35,7 @@
   * [s_opticsRTSynthetic](http://imageval.com/iCAMscripts/optics/s_opticsRTSynthetic.html) Ray trace optics model based on synthetic PSFs
 
 ### Distortion
-  * [t_opticsBarrelDistortion](http://imageval.com/iCAMtutorials/optics/t_opticsBarrelDistortion.html) The Blasinski implementation of barrel distortion removal
+  * [t_opticsBarrelDistortion](http://imageval.com/Scripts/optics/t_opticsBarrelDistortion.html) The Blasinski implementation of barrel distortion removal
   
 ### Depth and defocus
   * [s_opticsDepthDefocus ](http://imageval.com/iCAMscripts/optics/s_opticsDepthDefocus.html) Calculating defocus and depth of field
