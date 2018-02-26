@@ -1,10 +1,10 @@
 ### Optics tutorials and basic 
-  * [[http://imageval.com/Scripts/optics/t_oiIntroduction.html | t_oiIntroduction]] Introduction to the optical image object
-  * [[http://imageval.com/Scripts/optics/t_opticsImageFormation.html | t_opticsImageFormation]] Class tutorial on optics and image formation (Psych 221)
-  * [[http://imageval.com/Scripts/optics/t_opticsDiffraction.html | t_opticsDiffraction]] Examples of diffraction limited optics calculations.
-  * [[http://imageval.com/Scripts/optics/t_oiCompute.html | t_oiCompute]] Using the oiCompute function
-  * [[http://imageval.com/Scripts/optics/s_opticsCoC.html | s_opticsCoC]] The circle of confusion
-  * [[http://imageval.com/Scripts/optics/s_opticsMicrolens.html | s_opticsMicrolens ]] The microlens object and window
+  * [[http://imageval.com/iCAMtutorials/optics/t_oiIntroduction.html | t_oiIntroduction]] Introduction to the optical image object
+  * [[http://imageval.com/iCAMtutorials/optics/t_opticsImageFormation.html | t_opticsImageFormation]] Class tutorial on optics and image formation (Psych 221)
+  * [t_opticsDiffraction](http://imageval.com/iCAMtutorials/optics/t_opticsDiffraction.html) Examples of diffraction limited optics calculations.
+  * [t_oiCompute](http://imageval.com/iCAMtutorials/optics/t_oiCompute.html) Using the oiCompute function
+  * [[http://imageval.com/iCAMscripts/optics/s_opticsCoC.html | s_opticsCoC]] The circle of confusion
+  * [[http://imageval.com/iCAMscripts/optics/s_opticsMicrolens.html | s_opticsMicrolens ]] The microlens object and window
 
 ### Diffraction limited
   * [[http://imageval.com/Scripts/optics/t_opticsAiryDisk.html | t_opticsAiryDisk]] The Airy Disk of a diffraction limited system   
