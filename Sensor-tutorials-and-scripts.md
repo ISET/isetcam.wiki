@@ -12,7 +12,7 @@
   * [[http://imageval.com/iCAMscripts/sensor/s_sensorSpatialNoisePRNU.html |  s_sensorSpatialNoisePRNU ]] Problems with the experimental approach of measuring PRNU
 
 ### Spatial properties
-* [[http://imageval.com/iCAMtutorials/sensor/t_sensorSpatialResolution.html | t_sensorSpatialResolution]] Illustration of pixel size (sensor spatial resolution) and aliasing  
+  * [[http://imageval.com/iCAMtutorials/sensor/t_sensorSpatialResolution.html | t_sensorSpatialResolution]] Illustration of pixel size (sensor spatial resolution) and aliasing  
   * [[http://imageval.com/Scripts/sensor/s_sensorSizeResolution.html | s_sensorSizeResolution ]] Count pixels for a particular sensor (quarter-inch, half-inch)
   * [[http://imageval.com/iCAMscripts/sensor/s_sensorStackedPixels.html | s_sensorStackedPixels]]  Simulate a sensor with stacked pixels, as in the Foveon sensor
   * [[http://imageval.com/iCAMscripts/sensor/s_sensorHDR_PixelSize.html | s_sensorHDR_PixelSize ]] Simulate a sensor that combines data from multiple pixel sizes.
