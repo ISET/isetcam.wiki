@@ -20,22 +20,22 @@
 ### Spatial properties
   * [[http://imageval.com/iCAMscripts/scene/s_sceneHarmonics.html | s_sceneHarmonics]] Creating scenes with spatial frequency (harmonic) patterns
   * [[http://imageval.com/iCAMscripts/scene/s_sceneIncreaseSize.html | s_sceneIncreaseSize]] Increase the number of scene spatial samples
-  * [[http://imageval.com/iCAMscripts/scene/s_sceneMonochrome.html | s_sceneMonochrome]] Read in a monochrome image
-  * [[http://imageval.com/iCAMscripts/scene/s_sceneRender.html | s_sceneRender]] Rendering a scene
-  * [[http://imageval.com/iCAMscripts/scene/s_sceneRotate.html | s_sceneRotate]] Rotate a scene
-  * [[http://imageval.com/iCAMscripts/scene/s_sceneSlantedBar.html | s_sceneSlantedBar]] Create the spatial resolution slanted bar target ISO 12233
+  * [s_sceneMonochrome]](http://imageval.com/iCAMscripts/scene/s_sceneMonochrome.html) Read in a monochrome image
+  * [s_sceneRender](http://imageval.com/iCAMscripts/scene/s_sceneRender.html) Rendering a scene
+  * [s_sceneRotate](http://imageval.com/iCAMscripts/scene/s_sceneRotate.html) Rotate a scene
+  * [s_sceneSlantedBar](http://imageval.com/iCAMscripts/scene/s_sceneSlantedBar.html) Create the spatial resolution slanted bar target ISO 12233
   
 ### Color and illumination
-  * [[http://imageval.com/iCAMscripts/scene/s_sceneIlluminant.html | s_sceneIlluminant]] Creating scene illuminant structures
-  * [[http://imageval.com/iCAMscripts/scene/s_sceneDaylight.html|s_sceneDaylight]] Create daylight illuminants
-  * [[http://imageval.com/iCAMscripts/scene/s_sceneChangeIlluminant.html | s_sceneChangeIlluminant]] Change the illuminant spectral power distribution of a scene
-  * [[http://imageval.com/iCAMscripts/scene/s_sceneCCT.html |s_sceneCCT]] Correlated color temperature of a light (spectral power distribution)
-  * [[http://imageval.com/iCAMscripts/scene/s_sceneReflectanceSamples.html | s_sceneReflectanceSamples]] Creating your own reflectance chart
-  * [[http://imageval.com/iCAMscripts/scene/s_sceneIlluminantMixtures.html | s_sceneIlluminantMixtures]] Combining multiple illuminants in a single scene
+  * [s_sceneIlluminant](http://imageval.com/iCAMscripts/scene/s_sceneIlluminant.html) Creating scene illuminant structures
+  * [s_sceneDaylight](http://imageval.com/iCAMscripts/scene/s_sceneDaylight.html) Create daylight illuminants
+  * [s_sceneChangeIlluminant](http://imageval.com/iCAMscripts/scene/s_sceneChangeIlluminant.html) Change the illuminant spectral power distribution of a scene
+  * [s_sceneCCT](http://imageval.com/iCAMscripts/scene/s_sceneCCT.html) Correlated color temperature of a light (spectral power distribution)
+  * [s_sceneReflectanceSamples](http://imageval.com/iCAMscripts/scene/s_sceneReflectanceSamples.html) Creating your own reflectance chart
+  * [s_sceneIlluminantMixtures](http://imageval.com/iCAMscripts/scene/s_sceneIlluminantMixtures.html) Combining multiple illuminants in a single scene
   * [[http://imageval.com/iCAMscripts/scene/s_sceneIlluminantSpace.html | s_sceneIlluminantSpace]] The spatial-spectral illumination representation
-  * [[http://imageval.com/iCAMscripts/scene/s_sceneXYZilluminantTransforms.html |s_sceneXYZilluminantTransforms]] Illuminant correction
+  * [s_sceneXYZilluminantTransforms](http://imageval.com/iCAMscripts/scene/s_sceneXYZilluminantTransforms.html) Illuminant correction
 
 ### Reflectances
-  * [[http://imageval.com/iCAMscripts/scene/s_surfaceMunsell.html | s_surfaceMunsell]] Load the Munsell chip data and create images
-  * [[http://imageval.com/iCAMscripts/scene/s_sceneReflectanceCharts.html | s_sceneReflectanceCharts]] A scene color chart from specific reflectances.  
-  * [[http://imageval.com/iCAMscripts/scene/s_sceneReflectanceChartBasisFunctions.html | s_sceneReflectanceChartBasisFunctions]] The Natural-100 reflectance chart
+  * [s_surfaceMunsell](http://imageval.com/iCAMscripts/scene/s_surfaceMunsell.html) Load the Munsell chip data and create images
+  * [s_sceneReflectanceCharts](http://imageval.com/iCAMscripts/scene/s_sceneReflectanceCharts.html) A scene color chart from specific reflectances.  
+  * [s_sceneReflectanceChartBasisFunctions](http://imageval.com/iCAMscripts/scene/s_sceneReflectanceChartBasisFunctions.html) The Natural-100 reflectance chart
