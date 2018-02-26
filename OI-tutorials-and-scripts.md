@@ -7,20 +7,20 @@
   * [s_opticsMicrolens ](http://imageval.com/iCAMscripts/optics/s_opticsMicrolens.html) The microlens object and window
 
 ### Diffraction limited
-  * [[http://imageval.com/iCAMtutorials/optics/t_opticsAiryDisk.html | t_opticsAiryDisk]] The Airy Disk of a diffraction limited system   
-  * [[http://imageval.com/iCAMtutorials/optics/t_opticsPSFPlot.html | t_opticsPSFPlot]] Point spread function (PSF) calculation (diffraction limited)
-  * [[http://imageval.com/iCAMscripts/optics/s_opticsDefocus.html| s_opticsDefocus ]] Calculating the defocused image
-  * [[http://imageval.com/iCAMscripts/optics/s_opticsDefocusScene.html | s_opticsDefocusScene ]] Calculating the defocused image (spectral irradiance) of a scene
-  * [[http://imageval.com/iCAMscripts/optics/s_opticsDLPsf.html |   s_opticsDLPsf ]]  Diffraction limited point spread function calculations
+  * [t_opticsAiryDisk](http://imageval.com/iCAMtutorials/optics/t_opticsAiryDisk.html) The Airy Disk of a diffraction limited system   
+  * [t_opticsPSFPlot](http://imageval.com/iCAMtutorials/optics/t_opticsPSFPlot.html) Point spread function (PSF) calculation (diffraction limited)
+  * [s_opticsDefocus](http://imageval.com/iCAMscripts/optics/s_opticsDefocus.html) Calculating the defocused image
+  * [s_opticsDefocusScene ](http://imageval.com/iCAMscripts/optics/s_opticsDefocusScene.html) Calculating the defocused image (spectral irradiance) of a scene
+  * [s_opticsDLPsf](http://imageval.com/iCAMscripts/optics/s_opticsDLPsf.html)  Diffraction limited point spread function calculations
 
 ### Shift-invariant
-  * [[http://imageval.com/iCAMscripts/optics/s_opticsSIExamples.html| s_opticsSIExamples]] Shift-invariant optics examples
-  * [[http://imageval.com/iCAMscripts/optics/s_opticsGaussianPSF.html | s_opticsGaussianPSF ]] The shift-invariant optics model for spatial blurring
-  * [[http://imageval.com/iCAMscripts/optics/s_opticsSIIdeal.html | s_opticsSIIdeal]] Create shift-invariant optics model with no blurring (ideal) and compare to diffraction
+  * [s_opticsSIExamples](http://imageval.com/iCAMscripts/optics/s_opticsSIExamples.html) Shift-invariant optics examples
+  * [s_opticsGaussianPSF ](http://imageval.com/iCAMscripts/optics/s_opticsGaussianPSF.html) The shift-invariant optics model for spatial blurring
+  * [s_opticsSIIdeal](http://imageval.com/iCAMscripts/optics/s_opticsSIIdeal.html) Create shift-invariant optics model with no blurring (ideal) and compare to diffraction
 
 ### Wavefront aberrations and Zernike Polynomial
-  * [[http://imageval.com/iCAMtutorials/optics/t_wvfZernike.html | t_wvfZernike]] Tutorial on Zernike polynomial calculations (Psych 221)
-  * [[http://imageval.com/iCAMtutorials/optics/t_opticsWVF.html | t_opticsWVF ]] Wavefront calculations
+  * [t_wvfZernike](http://imageval.com/iCAMtutorials/optics/t_wvfZernike.html) Tutorial on Zernike polynomial calculations (Psych 221)
+  * [t_opticsWVF ](http://imageval.com/iCAMtutorials/optics/t_opticsWVF.html) Wavefront calculations
   * [[http://imageval.com/iCAMtutorials/optics/t_opticsWVFZernike.html | t_opticsWVFZernike]] Wavefront calculations with the Zernike polynomials
   * [[http://imageval.com/iCAMtutorials/optics/t_wvfAstigmatism.html | t_wvfAstigmatism ]] Wavefront calculations of astigmatism
   * [[http://imageval.com/Scripts/optics/t_wvfPlot.html |t_wvfPlot]]  Using the wvfPlot function
