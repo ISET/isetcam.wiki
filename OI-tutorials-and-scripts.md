@@ -1,4 +1,4 @@
-### Optics tutorials and basic 
+### Basic introductions
   * [t_oiIntroduction](http://imageval.com/iCAMtutorials/optics/t_oiIntroduction.html) Introduction to the optical image object
   * [t_opticsImageFormation](http://imageval.com/iCAMtutorials/optics/t_opticsImageFormation.html) Class tutorial on optics and image formation (Psych 221)
   * [t_opticsDiffraction](http://imageval.com/iCAMtutorials/optics/t_opticsDiffraction.html) Examples of diffraction limited optics calculations.
