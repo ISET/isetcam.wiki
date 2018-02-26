@@ -1,7 +1,7 @@
 ### Sensor basics
   * [t_sensorInputRefer](http://imageval.com/iCAMtutorials/sensor/t_sensorInputRefer.html) Calculate the mean absorption rate at a detector
   * [s_sensorExposureBracket](http://imageval.com/iCAMscripts/sensor/s_sensorExposureBracket.html) Simulate exposure bracketing
-  * [s_sensorCountingPhotons](http://imageval.com/Scripts/sensor/s_sensorCountingPhotons.html) Calculate the number of photons at a pixel
+  * [s_sensorCountingPhotons](http://imageval.com/iCAMscripts/sensor/s_sensorCountingPhotons.html) Calculate the number of photons at a pixel
 
 ### Electrical analyses
   * [[http://imageval.com/Scripts/sensor/s_sensorRollingShutter.html |  s_sensorRollingShutter]]  Simulate rolling shutter effects
