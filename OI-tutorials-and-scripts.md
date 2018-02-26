@@ -21,21 +21,21 @@
 ### Wavefront aberrations and Zernike Polynomial
   * [t_wvfZernike](http://imageval.com/iCAMtutorials/optics/t_wvfZernike.html) Tutorial on Zernike polynomial calculations (Psych 221)
   * [t_opticsWVF ](http://imageval.com/iCAMtutorials/optics/t_opticsWVF.html) Wavefront calculations
-  * [[http://imageval.com/iCAMtutorials/optics/t_opticsWVFZernike.html | t_opticsWVFZernike]] Wavefront calculations with the Zernike polynomials
-  * [[http://imageval.com/iCAMtutorials/optics/t_wvfAstigmatism.html | t_wvfAstigmatism ]] Wavefront calculations of astigmatism
-  * [[http://imageval.com/Scripts/optics/t_wvfPlot.html |t_wvfPlot]]  Using the wvfPlot function
-  * [[http://imageval.com/iCAMtutorials/optics/t_wvfPupilSize.html |t_wvfPupilSize]]  The effect of human pupil size on defocus
-  * [[http://imageval.com/iCAMtutorials/optics/t_wvfZernikeSet.html | t_wvfZernikeSet]] Wavefront aberrations and the Zernike polynomial
+  * [t_opticsWVFZernike](http://imageval.com/iCAMtutorials/optics/t_opticsWVFZernike.html) Wavefront calculations with the Zernike polynomials
+  * [t_wvfAstigmatism](http://imageval.com/iCAMtutorials/optics/t_wvfAstigmatism.html) Wavefront calculations of astigmatism
+  * [t_wvfPlot](http://imageval.com/Scripts/optics/t_wvfPlot.html)  Using the wvfPlot function
+  * [t_wvfPupilSize](http://imageval.com/iCAMtutorials/optics/t_wvfPupilSize.html)  The effect of human pupil size on defocus
+  * [t_wvfZernikeSet](http://imageval.com/iCAMtutorials/optics/t_wvfZernikeSet.html) Wavefront aberrations and the Zernike polynomial
 
 ### Ray trace
-  * [[http://imageval.com/iCAMscripts/optics/t_oiRTCompute.html | t_oiRTCompute ]] Setting up and running the ray trace calculation
-  * [[http://imageval.com/iCAMscripts/optics/s_opticsRTGridLines.html |s_opticsRTGridLines]] The ray trace optical model illustrated
-  * [[http://imageval.com/iCAMscripts/optics/s_opticsRTPSF.html |s_opticsRTPSF]] The ray trace point spread function (PSF)
-  * [[http://imageval.com/iCAMscripts/optics/s_opticsRTPSFView.html |s_opticsRTPSFView]] Calculating with the ray trace model (synthetic) 
-  * [[http://imageval.com/iCAMscripts/optics/s_opticsRTSynthetic.html |s_opticsRTSynthetic]] Ray trace optics model based on synthetic PSFs
+  * [t_oiRTCompute ](http://imageval.com/iCAMscripts/optics/t_oiRTCompute.html) Setting up and running the ray trace calculation
+  * [s_opticsRTGridLines](http://imageval.com/iCAMscripts/optics/s_opticsRTGridLines.html) The ray trace optical model illustrated
+  * [s_opticsRTPSF](http://imageval.com/iCAMscripts/optics/s_opticsRTPSF.html) The ray trace point spread function (PSF)
+  * [s_opticsRTPSFView](http://imageval.com/iCAMscripts/optics/s_opticsRTPSFView.html) Calculating with the ray trace model (synthetic) 
+  * [s_opticsRTSynthetic](http://imageval.com/iCAMscripts/optics/s_opticsRTSynthetic.html) Ray trace optics model based on synthetic PSFs
 
 ### Distortion
-  * [[http://imageval.com/iCAMscripts/optics/t_opticsBarrelDistortion.html | t_opticsBarrelDistortion]] The Blasinski implementation of barrel distortion removal
+  * [t_opticsBarrelDistortion](http://imageval.com/iCAMtutorials/optics/t_opticsBarrelDistortion.html) The Blasinski implementation of barrel distortion removal
   
 ### Depth and defocus
-  * [[http://imageval.com/iCAMscripts/optics/s_opticsDepthDefocus.html | s_opticsDepthDefocus ]] Calculating defocus and depth of field
+  * [s_opticsDepthDefocus ](http://imageval.com/iCAMscripts/optics/s_opticsDepthDefocus.html) Calculating defocus and depth of field
