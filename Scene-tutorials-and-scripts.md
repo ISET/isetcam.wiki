@@ -2,6 +2,7 @@
 ### Tutorials and scene basics
 
   * [t_sceneIntroduction](http://imageval.com/Scripts/scene/t_sceneIntroduction.html) Describing the scene structure
+  * [t_sceneIntroduction](http://imageval.com/ICAMscripts/scene/t_sceneIntroduction.html) Describing the scene structure
   * [t_sceneSurfaceModels](http://imageval.com/Scripts/scene/t_sceneSurfaceModels.html) Use linear models to approximate surface reflectances
   * [s_sceneDemo](http://imageval.com/Scripts/scene/s_sceneDemo.html) Create and modify with scene parameters
   * [s_sceneExamples](http://imageval.com/Scripts/scene/s_sceneExamples.html) Examples of built-in scenes
