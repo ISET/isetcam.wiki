@@ -9,11 +9,11 @@ The Image Systems Engineering Toolbox for Cameras (**ISETCAM**) is a Matlab tool
 <img src="https://github.com/imageval/isetcam/wiki/images/ISETCAM-1.png" width="576" height="192">
 </p>
 
-ISET was sold through Imageval, but we shared it (freely) with many academic colleagues, including labs around the world and students who took our Stanford course in Image Systems Engineering. Our colleagues are using the software in innovative ways, integrating ISETCAM with quantitative computer graphics (PBRT), AR/VR design, machine learning applications for rendering (L3) and automotive sensor design. 
+ISET was sold through Imageval, but we shared it (freely) with many academic colleagues, including labs around the world and students who took our Stanford course in Image Systems Engineering. Our colleagues are using the software in innovative ways, integrating ISET with quantitative computer graphics (PBRT), AR/VR design, machine learning applications for rendering (L3) and automotive sensor design. 
 
 Today ISET has over 500 registered users in 80 companies, 9 research institutes, and 65 universities in 24 different countries. As the usage increases, we believe that keeping ISET commercial would slow progress.  This perception was reinforced by our experience with the [ISETBIO project](https://github.com/isetbio/isetbio/wiki), an effort that built on ISET to model the biology of the human visual system. Opening ISET to them sped progress.
 
-By creating ISETCAM repository, which includes the code that pertains to sensor and display models, we hope to support engineering reproducibility, provide educational tools for people entering the field, and speed progress in the exciting field of image systems engineering.
+By creating the ISETCAM repository, which includes the code that pertains to sensor and display models, we hope to support engineering reproducibility, provide educational tools for people entering the field, and speed progress in the exciting field of image systems engineering.
 
 Brian Wandell and Joyce Farrell
 
