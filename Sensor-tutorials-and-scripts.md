@@ -20,11 +20,11 @@
   * [s_sensorMicrolens](http://imageval.com/iCAMscripts/sensor/s_sensorMicrolens.html) Calculations for a microlens array on the sensor
 
 ### Color
-  * [[http://imageval.com/iCAMtutorials/sensor/t_sensorExposureColor.html | t_sensorExposureColor]]  Over-exposure causes color errors
-  * [[http://imageval.com/Scripts/sensor/t_sensorEstimation.html | t_sensorEstimation ]]  Review of sensor estimation for spectral QE (Psych 221)
-  * [[http://imageval.com/iCAMscripts/sensor/s_sensorCFA.html | s_sensorCFA ]] Change the CFA pattern
-  * [[http://imageval.com/iCAMscripts/sensor/s_sensorMCC.html | s_sensorMCC]] Converts the a tiff file into ISET sensor format.
-  * [[http://imageval.com/iCAMscripts/sensor/s_sensorPlotColorFilters.html | s_sensorPlotColorFilters]]  Plots the transmissivities of color filters
-  * [[http://imageval.com/iCAMscripts/sensor/s_sensorSpectralEstimation.html | s_sensorSpectralEstimation]] Estimate color filter responsivities
+  * [t_sensorExposureColor](http://imageval.com/iCAMtutorials/sensor/t_sensorExposureColor.html)  Over-exposure causes color errors
+  * [t_sensorEstimation](http://imageval.com/Scripts/sensor/t_sensorEstimation.html)  Review of sensor estimation for spectral QE (Psych 221)
+  * [s_sensorCFA](http://imageval.com/iCAMscripts/sensor/s_sensorCFA.html) Change the CFA pattern
+  * [s_sensorMCC](http://imageval.com/iCAMscripts/sensor/s_sensorMCC.html) Converts the a tiff file into ISET sensor format.
+  * [s_sensorPlotColorFilters](http://imageval.com/iCAMscripts/sensor/s_sensorPlotColorFilters.html) Plots the transmissivities of color filters
+  * [s_sensorSpectralEstimation](http://imageval.com/iCAMscripts/sensor/s_sensorSpectralEstimation.html) Estimate color filter responsivities
 
 
