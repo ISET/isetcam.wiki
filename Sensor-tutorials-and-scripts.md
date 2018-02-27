@@ -4,20 +4,20 @@
   * [s_sensorCountingPhotons](http://imageval.com/iCAMscripts/sensor/s_sensorCountingPhotons.html) Calculate the number of photons at a pixel
 
 ### Electrical analyses
-  * [[http://imageval.com/iCAMscripts/sensor/s_sensorRollingShutter.html |  s_sensorRollingShutter]]  Simulate rolling shutter effects
-  * [[http://imageval.com/Scripts/iCAMscripts/s_sensorAnalyzeDarkVoltage.html | s_sensorAnalyzeDarkVoltage ]] Simulating the measurement of sensor dark voltage
-  * [[http://imageval.com/iCAMscripts/sensor/s_sensorExternalAnalysis.html | s_sensorExternalAnalysis ]] Create a sensor with properties of your device
-  * [[http://imageval.com/iCAMscripts/sensor/s_sensorSNR.html | s_sensorSNR]] How pixel and sensor parameters influence sensor SNR
-  * [[http://imageval.com/iCAMscripts/sensor/s_sensorSpatialNoiseDSNU.html | s_sensorSpatialNoiseDSNU]] An experimental approach to measuring DSNU
-  * [[http://imageval.com/iCAMscripts/sensor/s_sensorSpatialNoisePRNU.html |  s_sensorSpatialNoisePRNU ]] Problems with the experimental approach of measuring PRNU
+  * [s_sensorRollingShutter](http://imageval.com/iCAMscripts/sensor/s_sensorRollingShutter.html)  Simulate rolling shutter effects
+  * [s_sensorAnalyzeDarkVoltage ](http://imageval.com/Scripts/iCAMscripts/s_sensorAnalyzeDarkVoltage.html) Simulating the measurement of sensor dark voltage
+  * [s_sensorExternalAnalysis ](http://imageval.com/iCAMscripts/sensor/s_sensorExternalAnalysis.html) Create a sensor with properties of your device
+  * [s_sensorSNR](http://imageval.com/iCAMscripts/sensor/s_sensorSNR.html) How pixel and sensor parameters influence sensor SNR
+  * [s_sensorSpatialNoiseDSNU](http://imageval.com/iCAMscripts/sensor/s_sensorSpatialNoiseDSNU.html) An experimental approach to measuring DSNU
+  * [s_sensorSpatialNoisePRNU ](http://imageval.com/iCAMscripts/sensor/s_sensorSpatialNoisePRNU.html) Problems with the experimental approach of measuring PRNU
 
 ### Spatial properties
-  * [[http://imageval.com/iCAMtutorials/sensor/t_sensorSpatialResolution.html | t_sensorSpatialResolution]] Illustration of pixel size (sensor spatial resolution) and aliasing  
-  * [[http://imageval.com/Scripts/sensor/s_sensorSizeResolution.html | s_sensorSizeResolution ]] Count pixels for a particular sensor (quarter-inch, half-inch)
-  * [[http://imageval.com/iCAMscripts/sensor/s_sensorStackedPixels.html | s_sensorStackedPixels]]  Simulate a sensor with stacked pixels, as in the Foveon sensor
-  * [[http://imageval.com/iCAMscripts/sensor/s_sensorHDR_PixelSize.html | s_sensorHDR_PixelSize ]] Simulate a sensor that combines data from multiple pixel sizes.
-  * [[http://imageval.com/iCAMscripts/sensor/s_sensorExposureCFA.html | s_sensorExposureCFA]]Experiments setting exposure separately for each color channel
-  * [[http://imageval.com/iCAMscripts/sensor/s_sensorMicrolens.html | s_sensorMicrolens]] Calculations for a microlens array on the sensor
+  * [t_sensorSpatialResolution](http://imageval.com/iCAMtutorials/sensor/t_sensorSpatialResolution.html) Illustration of pixel size (sensor spatial resolution) and aliasing  
+  * [s_sensorSizeResolution ](http://imageval.com/iCAMscripts/sensor/s_sensorSizeResolution.html) Count pixels for a particular sensor (quarter-inch, half-inch)
+  * [s_sensorStackedPixels](http://imageval.com/iCAMscripts/sensor/s_sensorStackedPixels.html)  Simulate a sensor with stacked pixels, as in the Foveon sensor
+  * [s_sensorHDR_PixelSize ](http://imageval.com/iCAMscripts/sensor/s_sensorHDR_PixelSize.html) Simulate a sensor that combines data from multiple pixel sizes.
+  * [s_sensorExposureCFA](http://imageval.com/iCAMscripts/sensor/s_sensorExposureCFA.html) Experiments setting exposure separately for each color channel
+  * [s_sensorMicrolens](http://imageval.com/iCAMscripts/sensor/s_sensorMicrolens.html) Calculations for a microlens array on the sensor
 
 ### Color
   * [[http://imageval.com/iCAMtutorials/sensor/t_sensorExposureColor.html | t_sensorExposureColor]]  Over-exposure causes color errors
