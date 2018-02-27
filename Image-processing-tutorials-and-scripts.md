@@ -16,7 +16,7 @@
 
 ### Files
   * [t_ipJPEGMonochrome](http://imageval.com/iCAMtutorials/image/t_ipJPEGMonochrome.html)  Introduction to JPEG compression, black and white case.
-  * [t_ipJPEGcolor](http://imageval.com/iCAMtutorials/image/t_ipJPEGcolor.html)] JPEG color compression review
+  * [t_ipJPEGcolor](http://imageval.com/iCAMtutorials/image/t_ipJPEGcolor.html) JPEG color compression review
   * [s_ipWrite](http://imageval.com/iCAMscripts/image/s_ipWrite.html) Illustrates how to write out a JPEG or TIFF image in a vcimage (ip)
 
 
