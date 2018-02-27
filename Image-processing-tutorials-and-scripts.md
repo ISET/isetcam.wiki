@@ -1,21 +1,22 @@
 ### Image Processing Introduction
-  * [[http://imageval.com/Scripts/image/t_ip.html | t_ip]] Illustrate how to control of the image processing routines
+  * [t_ip](http://imageval.com/iCAMtutorials/image/t_ip.html) Illustrate how to control of the image processing routines
 
 ### Spatial resolution
-  * [[http://imageval.com/Scripts/image/s_ipCircleMTF.html | s_ipCircleMTF]] s_ipCircleMTF
-  * [[http://imageval.com/Scripts/image/s_ipDisplayResolution.html | s_ipDisplayResolution]] Display and camera resolution compared
+  * [s_ipCircleMTF](http://imageval.com/iCAMscripts/image/s_ipCircleMTF.html) s_ipCircleMTF
+  * [s_ipDisplayResolution](http://imageval.com/iCAMscripts/image/s_ipDisplayResolution.html) Display and camera resolution compared
 
 ### Color and Illumination
-  * [[http://imageval.com/Scripts/image/s_ipIlluminantCorrection.html | s_ipIlluminantCorrection]] Under development - linear transform at end not yet working
-  * [[http://imageval.com/Scripts/image/s_ipSensorConversion.html | s_ipSensorConversion]] Calculate sensor conversion matrices for a surface reflectance chart.
-  * [[http://imageval.com/Scripts/image/s_ipHC2RGB.html | s_ipHC2RGB]] Create a series of waveband images from a multispectral object
+  * [s_ipIlluminantCorrection](http://imageval.com/iCAMscripts/image/s_ipIlluminantCorrection.html) Under development - linear transform at end not yet working
+  * [s_ipSensorConversion](http://imageval.com/iCAMscripts/image/s_ipSensorConversion.html) Calculate sensor conversion matrices for a surface reflectance chart.
+  * [s_ipHC2RGB](http://imageval.com/iCAMscripts/image/s_ipHC2RGB.html) Create a series of waveband images from a multispectral object
 
 ### Display
-  * [[http://imageval.com/Scripts/image/s_ipGamutReflectance.html | s_ipGamutReflectance ]] Experiment with changing the surface reflectances in the image
-  * [[http://imageval.com/Scripts/image/s_ipSRGB.html | s_ipSRGB]] sRGB is a standard display reference.
+  * [s_ipGamutReflectance ](http://imageval.com/iCAMscripts/image/s_ipGamutReflectance.html) Experiment with changing the surface reflectances in the image
+  * [s_ipSRGB](http://imageval.com/iCAMscripts/image/s_ipSRGB.html) sRGB is a standard display reference.
 
 ### Files
-  * [[http://imageval.com/Scripts/image/s_ipWrite.html | s_ipWrite]] Illustrates how to write out a JPEG or TIFF image in a vcimage (ip)
-  * [[http://imageval.com/Scripts/image/t_ipJPEGcolor.html |   t_ipJPEGcolor ]] JPEG color compression review
-  * [[http://imageval.com/Scripts/image/t_ipJPEGMonochrome.html | t_ipJPEGMonochrome]]  Introduction to JPEG compression, black and white case.
+  * [t_ipJPEGMonochrome](http://imageval.com/iCAMtutorials/image/t_ipJPEGMonochrome.html)  Introduction to JPEG compression, black and white case.
+  * [t_ipJPEGcolor ](http://imageval.com/iCAMtutorials/image/t_ipJPEGcolor.html)] JPEG color compression review
+  * [s_ipWrite](http://imageval.com/iCAMscripts/image/s_ipWrite.html) Illustrates how to write out a JPEG or TIFF image in a vcimage (ip)
+
 
