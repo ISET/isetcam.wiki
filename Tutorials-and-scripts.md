@@ -10,7 +10,7 @@ In the pages below, tutorials a name that in this format: **t_description**  Scr
 * [Scene](Scene-tutorials-and-scripts) - Introduction, spatial resolution, color and illumination, depth
 * [Optical image](OI-tutorials-and-scripts) - Diffraction, shift-invariant, wavefront, ray trace, distortion, depth and defocus
 * [Sensor](Sensor-tutorials-and-scripts) - Electrical, spatial properties, color, HDR, microlens, stacked pixels
-* [Image processing](Image-processing-tutorials-and-scripts) - 
+* [Image processing](Image-processing-tutorials-and-scripts) - Spatial resolution, color and illuminant, display rendering, file I/O
 * [Display](Display-tutorials-and-scripts) - Rendering
 * [Color](Color-tutorials-and-scripts) - Physics, color matching, illuminant, chromaticity, cielab
 * [Metrics](Metrics-tutorials-and-scripts)  - Color, noise, spatial resolution
