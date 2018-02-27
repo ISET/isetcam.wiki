@@ -6,4 +6,4 @@ GNU's Copyleft framework guarantees continued open access to software and its so
 
 ***
 
-[A description of open-source definitions](https://opensource.com/resources/what-open-source).
+[The opensource.com definition](https://opensource.com/resources/what-open-source).
