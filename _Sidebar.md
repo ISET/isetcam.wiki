@@ -4,6 +4,7 @@
 * [Optical image irradiance](oi-irradiance)
 * [Sensor](sensor)
 * [Image processing](image-processing)
+* [Metrics](Metrics)
 ***
 * [Tutorials and scripts](Tutorials-and-scripts)
 * [Related work](Related-published-work)
