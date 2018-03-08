@@ -19,14 +19,22 @@ Many of you will recognize this style as object-based programming.  The **isetca
 
 ## Computation
 As we work through the image processing pipeline, there is a computational method that converts between the different data representations.  For example, the scene radiance distribution is combined with the optics specification to create a sensor irradiance.  The computational code generally looks like this
-
-    scene = sceneCreate;
-    oi    = oiCreate('diffraction');
-    oi    = oiCompute(oi,scene);
-
+```
+scene = sceneCreate;
+oi    = oiCreate('diffraction');
+oi    = oiCompute(oi,scene);
+```
 This might be followed by
+```
+sensor = sensorCreate;
+sensor = sensorCompute(sensor,oi);
+```
+## Data management
 
-    sensor = sensorCreate;
-    sensor = sensorCompute(sensor,oi);
+ieAddObject()
+
+## Visualization
+
+sceneWindow;
 
 
