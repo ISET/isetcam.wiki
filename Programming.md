@@ -26,12 +26,13 @@ scene = sceneCreate;
 scene = sceneSet(scene,'fov',1);
 oi    = oiCreate('diffraction');
 oi    = oiCompute(oi,scene);
-ieAddObject(scene); sceneWindow;
+ieAddObject(scene); sceneWindow;   % Adds the scene and oi to the data management system
 ieAddObject(oi); oiWindow;
 ```
 <p align="center">
 <img src="https://github.com/imageval/isetcam/wiki/images/oiSceneMCC.png" width="640" height="210">
 </p>
+
 ## Data management
 
 ieAddObject()
