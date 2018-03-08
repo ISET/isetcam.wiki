@@ -7,8 +7,8 @@ ISETCAM is structured around a few key structures that represent important data 
 scene = sceneCreate('macbeth');      % Create a Macbeth color checker scene
 ieAddObject(scene);  sceneWindow;    % Visualize the scene in a window
 
-% Plot the radiance along a middle row
-rows  = sceneGet(scene,'rows');      % How many rows in this scene?
+% Plot the spectral radiance of the middle row
+rows  = sceneGet(scene,'rows');      
 scenePlot(scene,'hline radiance',[1,round(rows/2)]);   
 ```
 <p align="center">
