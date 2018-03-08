@@ -1,8 +1,5 @@
-This page summarizes the general programming conventions we follow in isetcam.  This conventions are also followed in the related projects (isetbio, isetlens, iset3d).  The principles are illustrated here.  More details are provided in the following pages.
-
+This page summarizes the **isetcam** programming conventions.  These conventions are also followed in the related projects (isetbio, isetlens, iset3d).  More details are provided in the following pages and in the comments within the code.
 ***
-
-
 ## Variable and function naming
 
 ## Data representation
