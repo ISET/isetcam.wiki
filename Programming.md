@@ -2,7 +2,7 @@ There are a few general rules that we follow in isetcam and the related projects
 
 ## Data representation
 
-ISETCAM is structured around a few key structures that represent important data within the image acquisition pipeline. These are the _scene, optical image, sensor, image processor and display_. The ISETCAM programming style creates these structures and use set/get functions to read and write their properties. There is also a plot function to help visualize parameters. By using isetcam structures properly, the code and analysis are much easier to understand.
+ISETCAM is structured around a few Matlab structures that represent important data within the image acquisition pipeline. These are the _scene, optical image, sensor, image processor and display_. The ISETCAM programming style creates these structures and use set/get functions to read and write their properties. There is also a plot function to help visualize parameters. By using isetcam structures properly, the code and analysis are much easier to understand.
 ```
 scene = sceneCreate('macbeth');      % Create a Macbeth color checker scene structure
 ieAddObject(scene);  sceneWindow;    % Visualize the scene in a window
