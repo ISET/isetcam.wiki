@@ -23,14 +23,15 @@ scenePlot(scene,'hline radiance',[1,round(rows/2)]);
 As we work through the image processing pipeline, there is a computational method that converts between the different data representations.  For example, the scene radiance distribution is combined with the optics specification to create a sensor irradiance.  The computational code generally looks like this
 ```
 scene = sceneCreate;
+scene = sceneSet(scene,'fov',1);
 oi    = oiCreate('diffraction');
 oi    = oiCompute(oi,scene);
+ieAddObject(scene); sceneWindow;
+ieAddObject(oi); oiWindow;
 ```
-This might be followed by
-```
-sensor = sensorCreate;
-sensor = sensorCompute(sensor,oi);
-```
+<p align="center">
+<img src="https://github.com/imageval/isetcam/wiki/images/oiSceneMCC.png" width="480" height="210">
+</p>
 ## Data management
 
 ieAddObject()
