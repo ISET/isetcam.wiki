@@ -4,7 +4,7 @@ There are a few general rules that we follow in isetcam and the related projects
 
 ISETCAM is structured around a few key structures that represent important data within the image acquisition pipeline. These are the _scene, optical image, sensor, image processor and display_. The ISETCAM programming style creates these structures and use set/get functions to read and write their properties. There is also a plot function to help visualize parameters. By using isetcam structures properly, the code and analysis are much easier to understand.
 ```
-scene = sceneCreate('radial lines'); % Create a particular scene; many types are possible
+scene = sceneCreate('macbeth'); % Create a particular scene; many types are possible
 scene = sceneSet(scene,'fov',10);    % Set field of view to 10 deg
 rows = sceneGet(scene,'rows');       % How many rows in this scene?
     
