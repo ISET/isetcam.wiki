@@ -1,4 +1,7 @@
-There are a few general rules that we follow in isetcam and the related projects (isetbio, isetlens, iset3d).  This page summarizes these ideas.
+This page summarizes the general programming conventions we follow in isetcam.  This conventions are also followed in the related projects (isetbio, isetlens, iset3d).  The principles are illustrated here.  More details are provided in the following pages.
+
+***
+
 
 ## Variable and function naming
 
