@@ -30,7 +30,7 @@ ieAddObject(scene); sceneWindow;
 ieAddObject(oi); oiWindow;
 ```
 <p align="center">
-<img src="https://github.com/imageval/isetcam/wiki/images/oiSceneMCC.png" width="480" height="210">
+<img src="https://github.com/imageval/isetcam/wiki/images/oiSceneMCC.png" width="640" height="210">
 </p>
 ## Data management
 
