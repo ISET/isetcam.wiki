@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Installation](Installation)
+* [Programming overview](Programming)
 * [Scene radiance](Scene-radiance)
 * [Optical image irradiance](oi-irradiance)
 * [Sensor](sensor)
