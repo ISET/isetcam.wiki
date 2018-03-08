@@ -12,8 +12,8 @@ rows  = sceneGet(scene,'rows');
 scenePlot(scene,'hline radiance',[1,round(rows/2)]);   
 ```
 <p align="center">
-<img src="https://github.com/imageval/isetcam/wiki/images/sceneMCC.png" width="288" height="192">
-<img src="https://github.com/imageval/isetcam/wiki/images/sceneRadiance.png" width="288" height="192">
+<img src="https://github.com/imageval/isetcam/wiki/images/sceneMCC.png" width="320" height="210">
+<img src="https://github.com/imageval/isetcam/wiki/images/sceneRadiance.png" width="320" height="210">
 </p>
 
 Many of you will recognize this style as object-based programming.  The **isetcam** programming style was set in 2003, before Matlab had a set of tools for building and maintaining classes. Despite being based on structures, rather than classes, the general principles are the same. For each object there are three fundamental operations: Create, set parameters, and get object parameters. The newer code in portions of isetbio and isetlens and iset3d use Matlab classes.
