@@ -1,21 +1,21 @@
-This page summarizes the **isetcam** programming conventions.  These conventions are also followed in the related projects (isetbio, isetlens, iset3d).  We are convinced that writing scripts that adhere to these conventions makes the code and analyses are much easier to understand.
-
-More details are provided in the following pages and in the comments within the code.
+* This page summarizes **isetcam** programming conventions; these are also followed in the related projects (isetbio, isetlens, iset3d).  Writing scripts that adhere to these conventions makes the code and analyses are much easier to understand.
+* Our work flow treats **isetcam** as a library (toolbox).  Specific projects rely on **isetcam** functions.  During the course of these projects we sometimes make changes to **isetcam** itself.
 ***
-## Names and documentation
-
-* **Function names:** nounVerb, say sceneCreate.  That way scene<TAB> produces all the functions that are relevant to the scene object.  The other way, createScene, would mean we find all the create functions.  Less desirable.
-* **Name space:**  most utilities are prepended by ie<>.  This has to do with the roots in image evaluation (imageval).
-* **Function documentation:** We are evolving towards the [function documentation standards in isetbio](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting). At present ```doc functionName``` generates useful help.
-* **Validation:** We aim to produce a validation function for each new features.  See ieRunValidateAll.
 
 ## Data and function organization
-**isetcam** is designed around a few Matlab structures that represent important data within the image acquisition pipeline: the _scene, optical image, sensor, image processor and display_. The **isetcam** programming style 
-* creates these structures (e.g., sensorCreate)
-* uses set/get functions to read and edit their properties (e.g., sensorGet)
-* uses a plot function to visualize parameters (e.g., sensorPlot)
-* uses a window function to bring up a graphical user interface (e.g. sensorWindow)
-* and has a compute function to combine the structure with other parts of the pipeline (e.g. sensorCompute)
+**isetcam** is designed around a few Matlab structures that represent important data within the image acquisition pipeline: the _scene, optical image, sensor, image processor and display_. The **isetcam** programming style uses
+* **create** to initiate the main structures (e.g., sensorCreate)
+* **set/get** to read and edit structure properties (e.g., sensorGet)
+* **compute** to combine the structure with other parts of the pipeline (e.g. sensorCompute)
+* **plot** to visualize parameters (e.g., sensorPlot)
+* **window** functions to bring up a graphical user interface (e.g. sensorWindow)
+
+## Names and documentation
+
+* **Function names:** nounVerb, say ```sceneCreate```.  That way scene<TAB> produces all the functions that are relevant to the scene object.  The other way, createScene, would mean we find all the create functions.  Less desirable.
+* **Name space:**  most utilities are prepended by ie<>, which has its roots in image evaluation (imageval).
+* **Documentation:** we are evolving towards the [function documentation standards in isetbio](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting). At present ```doc functionName``` generates useful help.
+* **Validation:** we aim for a validation function to test each basic feature.  We execute ```ieRunValidateAll``` before a git push.  We are aiming to automate continuous integration.
 
 ## Data management
 We often create multiple versions of a structure, say two types of sensors, so that we can compare them. We maintain a very simple database in the global environment where you can store these objects.  You can add, get, or replace an object in the data base using the ```ieAddObject(), ieGetObject, ieReplaceObject``` functions.
@@ -32,25 +32,27 @@ oi    = oiCompute(oi,scene);       % Compute the spectral irradiance
 ieAddObject(scene); sceneWindow;   % Add the scene and oi to the data management system
 ieAddObject(oi); oiWindow;         % and visualize
 ```
+In this case the scene is very small (1 deg fov), so the sharp scene spectral radiance (left) is blurred by the lens into an optical image spectral irradiance (right).
+
 <p align="center">
 <img src="https://github.com/imageval/isetcam/wiki/images/oiSceneMCC.png" width="640" height="210">
 </p>
 
 ## Plotting
-Here is another simple example that illustrates how to plot a result.  There are many plotting options.
-```
-scene = sceneCreate('macbeth');      % Create a Macbeth color checker scene structure
-ieAddObject(scene);  sceneWindow;    % Visualize the scene in a window
+In addition to viewing the image, there are many ways to plot values indicating true units. For example, to plot the spectral radiance along a horizontal line in the scene, you can use this code.
 
-% Plot the spectral radiance of the middle row
-rows  = sceneGet(scene,'rows');      
+```
+scene = sceneCreate('macbeth');     % Create a Macbeth color checker scene structure
+ieAddObject(scene);  sceneWindow;   % Visualize the scene in a window
+rows  = sceneGet(scene,'rows');     % Plot the middle row  
 scenePlot(scene,'hline radiance',[1,round(rows/2)]);   
 ```
 <p align="center">
 <img src="https://github.com/imageval/isetcam/wiki/images/sceneMCC.png" width="320" height="210">
 <img src="https://github.com/imageval/isetcam/wiki/images/sceneRadiance.png" width="320" height="210">
 </p>
+One axis in the mesh (right) shows the spatial position (mm) and the second axis shows the wavelength (nm).  The height of the mesh shows the radiance (q/s/sr/nm/m^2).
 
-## Historical note
-The **isetcam** programming style was set in 2003, before Matlab had a set of tools for building and maintaining classes. Despite being based on structures, the style is like object-based programming.  The newer code in isetbio and isetlens and iset3d use Matlab classes.  At some point in time, someone may convert the structures in isetcam into Matlab classes. It wouldn't be hard - but it would take time and testing.
+## Historical note - Matlab classes
+The **isetcam** programming style was set in 2003, before Matlab had a set of tools for building and maintaining classes. Despite being based on structures, the style emulates object-based programming.  The newer code in **isetbio** and **isetlens** and **iset3d** was written later and uses Matlab classes.  Someone may convert the **isetcam** structures into Matlab classes - it wouldn't be hard, but it would take time and testing.
 
