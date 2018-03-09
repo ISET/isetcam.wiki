@@ -1,11 +1,21 @@
 This page summarizes the **isetcam** programming conventions.  These conventions are also followed in the related projects (isetbio, isetlens, iset3d).  More details are provided in the following pages and in the comments within the code.
 ***
-## Variable and function naming
+## Names and documentation
+
+* **Function names:** nounVerb, say sceneCreate.  That way scene<TAB> produces all the functions that are relevant to the scene object.  The other way, createScene, would mean we find all the create functions.  Less desirable.
+* **Name space:**  most utilities are prepended by ie<>.  This has to do with the roots in image evaluation (imageval).
+* **Function documentation:** We are evolving towards the [function documentation standards in isetbio](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting). At present ```doc functionName``` generates useful help.
+* **Validation:** We aim to produce a validation function for each new features.  See ieRunValidateAll.
 
 ## Data representation
-**isetcam** is structured around a few Matlab structures that represent important data within the image acquisition pipeline. These are the _scene, optical image, sensor, image processor and display_. The isetcam programming style creates these structures and uses set/get functions to read and edit their properties, a plot function to visualize parameters, a window function to bring up a graphical user interface, and a compute function to combine the structure with other parts of the pipeline. 
+**isetcam** is designed around a few Matlab structures that represent important data within the image acquisition pipeline: the _scene, optical image, sensor, image processor and display_. The **isetcam** programming style 
+* creates these structures (e.g., sensorCreate)
+* uses set/get functions to read and edit their properties (e.g., sensorGet)
+* uses a plot function to visualize parameters (e.g., sensorPlot)
+* uses a window function to bring up a graphical user interface (e.g. sensorWindow)
+* and has a compute function to combine the structure with other parts of the pipeline (e.g. sensorCompute)
 
-By using isetcam structures properly, the code and analysis are much easier to understand.
+By using isetcam structures properly, the code and analyses are much easier to understand.
 ```
 scene = sceneCreate('macbeth');      % Create a Macbeth color checker scene structure
 ieAddObject(scene);  sceneWindow;    % Visualize the scene in a window
