@@ -1,4 +1,6 @@
-This page summarizes the **isetcam** programming conventions.  These conventions are also followed in the related projects (isetbio, isetlens, iset3d).  More details are provided in the following pages and in the comments within the code.
+This page summarizes the **isetcam** programming conventions.  These conventions are also followed in the related projects (isetbio, isetlens, iset3d).  We are convinced that writing scripts that adhere to these conventions makes the code and analyses are much easier to understand.
+
+More details are provided in the following pages and in the comments within the code.
 ***
 ## Names and documentation
 
@@ -7,7 +9,7 @@ This page summarizes the **isetcam** programming conventions.  These conventions
 * **Function documentation:** We are evolving towards the [function documentation standards in isetbio](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting). At present ```doc functionName``` generates useful help.
 * **Validation:** We aim to produce a validation function for each new features.  See ieRunValidateAll.
 
-## Data representation
+## Data and function organization
 **isetcam** is designed around a few Matlab structures that represent important data within the image acquisition pipeline: the _scene, optical image, sensor, image processor and display_. The **isetcam** programming style 
 * creates these structures (e.g., sensorCreate)
 * uses set/get functions to read and edit their properties (e.g., sensorGet)
@@ -15,7 +17,25 @@ This page summarizes the **isetcam** programming conventions.  These conventions
 * uses a window function to bring up a graphical user interface (e.g. sensorWindow)
 * and has a compute function to combine the structure with other parts of the pipeline (e.g. sensorCompute)
 
-By using isetcam structures properly, the code and analyses are much easier to understand.
+## Data management
+We often create multiple versions of a structure, say two types of sensors, so that we can compare them. We maintain a very simple database in the global environment where you can store these objects.  You can add, get, or replace an object in the data base using the ```ieAddObject(), ieGetObject, ieReplaceObject``` functions.
+
+## Visualization
+There is a graphical user interface for visualizing the key structures.  We find these GUIs to be particularly helpful for debugging.  A quick look at a structure in the GUI can reveal many important details.
+
+This simple example illustrates how the code feels
+```
+scene = sceneCreate('macbeth');    % Create a scene spectral radiance
+scene = sceneSet(scene,'fov',1);   % Give it a small field of view
+oi    = oiCreate('diffraction');   % Create some diffraction limited optics
+oi    = oiCompute(oi,scene);       % Compute the spectral irradiance
+ieAddObject(scene); sceneWindow;   % Add the scene and oi to the data management system
+ieAddObject(oi); oiWindow;         % and visualize
+```
+<p align="center">
+<img src="https://github.com/imageval/isetcam/wiki/images/oiSceneMCC.png" width="640" height="210">
+</p>
+
 ```
 scene = sceneCreate('macbeth');      % Create a Macbeth color checker scene structure
 ieAddObject(scene);  sceneWindow;    % Visualize the scene in a window
@@ -32,24 +52,8 @@ scenePlot(scene,'hline radiance',[1,round(rows/2)]);
 ## Computation
 As we work through the image processing pipeline, there is a computational method that converts between the different data representations.  For example, the scene radiance distribution is combined with the optics specification to create a sensor irradiance.  The computational code generally looks like this
 ```
-scene = sceneCreate;
-scene = sceneSet(scene,'fov',1);
-oi    = oiCreate('diffraction');
-oi    = oiCompute(oi,scene);
-ieAddObject(scene); sceneWindow;   % Adds the scene and oi to the data management system
-ieAddObject(oi); oiWindow;
-```
-<p align="center">
-<img src="https://github.com/imageval/isetcam/wiki/images/oiSceneMCC.png" width="640" height="210">
-</p>
 
-## Data management
 
-ieAddObject()
-
-## Visualization
-
-sceneWindow;
 
 
 ## Historical note
