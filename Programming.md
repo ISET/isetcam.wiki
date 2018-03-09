@@ -53,6 +53,11 @@ scenePlot(scene,'hline radiance',[1,round(rows/2)]);
 </p>
 One axis in the mesh (right) shows the spatial position (mm) and the second axis shows the wavelength (nm).  The height of the mesh shows the radiance (q/s/sr/nm/m^2).
 
+### Scripts, Tutorials, and Validation functions
+* Tutorials (t_<mainName>) teach about the code (```ieRunTutorialsAll```)
+* Scripts (s_<mainName>) illustrate basic operations (```ieRunScriptsAll```)
+* Validations (v_<mainName>) perform unit and regression tests (```ieRunValidationAll```)
+
 ## Historical note - Matlab classes
 The **isetcam** programming style was set in 2003, before Matlab had a set of tools for building and maintaining classes. Despite being based on structures, the style emulates object-based programming.  The newer code in **isetbio** and **isetlens** and **iset3d** was written later and uses Matlab classes.  Someone may convert the **isetcam** structures into Matlab classes - it wouldn't be hard, but it would take time and testing.
 
