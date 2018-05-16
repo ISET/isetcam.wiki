@@ -12,18 +12,25 @@ The [iset3d](https://github.com/isetcam/iset3d/wiki) methods also extend the cal
 
 When using **iset3d** it is typical to specify a lens and use the calculation to create an _optical image_. The **iset3d** code returns a _scene_ structure only if the user specifies a pinhole camera.  
 
-## Scene data and methods
+## Basic scene functions
 
-### sceneSet
+Like other ISETCAM structures, the _scene_ has these basic methods
 
-### sceneGet
+* sceneCreate  - Method that produces many different types of scenes for testing
+* sceneSet     - Set scene parameters (e.g., field of view, or mean luminance)
+* sceneGet     - Get scene parameters 
+* scenePlot    - Plot scene functions and parameters
+* sceneWindow  - Open up the scene graphical user interface (GUI), which can hold a collection of scenes
 
-### scenePlot
-
-### sceneWindow
+More information about the scene parameters and programming with scenes can be found in the [scene programming] wiki pages, and in the [scene Scripts and tutorials](Scene-tutorials-and-scripts).
 
 ### sceneFromFile
-The ISETCAM function `sceneFromFile` can read an RGB image and return a scene radiance structure. The algorithm implemented in `sceneFromFile` creates the scene spectral radiance that one would measure if (a) the RGB data are displayed on a monitor, and (b) the scene illumination is the monitor white point.  Here is the code in action.
+In addition to the many test functions implemented in **sceneCreate**, the ISETCAM function `sceneFromFile` can read an RGB image and return a scene radiance structure. This enables you to test camera features using almost any image as an input to the simulation. 
+
+The scene returned from an RGB image is not a physically precise description of the scene; it is just a useful way to produce a rough approximation. The algorithm implemented in `sceneFromFile` creates the scene spectral radiance that one would measure if (a) the RGB data are displayed on a monitor, and (b) the scene illumination is the monitor white point.  Hence, factors that depend on the true scene spectral radiance or on depth will not be properly represented in the scene. 
+Spatial patterns, light levels, and related effects will be represented.
+
+Here is the `sceneFromFile` code in action.
 
 ```
 d = displayCreate('LCD-Apple');
