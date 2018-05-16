@@ -41,4 +41,12 @@ rgb2 = sceneGet(scene,'rgb'); imshow(rgb2);
 <img src="https://github.com/iset/isetcam/wiki/images/sceneFromFile-CRTDell.png" width=256>
 </p>
 
+You can show the scene in a sceneWindow
+
+    ieAddObject(scene); sceneWindow;
+
+<p align="center">
+<img src="https://github.com/iset/isetcam/wiki/images/sceneFromFileWindow.png" width=512>
+</p>
+
 
