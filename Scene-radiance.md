@@ -27,8 +27,11 @@ Renderings produced by two display models can differ substantially.  Here is a c
 d = displayCreate('LCD-Apple');
 meanLuminance = 100;
 scene = sceneFromFile('eagle.jpg','rgb',meanLuminance,d);
-ieAddObject(scene);
-sceneWindow;
+rgb1 = sceneGet(scene,'rgb'); imshow(rgb1);
+
+d = displayCreate('CRT-Dell');
+scene = sceneFromFile('eagle.jpg','rgb',100,d);
+rgb2 = sceneGet(scene,'rgb'); imshow(rgb2);
 ```
 
 <p align="center">
