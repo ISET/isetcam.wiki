@@ -22,7 +22,7 @@ Like other ISETCAM structures, the _scene_ has these basic methods
 * scenePlot    - Plot scene functions and parameters
 * sceneWindow  - Open up the scene graphical user interface (GUI), which can hold a collection of scenes
 
-More information about the scene parameters and programming with scenes can be found in the [scene programming] wiki pages, and in the [scene Scripts and tutorials](Scene-tutorials-and-scripts).
+More information about the scene parameters and programming with scenes can be found in the [scene programming](scene-programming) wiki pages, and in the [scene Scripts and tutorials](Scene-tutorials-and-scripts).
 
 ### sceneFromFile
 In addition to the many test functions implemented in **sceneCreate**, the ISETCAM function `sceneFromFile` can read an RGB image and return a scene radiance structure. This enables you to test camera features using almost any image as an input to the simulation. 
