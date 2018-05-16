@@ -18,7 +18,18 @@ The [iset3d](https://github.com/isetcam/iset3d/wiki) methods extend the calculat
 
 ### sceneWindow
 
+### sceneFromFile
+ISETCAM can convert a typical RGB image into a scene radiance structure.  The method for doing the conversion is `sceneFromFile`.  It is impossible, of course, to create a true spectral radiance from an RGB image.  The idea in sceneFromFile is to create the spectral radiance that one would measure if (a) the RGB data are displayed on a monitor, and (b) the white point of the monitor is the scene illumination.
 
+Renderings produced by two display models can differ substantially.  Here is a comparison, created by the code snippets below.
+
+```
+d = displayCreate('LCD-Apple');
+meanLuminance = 100;
+scene = sceneFromFile('eagle.jpg','rgb',meanLuminance,d);
+ieAddObject(scene);
+sceneWindow;
+```
 
 
 
