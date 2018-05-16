@@ -30,9 +30,10 @@ scene = sceneFromFile('eagle.jpg','rgb',meanLuminance,d);
 ieAddObject(scene);
 sceneWindow;
 ```
+
 <p align="left">
-<img src="https://github.com/iset/isetcam/wiki/images/sceneFromFile-LCDApple.png" width="256" >
-<img src="https://github.com/iset/isetcam/wiki/images/sceneFromFile-CRTDell.png" width="256" >
+<img src="https://github.com/iset/isetcam/wiki/images/sceneFromFile-LCDApple.png">
 </p>
+<img src="https://github.com/iset/isetcam/wiki/images/sceneFromFile-CRTDell.png">
 
 
