@@ -6,7 +6,7 @@ The Image Systems Engineering Toolbox for Cameras (**ISETCAM**) is a Matlab tool
 * Calculate a calibrated (radiometric) representation of the rendered image
 
 <p align="center">
-<img src="https://github.com/imageval/isetcam/wiki/images/ISETCAM-1.png" width="576" height="192">
+<img src="https://github.com/iset/isetcam/wiki/images/ISETCAM-1.png" width="576" height="192">
 </p>
 
 ISET was (notice past tense) sold through ImageVal, but we shared it (freely) with many academic colleagues, including labs around the world and students who took our Stanford course in Image Systems Engineering. Our colleagues are using the software in innovative ways, integrating ISET with quantitative computer graphics (PBRT), AR/VR design, machine learning applications for rendering (L3) and automotive sensor design. 
