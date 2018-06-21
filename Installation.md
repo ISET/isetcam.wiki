@@ -19,7 +19,9 @@ If you are comfortable with git, and you want to develop extensively, you might 
 
 ## Related toolboxes
 * [iset3d toolbox](https://github.com/iset/iset3d/wiki).  Used to create 3D scenes.  This toolbox requires that you install [docker](https://github.com/iset/iset3d/wiki/Installation).
+* [isetcloud toolbox](https://github.com/iset/isetcloud/wiki).  Interface to Google Cloud Platform for running multiple 3D renderings and for machine-learning.
 * [isetlens toolbox](https://github.com/iset/isetlens/wiki).  Think about optics; analyze simple lens, create point spread functions.
+* [isetL3 toolbox](https://github.com/iset/isetL3/wiki).  An implementation of the L3 methods for learning image processing pipelines. [See patent and licensing information](https://github.com/iset/isetL3/wiki).
 * [isetbio toolbox](https://github.com/isetbio/isetbio/wiki).  Parallel toolbox designed to model the human eye. Differs in many ways, but shares certain features.
 * [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki). Used to access data stored on our Cloud storage (AWS).
 * [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox/wiki). Needed to run the validation code, which downloads validation data from the Cloud site.
