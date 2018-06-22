@@ -1,6 +1,5 @@
 * This page summarizes **isetcam** programming conventions; these are also followed in the related projects (isetbio, isetlens, iset3d,isetcloud).  Writing scripts that adhere to these conventions makes the code and analyses much easier to understand.
 * Our work flow treats **isetcam** as a library (toolbox).  Specific projects rely on **isetcam** functions.  During the course of these projects we sometimes make changes to **isetcam** itself.
-* **Namespace:** We prepend 'ie' to define a namespace for certain isetcam functions.  This comes from ImagEval, the work.  There are some functions that define a namespace using 'vc'; this arises from a time long ago when the project was called 'virtual camera'.
 ***
 
 ## Data and function organization
@@ -14,7 +13,7 @@
 ## Names and documentation
 
 * **Function names:** nounVerb, say ```sceneCreate```.  That way scene<TAB> produces all the functions that are relevant to the scene object.  The other way, createScene, would mean we find all the create functions.  Less desirable.
-* **Name space:**  most utilities are prepended by ie<>, which has its roots in image evaluation (imageval).
+* **Name space:**  most utilities are prepended by ie<>, which has its roots in image evaluation (imageval). There are some functions that prepend 'vc'; which arises from an even earlier time when the project was called 'virtual camera'.
 * **Documentation:** we are evolving towards the [function documentation standards in isetbio](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting). At present ```doc functionName``` generates useful help.
 * **Validation:** we aim for a validation function to test each basic feature.  We execute ```ieRunValidateAll``` before a git push.  We are aiming to automate continuous integration.
 
