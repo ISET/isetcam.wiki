@@ -1,5 +1,6 @@
-* This page summarizes **isetcam** programming conventions; these are also followed in the related projects (isetbio, isetlens, iset3d).  Writing scripts that adhere to these conventions makes the code and analyses are much easier to understand.
+* This page summarizes **isetcam** programming conventions; these are also followed in the related projects (isetbio, isetlens, iset3d,isetcloud).  Writing scripts that adhere to these conventions makes the code and analyses much easier to understand.
 * Our work flow treats **isetcam** as a library (toolbox).  Specific projects rely on **isetcam** functions.  During the course of these projects we sometimes make changes to **isetcam** itself.
+* **Namespace:** We prepend 'ie' to define a namespace for most isetcam functions.  This comes from ImagEval, the work.  There are some functions that define a namespace using 'vc'; this arises from a time long ago when the project was called 'virtual camera'.
 ***
 
 ## Data and function organization
