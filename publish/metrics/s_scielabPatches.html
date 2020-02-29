@@ -1,0 +1,224 @@
+
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+   <!--
+This HTML was auto-generated from MATLAB code.
+To make changes, update the MATLAB code and republish this document.
+      --><title>s_scielabPatches</title><meta name="generator" content="MATLAB 9.5"><link rel="schema.DC" href="http://purl.org/dc/elements/1.1/"><meta name="DC.date" content="2020-02-29"><meta name="DC.source" content="s_scielabPatches.m"><style type="text/css">
+html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,font,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none}:focus{outine:0}ins{text-decoration:none}del{text-decoration:line-through}table{border-collapse:collapse;border-spacing:0}
+
+html { min-height:100%; margin-bottom:1px; }
+html body { height:100%; margin:0px; font-family:Georgia, Helvetica, sans-serif; font-size:12px; color:#000; line-height:140%; background:#fff none; overflow-y:scroll; }
+html body td { vertical-align:top; text-align:left; }
+
+h1 { padding:0px; margin:0px 0px 25px; font-family:Arial, Helvetica, sans-serif; font-size:1.5em; color:#d55000; line-height:100%; font-weight:normal; }
+h2 { padding:0px; margin:0px 0px 8px; font-family:Arial, Helvetica, sans-serif; font-size:1.2em; color:#000; font-weight:bold; line-height:140%; border-bottom:1px solid #d6d4d4; display:block; }
+h3 { padding:0px; margin:0px 0px 5px; font-family:Arial, Helvetica, sans-serif; font-size:1.1em; color:#000; font-weight:bold; line-height:140%; }
+
+a { color:#005fce; text-decoration:none; }
+a:hover { color:#005fce; text-decoration:underline; }
+a:visited { color:#004aa0; text-decoration:none; }
+
+p { padding:0px; margin:0px 0px 20px; }
+img { padding:0px; margin:0px 0px 20px; border:none; }
+p img, pre img, tt img, li img, h1 img, h2 img { margin-bottom:0px; } 
+
+ul { padding:0px; margin:0px 0px 20px 23px; list-style:square; }
+ul li { padding:0px; margin:0px 0px 7px 0px; }
+ul li ul { padding:5px 0px 0px; margin:0px 0px 7px 23px; }
+ul li ol li { list-style:decimal; }
+ol { padding:0px; margin:0px 0px 20px 0px; list-style:decimal; }
+ol li { padding:0px; margin:0px 0px 7px 23px; list-style-type:decimal; }
+ol li ol { padding:5px 0px 0px; margin:0px 0px 7px 0px; }
+ol li ol li { list-style-type:lower-alpha; }
+ol li ul { padding-top:7px; }
+ol li ul li { list-style:square; }
+
+.content { font-size:1.2em; line-height:140%; padding: 20px; }
+
+pre, code { font-size:14px; }
+tt { font-size: 1.2em; }
+pre { margin:0px 0px 20px; }
+pre.codeinput { padding:10px; border:1px solid #d3d3d3; background:#f7f7f7; }
+pre.codeoutput { padding:10px 11px; margin:0px 0px 20px; color:#4c4c4c; }
+pre.error { color:red; }
+
+@media print { pre.codeinput, pre.codeoutput { word-wrap:break-word; width:100%; } }
+
+span.keyword { color:#0000FF }
+span.comment { color:#228B22 }
+span.string { color:#A020F0 }
+span.untermstring { color:#B20000 }
+span.syscmd { color:#B28C00 }
+
+.footer { width:auto; padding:10px 0px; margin:25px 0px 0px; border-top:1px dotted #878787; font-size:0.8em; line-height:140%; font-style:italic; color:#878787; text-align:left; float:none; }
+.footer p { margin:0px; }
+.footer a { color:#878787; }
+.footer a:hover { color:#878787; text-decoration:underline; }
+.footer a:visited { color:#878787; }
+
+table th { padding:7px 5px; text-align:left; vertical-align:middle; border: 1px solid #d6d4d4; font-weight:bold; }
+table td { padding:7px 5px; text-align:left; vertical-align:top; border:1px solid #d6d4d4; }
+
+
+
+
+
+  </style></head><body><div class="content"><h2>Contents</h2><div><ul><li><a href="#1">Calculate the CIELAB and S-CIELAB color difference for uniform patches.</a></li><li><a href="#2">Here is a standard uniform patch</a></li><li><a href="#3">Make a second uniform test field, but with a different color</a></li><li><a href="#5">Compute CIELAB difference</a></li><li><a href="#6">Compute S-CIELAB difference map</a></li><li><a href="#8">Compare delta E values</a></li><li><a href="#9">End</a></li></ul></div><h2 id="1">Calculate the CIELAB and S-CIELAB color difference for uniform patches.</h2><p>There is no difference because S-CIELAB was designed to match CIELAB in the uniform case.</p><p>There are differences, however, when there is spatial structure in the image and we compare a point-wise CIELAB with S-CIELAB.</p><p>See also:  s_scielabMTF - shows the effect of spatial frequency on the color difference measure.</p><p>Copyright Imageval 2012</p><pre class="codeinput"><span class="comment">%</span>
+ieInit
+</pre><h2 id="2">Here is a standard uniform patch</h2><pre class="codeinput">uStandard = sceneCreate(<span class="string">'uniform'</span>);
+<span class="comment">% vcAddAndSelectObject(uStandard); sceneWindow;</span>
+
+whiteXYZ    = sceneGet(uStandard,<span class="string">'illuminant xyz'</span>);
+illuminantE = sceneGet(uStandard,<span class="string">'illuminant energy'</span>);
+wave   = sceneGet(uStandard,<span class="string">'wave'</span>);
+nWave  = sceneGet(uStandard,<span class="string">'nwave'</span>);
+lambda = (1:nWave)/nWave;
+
+<span class="comment">% vcNewGraphWin; plot(wave,eAdjust1);</span>
+<span class="comment">% vcNewGraphWin; plot(wave,eAdjust2);</span>
+</pre><h2 id="3">Make a second uniform test field, but with a different color</h2><pre class="codeinput">[w1,w2] = meshgrid(-0.3:.1:.3,-0.3:.1:.3);
+wgts = [w1(:),w2(:)];
+nPairs = size(wgts,1);
+dE = ones(nPairs,1);
+dES = ones(nPairs,1);
+showBar = ieSessionGet(<span class="string">'waitbar'</span>);
+<span class="keyword">if</span> showBar, wBar = waitbar(0,<span class="string">'Patches'</span>); <span class="keyword">end</span>
+
+<span class="keyword">for</span> ii=1:size(wgts,1)
+</pre><pre class="codeinput">    <span class="keyword">if</span> showBar, wBar = waitbar(ii/size(wgts,1),wBar,<span class="string">'Patches'</span>); <span class="keyword">end</span>
+
+    w1 = wgts(ii,1); w2 = wgts(ii,2);
+    <span class="comment">% fprintf('Weights: %.2f, %.2f\n',w1,w2);</span>
+
+    <span class="comment">% Funny way to adjust the illuminant.  We should figure out a way that</span>
+    <span class="comment">% specifies the XYZ of the uniform field directly, without this kind of</span>
+    <span class="comment">% a cheap trick.</span>
+    eAdjust1 = w1*sin(2*pi*lambda);
+    eAdjust2 = w2*cos(2*pi*lambda);
+    newIlluminant = illuminantE .*  (w1*eAdjust1(:) + w2*eAdjust2(:) + 1);
+    uTest = sceneAdjustIlluminant(uStandard,newIlluminant);
+    <span class="comment">% vcAddAndSelectObject(uTest); sceneWindow;</span>
+</pre><h2 id="5">Compute CIELAB difference</h2><pre class="codeinput">    xyz1 = sceneGet(uStandard,<span class="string">'xyz'</span>);
+    xyz2 = sceneGet(uTest,<span class="string">'xyz'</span>);
+    tmp = deltaEab(xyz1,xyz2,whiteXYZ,<span class="string">'2000'</span>);
+    dE(ii) = mean(tmp(:));
+
+    <span class="comment">% fprintf('Mean delta E for S-CIELAB %f\n',mean(dE(:)));</span>
+    <span class="comment">% vcNewGraphWin; mesh(dE)</span>
+    <span class="comment">% mean(RGB2XWFormat(xyz1))</span>
+    <span class="comment">% mean(RGB2XWFormat(xyz2))</span>
+</pre><h2 id="6">Compute S-CIELAB difference map</h2><pre class="codeinput">    tmp = scielab(xyz1,xyz2,whiteXYZ,scParams);
+    dES(ii) = mean(tmp(:));
+    <span class="comment">% fprintf('Mean delta E for S-CIELAB %f\n',mean(dES(:)));</span>
+</pre><pre class="codeinput"><span class="keyword">end</span>
+<span class="keyword">if</span> showBar, close(wBar); <span class="keyword">end</span>
+
+<span class="comment">% vcNewGraphWin; mesh(dES)</span>
+<span class="comment">% mean(RGB2XWFormat(xyz1))</span>
+<span class="comment">% mean(RGB2XWFormat(xyz2))</span>
+</pre><h2 id="8">Compare delta E values</h2><pre class="codeinput">vcNewGraphWin;
+plot(dE(:),dES(:),<span class="string">'o'</span>)
+title(<span class="string">'CIELAB vs. SCIELAB for uniform patches'</span>)
+xlabel(<span class="string">'CIELAB \Delta E'</span>)
+ylabel(<span class="string">'SCIELAB \Delta E'</span>)
+axis <span class="string">on</span>; grid <span class="string">on</span>; identityLine;
+
+<span class="comment">% Store a hash of the quantized dES values.</span>
+s = 2; hsh = s * round(dES/s);
+assert(isequal(md5(sprintf(<span class="string">'%s'</span>,hsh)),<span class="string">'00347c470fdb59dc96ddf0e53797b46a'</span>))
+</pre><img vspace="5" hspace="5" src="s_scielabPatches_01.png" alt=""> <h2 id="9">End</h2><p class="footer"><br><a href="https://www.mathworks.com/products/matlab/">Published with MATLAB&reg; R2018b</a><br></p></div><!--
+##### SOURCE BEGIN #####
+%% Calculate the CIELAB and S-CIELAB color difference for uniform patches.
+%
+% There is no difference because S-CIELAB was designed to match CIELAB in
+% the uniform case.
+% 
+% There are differences, however, when there is spatial structure in the
+% image and we compare a point-wise CIELAB with S-CIELAB.
+%
+% See also:  s_scielabMTF - shows the effect of spatial frequency on the
+% color difference measure.
+%
+% Copyright Imageval 2012
+
+%
+ieInit
+
+%%  Here is a standard uniform patch
+uStandard = sceneCreate('uniform');
+% vcAddAndSelectObject(uStandard); sceneWindow;
+
+whiteXYZ    = sceneGet(uStandard,'illuminant xyz');
+illuminantE = sceneGet(uStandard,'illuminant energy');
+wave   = sceneGet(uStandard,'wave');
+nWave  = sceneGet(uStandard,'nwave');
+lambda = (1:nWave)/nWave;
+
+% vcNewGraphWin; plot(wave,eAdjust1);
+% vcNewGraphWin; plot(wave,eAdjust2);
+
+%% Make a second uniform test field, but with a different color
+[w1,w2] = meshgrid(-0.3:.1:.3,-0.3:.1:.3);
+wgts = [w1(:),w2(:)];
+nPairs = size(wgts,1);
+dE = ones(nPairs,1);
+dES = ones(nPairs,1);
+showBar = ieSessionGet('waitbar');
+if showBar, wBar = waitbar(0,'Patches'); end
+
+for ii=1:size(wgts,1)
+    if showBar, wBar = waitbar(ii/size(wgts,1),wBar,'Patches'); end
+
+    w1 = wgts(ii,1); w2 = wgts(ii,2);
+    % fprintf('Weights: %.2f, %.2f\n',w1,w2);
+    
+    % Funny way to adjust the illuminant.  We should figure out a way that
+    % specifies the XYZ of the uniform field directly, without this kind of
+    % a cheap trick.
+    eAdjust1 = w1*sin(2*pi*lambda);
+    eAdjust2 = w2*cos(2*pi*lambda);
+    newIlluminant = illuminantE .*  (w1*eAdjust1(:) + w2*eAdjust2(:) + 1);
+    uTest = sceneAdjustIlluminant(uStandard,newIlluminant);
+    % vcAddAndSelectObject(uTest); sceneWindow;
+    
+    %% Compute CIELAB difference
+    xyz1 = sceneGet(uStandard,'xyz');
+    xyz2 = sceneGet(uTest,'xyz');
+    tmp = deltaEab(xyz1,xyz2,whiteXYZ,'2000');
+    dE(ii) = mean(tmp(:));
+    
+    % fprintf('Mean delta E for S-CIELAB %f\n',mean(dE(:)));
+    % vcNewGraphWin; mesh(dE)
+    % mean(RGB2XWFormat(xyz1))
+    % mean(RGB2XWFormat(xyz2))
+    
+    %% Compute S-CIELAB difference map
+    tmp = scielab(xyz1,xyz2,whiteXYZ,scParams);
+    dES(ii) = mean(tmp(:));
+    % fprintf('Mean delta E for S-CIELAB %f\n',mean(dES(:)));
+end
+if showBar, close(wBar); end
+
+% vcNewGraphWin; mesh(dES)
+% mean(RGB2XWFormat(xyz1))
+% mean(RGB2XWFormat(xyz2))
+
+%% Compare delta E values
+vcNewGraphWin;
+plot(dE(:),dES(:),'o')
+title('CIELAB vs. SCIELAB for uniform patches')
+xlabel('CIELAB \Delta E')
+ylabel('SCIELAB \Delta E')
+axis on; grid on; identityLine;
+
+% Store a hash of the quantized dES values.
+s = 2; hsh = s * round(dES/s);
+assert(isequal(md5(sprintf('%s',hsh)),'00347c470fdb59dc96ddf0e53797b46a'))
+
+
+%% End
+##### SOURCE END #####
+--></body></html>

@@ -1,0 +1,318 @@
+
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+   <!--
+This HTML was auto-generated from MATLAB code.
+To make changes, update the MATLAB code and republish this document.
+      --><title>Use linear models to approximate surface reflectances</title><meta name="generator" content="MATLAB 9.5"><link rel="schema.DC" href="http://purl.org/dc/elements/1.1/"><meta name="DC.date" content="2020-02-29"><meta name="DC.source" content="t_sceneSurfaceModels.m"><style type="text/css">
+html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,font,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none}:focus{outine:0}ins{text-decoration:none}del{text-decoration:line-through}table{border-collapse:collapse;border-spacing:0}
+
+html { min-height:100%; margin-bottom:1px; }
+html body { height:100%; margin:0px; font-family:Georgia, Helvetica, sans-serif; font-size:12px; color:#000; line-height:140%; background:#fff none; overflow-y:scroll; }
+html body td { vertical-align:top; text-align:left; }
+
+h1 { padding:0px; margin:0px 0px 25px; font-family:Arial, Helvetica, sans-serif; font-size:1.5em; color:#d55000; line-height:100%; font-weight:normal; }
+h2 { padding:0px; margin:0px 0px 8px; font-family:Arial, Helvetica, sans-serif; font-size:1.2em; color:#000; font-weight:bold; line-height:140%; border-bottom:1px solid #d6d4d4; display:block; }
+h3 { padding:0px; margin:0px 0px 5px; font-family:Arial, Helvetica, sans-serif; font-size:1.1em; color:#000; font-weight:bold; line-height:140%; }
+
+a { color:#005fce; text-decoration:none; }
+a:hover { color:#005fce; text-decoration:underline; }
+a:visited { color:#004aa0; text-decoration:none; }
+
+p { padding:0px; margin:0px 0px 20px; }
+img { padding:0px; margin:0px 0px 20px; border:none; }
+p img, pre img, tt img, li img, h1 img, h2 img { margin-bottom:0px; } 
+
+ul { padding:0px; margin:0px 0px 20px 23px; list-style:square; }
+ul li { padding:0px; margin:0px 0px 7px 0px; }
+ul li ul { padding:5px 0px 0px; margin:0px 0px 7px 23px; }
+ul li ol li { list-style:decimal; }
+ol { padding:0px; margin:0px 0px 20px 0px; list-style:decimal; }
+ol li { padding:0px; margin:0px 0px 7px 23px; list-style-type:decimal; }
+ol li ol { padding:5px 0px 0px; margin:0px 0px 7px 0px; }
+ol li ol li { list-style-type:lower-alpha; }
+ol li ul { padding-top:7px; }
+ol li ul li { list-style:square; }
+
+.content { font-size:1.2em; line-height:140%; padding: 20px; }
+
+pre, code { font-size:14px; }
+tt { font-size: 1.2em; }
+pre { margin:0px 0px 20px; }
+pre.codeinput { padding:10px; border:1px solid #d3d3d3; background:#f7f7f7; }
+pre.codeoutput { padding:10px 11px; margin:0px 0px 20px; color:#4c4c4c; }
+pre.error { color:red; }
+
+@media print { pre.codeinput, pre.codeoutput { word-wrap:break-word; width:100%; } }
+
+span.keyword { color:#0000FF }
+span.comment { color:#228B22 }
+span.string { color:#A020F0 }
+span.untermstring { color:#B20000 }
+span.syscmd { color:#B28C00 }
+
+.footer { width:auto; padding:10px 0px; margin:25px 0px 0px; border-top:1px dotted #878787; font-size:0.8em; line-height:140%; font-style:italic; color:#878787; text-align:left; float:none; }
+.footer p { margin:0px; }
+.footer a { color:#878787; }
+.footer a:hover { color:#878787; text-decoration:underline; }
+.footer a:visited { color:#878787; }
+
+table th { padding:7px 5px; text-align:left; vertical-align:middle; border: 1px solid #d6d4d4; font-weight:bold; }
+table td { padding:7px 5px; text-align:left; vertical-align:top; border:1px solid #d6d4d4; }
+
+
+
+
+
+  </style></head><body><div class="content"><h1>Use linear models to approximate surface reflectances</h1><!--introduction--><p>Frequently we want to compress the spectral data.  Linear models are one way to achieve good approximations to the original reflectance data but use many fewer numbers.</p><p>We create linear basis functions for the Gretag/Macbeth color checker surface reflectance functions.  This script illustrates how to</p><div><ul><li>Read reflectances</li><li>Create the basis functions</li><li>Approximate the original functions</li><li>Render images of the approximation</li></ul></div><p>See also: ieReadSpectra, macbethReadReflectance, imageFlip</p><p>Copyright ImagEval Consultants, LLC, 2009.</p><!--/introduction--><h2>Contents</h2><div><ul><li><a href="#2">Read the Gretag/Macbeth ColorChecker reflectance spectra</a></li><li><a href="#3">Use SVD to create a linear model decomposition from the spectra</a></li><li><a href="#4">Illustrate the linear model approximations</a></li><li><a href="#5">Load XYZ and choose a light for the rendering experiments</a></li><li><a href="#6">Render the images from the lower dimensional models</a></li><li><a href="#7">Create the full rendering (no linear model approximation)</a></li></ul></div><pre class="codeinput">ieInit
+</pre><h2 id="2">Read the Gretag/Macbeth ColorChecker reflectance spectra</h2><pre class="codeinput"><span class="comment">% Read</span>
+wave = 400:10:700;    <span class="comment">% nanometers</span>
+macbethReflectance = macbethReadReflectance(wave);
+
+<span class="comment">% Plot</span>
+vcNewGraphWin;
+p = plot(wave,macbethReflectance);
+set(p,<span class="string">'linewidth'</span>,1);
+t = xlabel(<span class="string">'Wavelength (nm)'</span>); set(t,<span class="string">'fontname'</span>,<span class="string">'Georgia'</span>)
+t = ylabel(<span class="string">'Reflectance'</span>); set(t,<span class="string">'fontname'</span>,<span class="string">'Georgia'</span>)
+grid <span class="string">on</span>
+</pre><img vspace="5" hspace="5" src="t_sceneSurfaceModels_01.png" alt=""> <h2 id="3">Use SVD to create a linear model decomposition from the spectra</h2><pre class="codeinput"><span class="comment">% Build the linear model using the singular value decomposition</span>
+[U, S, V] = svd(macbethReflectance);
+
+<span class="comment">% It is also reasonable to build models by first removing the mean.</span>
+<span class="comment">%  mn = mean(macbethReflectance,2);</span>
+<span class="comment">%  tmp = macbethReflectance - repmat(mn,[1,size(macbethReflectance,2)]);</span>
+<span class="comment">%  [U S V] = svd(tmp);</span>
+<span class="comment">%  U = [mn(:), U(:,1:3)];</span>
+<span class="comment">% These basis functions are a lot like the simple SVD functions.</span>
+
+<span class="comment">% The columns of U are the basis functions It is nice to make them more</span>
+<span class="comment">% positive than negative, on balance.</span>
+<span class="keyword">if</span> sum(U(:,1)) &lt; 0, U = -1*U; <span class="keyword">end</span>
+
+vcNewGraphWin;
+<span class="keyword">for</span> ii=1:4
+    subplot(2,2,ii)
+    p = plot(wave,U(:,ii)); set(p,<span class="string">'linewidth'</span>,2)
+    grid <span class="string">on</span>;
+<span class="keyword">end</span>
+subplot(2,2,1)
+t = xlabel(<span class="string">'Wavelength (nm)'</span>); set(t,<span class="string">'fontname'</span>,<span class="string">'Georgia'</span>)
+t = ylabel(<span class="string">'Reflectance'</span>); set(t,<span class="string">'fontname'</span>,<span class="string">'Georgia'</span>)
+</pre><img vspace="5" hspace="5" src="t_sceneSurfaceModels_02.png" alt=""> <h2 id="4">Illustrate the linear model approximations</h2><pre class="codeinput">[U, S, V] = svd(macbethReflectance);
+W = S*V';
+hdl = vcNewGraphWin;
+<span class="keyword">for</span> nDims=1:3
+    subplot(2,2,nDims)
+    list = 1:nDims;
+    approxRef = U(:,list)*W(list,:);
+    plot(wave,approxRef)
+    set(gca,<span class="string">'fontName'</span>,<span class="string">'Georgia'</span>)
+    grid <span class="string">on</span>
+    set(gca,<span class="string">'ylim'</span>,[-0.2 1.2])
+<span class="keyword">end</span>
+
+subplot(2,2,4)
+plot(wave,macbethReflectance);
+set(gca,<span class="string">'ylim'</span>,[-0.2 1.2])
+grid <span class="string">on</span>
+set(gca,<span class="string">'fontName'</span>,<span class="string">'Georgia'</span>)
+
+subplot(2,2,1)
+t = xlabel(<span class="string">'Wavelength (nm)'</span>); set(t,<span class="string">'fontname'</span>,<span class="string">'Georgia'</span>)
+t = ylabel(<span class="string">'Reflectance'</span>); set(t,<span class="string">'fontname'</span>,<span class="string">'Georgia'</span>)
+</pre><img vspace="5" hspace="5" src="t_sceneSurfaceModels_03.png" alt=""> <h2 id="5">Load XYZ and choose a light for the rendering experiments</h2><pre class="codeinput">XYZ = ieReadSpectra(<span class="string">'XYZ'</span>,wave);
+lgt = ieReadSpectra(<span class="string">'D65'</span>,wave);
+
+<span class="comment">% Plot the light</span>
+vcNewGraphWin;
+plot(wave,lgt); grid <span class="string">on</span>
+xlabel(<span class="string">'Wavelength (nm)'</span>); ylabel(<span class="string">'Relative power'</span>);
+
+<span class="comment">% Or try these lights instead</span>
+<span class="comment">% lgt  = ieReadSpectra('tungsten',wave);</span>
+<span class="comment">% lgt  = ieReadSpectra('FluorescentOffice',wave);</span>
+<span class="comment">% lgt  = ieReadSpectra('Fluorescent2',wave);</span>
+<span class="comment">% lgt  = ieReadSpectra('Fluorescent7',wave);</span>
+<span class="comment">% lgt  = ieReadSpectra('Fluorescent11',wave);</span>
+</pre><img vspace="5" hspace="5" src="t_sceneSurfaceModels_04.png" alt=""> <h2 id="6">Render the images from the lower dimensional models</h2><pre class="codeinput">[U, S, V] = svd(macbethReflectance);
+W = S*V';
+vcNewGraphWin;
+<span class="keyword">for</span> nDims= 1:4  <span class="comment">%5:8 %</span>
+
+    list = 1:nDims;
+
+    <span class="comment">% Render for this light, nDims, and set peak Y to 100</span>
+    mccXYZ = XYZ'*diag(lgt)*U(:,list)*W(list,:);
+    mx = max(mccXYZ(2,:)); mccXYZ = 100*(mccXYZ/mx);
+
+    <span class="comment">% Pack it into an RGB format</span>
+    imRGB = xyz2srgb(XW2RGBFormat(mccXYZ',4,6));
+    imRGB = imageFlip(imRGB,<span class="string">'updown'</span>);
+    imRGB = imageFlip(imRGB,<span class="string">'leftright'</span>);
+
+    <span class="comment">%</span>
+    subplot(3,2,nDims)
+    imagesc(imRGB); axis <span class="string">image</span>
+    set(gca,<span class="string">'xtick'</span>,[],<span class="string">'ytick'</span>,[])
+    title(sprintf(<span class="string">'N = %.0f'</span>,nDims))
+<span class="keyword">end</span>
+</pre><img vspace="5" hspace="5" src="t_sceneSurfaceModels_05.png" alt=""> <h2 id="7">Create the full rendering (no linear model approximation)</h2><pre class="codeinput">subplot(3,2,5)
+mccXYZ = XYZ'*diag(lgt)*U*W;
+mx = max(mccXYZ(2,:)); mccXYZ = 100*(mccXYZ/mx);
+imRGB = xyz2srgb(XW2RGBFormat(mccXYZ',4,6));
+imRGB = imageFlip(imRGB,<span class="string">'updown'</span>);
+imRGB = imageFlip(imRGB,<span class="string">'leftright'</span>);
+imagesc(imRGB); axis <span class="string">image</span>
+set(gca,<span class="string">'xtick'</span>,[],<span class="string">'ytick'</span>,[])
+title(sprintf(<span class="string">'Full rendering'</span>))
+</pre><img vspace="5" hspace="5" src="t_sceneSurfaceModels_06.png" alt=""> <p class="footer"><br><a href="https://www.mathworks.com/products/matlab/">Published with MATLAB&reg; R2018b</a><br></p></div><!--
+##### SOURCE BEGIN #####
+%% Use linear models to approximate surface reflectances
+%
+% Frequently we want to compress the spectral data.  Linear
+% models are one way to achieve good approximations to the
+% original reflectance data but use many fewer numbers.
+%
+% We create linear basis functions for the Gretag/Macbeth color
+% checker surface reflectance functions.  This script illustrates
+% how to
+%
+% * Read reflectances
+% * Create the basis functions
+% * Approximate the original functions
+% * Render images of the approximation
+%
+% See also: ieReadSpectra, macbethReadReflectance, imageFlip
+%
+% Copyright ImagEval Consultants, LLC, 2009.
+
+%%
+ieInit
+
+%% Read the Gretag/Macbeth ColorChecker reflectance spectra
+
+% Read
+wave = 400:10:700;    % nanometers
+macbethReflectance = macbethReadReflectance(wave);
+
+% Plot
+vcNewGraphWin;
+p = plot(wave,macbethReflectance);
+set(p,'linewidth',1);
+t = xlabel('Wavelength (nm)'); set(t,'fontname','Georgia')
+t = ylabel('Reflectance'); set(t,'fontname','Georgia')
+grid on
+
+%% Use SVD to create a linear model decomposition from the spectra
+%
+
+% Build the linear model using the singular value decomposition
+[U, S, V] = svd(macbethReflectance);
+
+% It is also reasonable to build models by first removing the mean.
+%  mn = mean(macbethReflectance,2);
+%  tmp = macbethReflectance - repmat(mn,[1,size(macbethReflectance,2)]);
+%  [U S V] = svd(tmp);
+%  U = [mn(:), U(:,1:3)];
+% These basis functions are a lot like the simple SVD functions.
+
+% The columns of U are the basis functions It is nice to make them more
+% positive than negative, on balance.  
+if sum(U(:,1)) < 0, U = -1*U; end
+
+vcNewGraphWin;
+for ii=1:4
+    subplot(2,2,ii)
+    p = plot(wave,U(:,ii)); set(p,'linewidth',2)
+    grid on;
+end
+subplot(2,2,1)
+t = xlabel('Wavelength (nm)'); set(t,'fontname','Georgia')
+t = ylabel('Reflectance'); set(t,'fontname','Georgia')
+
+%% Illustrate the linear model approximations
+
+[U, S, V] = svd(macbethReflectance);
+W = S*V';
+hdl = vcNewGraphWin;
+for nDims=1:3
+    subplot(2,2,nDims)
+    list = 1:nDims;
+    approxRef = U(:,list)*W(list,:);
+    plot(wave,approxRef)
+    set(gca,'fontName','Georgia')
+    grid on
+    set(gca,'ylim',[-0.2 1.2])
+end
+
+subplot(2,2,4)
+plot(wave,macbethReflectance);
+set(gca,'ylim',[-0.2 1.2])
+grid on
+set(gca,'fontName','Georgia')
+
+subplot(2,2,1)
+t = xlabel('Wavelength (nm)'); set(t,'fontname','Georgia')
+t = ylabel('Reflectance'); set(t,'fontname','Georgia')
+
+%% Load XYZ and choose a light for the rendering experiments
+
+XYZ = ieReadSpectra('XYZ',wave);
+lgt = ieReadSpectra('D65',wave);  
+
+% Plot the light
+vcNewGraphWin; 
+plot(wave,lgt); grid on
+xlabel('Wavelength (nm)'); ylabel('Relative power');
+
+% Or try these lights instead
+% lgt  = ieReadSpectra('tungsten',wave);
+% lgt  = ieReadSpectra('FluorescentOffice',wave); 
+% lgt  = ieReadSpectra('Fluorescent2',wave); 
+% lgt  = ieReadSpectra('Fluorescent7',wave); 
+% lgt  = ieReadSpectra('Fluorescent11',wave);
+
+%% Render the images from the lower dimensional models
+
+[U, S, V] = svd(macbethReflectance);
+W = S*V';
+vcNewGraphWin; 
+for nDims= 1:4  %5:8 %
+
+    list = 1:nDims;
+    
+    % Render for this light, nDims, and set peak Y to 100
+    mccXYZ = XYZ'*diag(lgt)*U(:,list)*W(list,:);
+    mx = max(mccXYZ(2,:)); mccXYZ = 100*(mccXYZ/mx);
+
+    % Pack it into an RGB format
+    imRGB = xyz2srgb(XW2RGBFormat(mccXYZ',4,6));
+    imRGB = imageFlip(imRGB,'updown');
+    imRGB = imageFlip(imRGB,'leftright');
+
+    % 
+    subplot(3,2,nDims)
+    imagesc(imRGB); axis image
+    set(gca,'xtick',[],'ytick',[])
+    title(sprintf('N = %.0f',nDims))
+end
+
+%% Create the full rendering (no linear model approximation)
+subplot(3,2,5)
+mccXYZ = XYZ'*diag(lgt)*U*W;
+mx = max(mccXYZ(2,:)); mccXYZ = 100*(mccXYZ/mx);
+imRGB = xyz2srgb(XW2RGBFormat(mccXYZ',4,6));
+imRGB = imageFlip(imRGB,'updown');
+imRGB = imageFlip(imRGB,'leftright');
+imagesc(imRGB); axis image
+set(gca,'xtick',[],'ytick',[])
+title(sprintf('Full rendering'))
+
+%% 
+
+
+##### SOURCE END #####
+--></body></html>

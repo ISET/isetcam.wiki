@@ -1,0 +1,186 @@
+
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+   <!--
+This HTML was auto-generated from MATLAB code.
+To make changes, update the MATLAB code and republish this document.
+      --><title>Using the oiCompute function</title><meta name="generator" content="MATLAB 9.5"><link rel="schema.DC" href="http://purl.org/dc/elements/1.1/"><meta name="DC.date" content="2020-02-29"><meta name="DC.source" content="t_oiCompute.m"><style type="text/css">
+html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,font,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none}:focus{outine:0}ins{text-decoration:none}del{text-decoration:line-through}table{border-collapse:collapse;border-spacing:0}
+
+html { min-height:100%; margin-bottom:1px; }
+html body { height:100%; margin:0px; font-family:Georgia, Helvetica, sans-serif; font-size:12px; color:#000; line-height:140%; background:#fff none; overflow-y:scroll; }
+html body td { vertical-align:top; text-align:left; }
+
+h1 { padding:0px; margin:0px 0px 25px; font-family:Arial, Helvetica, sans-serif; font-size:1.5em; color:#d55000; line-height:100%; font-weight:normal; }
+h2 { padding:0px; margin:0px 0px 8px; font-family:Arial, Helvetica, sans-serif; font-size:1.2em; color:#000; font-weight:bold; line-height:140%; border-bottom:1px solid #d6d4d4; display:block; }
+h3 { padding:0px; margin:0px 0px 5px; font-family:Arial, Helvetica, sans-serif; font-size:1.1em; color:#000; font-weight:bold; line-height:140%; }
+
+a { color:#005fce; text-decoration:none; }
+a:hover { color:#005fce; text-decoration:underline; }
+a:visited { color:#004aa0; text-decoration:none; }
+
+p { padding:0px; margin:0px 0px 20px; }
+img { padding:0px; margin:0px 0px 20px; border:none; }
+p img, pre img, tt img, li img, h1 img, h2 img { margin-bottom:0px; } 
+
+ul { padding:0px; margin:0px 0px 20px 23px; list-style:square; }
+ul li { padding:0px; margin:0px 0px 7px 0px; }
+ul li ul { padding:5px 0px 0px; margin:0px 0px 7px 23px; }
+ul li ol li { list-style:decimal; }
+ol { padding:0px; margin:0px 0px 20px 0px; list-style:decimal; }
+ol li { padding:0px; margin:0px 0px 7px 23px; list-style-type:decimal; }
+ol li ol { padding:5px 0px 0px; margin:0px 0px 7px 0px; }
+ol li ol li { list-style-type:lower-alpha; }
+ol li ul { padding-top:7px; }
+ol li ul li { list-style:square; }
+
+.content { font-size:1.2em; line-height:140%; padding: 20px; }
+
+pre, code { font-size:14px; }
+tt { font-size: 1.2em; }
+pre { margin:0px 0px 20px; }
+pre.codeinput { padding:10px; border:1px solid #d3d3d3; background:#f7f7f7; }
+pre.codeoutput { padding:10px 11px; margin:0px 0px 20px; color:#4c4c4c; }
+pre.error { color:red; }
+
+@media print { pre.codeinput, pre.codeoutput { word-wrap:break-word; width:100%; } }
+
+span.keyword { color:#0000FF }
+span.comment { color:#228B22 }
+span.string { color:#A020F0 }
+span.untermstring { color:#B20000 }
+span.syscmd { color:#B28C00 }
+
+.footer { width:auto; padding:10px 0px; margin:25px 0px 0px; border-top:1px dotted #878787; font-size:0.8em; line-height:140%; font-style:italic; color:#878787; text-align:left; float:none; }
+.footer p { margin:0px; }
+.footer a { color:#878787; }
+.footer a:hover { color:#878787; text-decoration:underline; }
+.footer a:visited { color:#878787; }
+
+table th { padding:7px 5px; text-align:left; vertical-align:middle; border: 1px solid #d6d4d4; font-weight:bold; }
+table td { padding:7px 5px; text-align:left; vertical-align:top; border:1px solid #d6d4d4; }
+
+
+
+
+
+  </style></head><body><div class="content"><h1>Using the oiCompute function</h1><!--introduction--><p>This script illustrates how the scene spectral radiance is transformed by the optics to the sensor irradiance. The key function is <b>oiCompute</b>.</p><p>We use the term optical image (oi) to refer to the object that describes the basic properties of the spectral irradiance at the sensor.  The conversion of the scene radiance to spectral radiance is largely determined by the parameters of the <b>optics</b>.  The optics object is attached to the oi object.</p><p>The oiCompute function governs the computation from scene to the oi.  For a longer discussion see t_oiIntroduction.</p><p>See also:  t_oiComputeDetails, oiCompute, t_oiIntroduction, t_sceneIntroduction, t_optics&lt;TAB&gt;</p><p>Copyright ImagEval Consultants, LLC, 2010.</p><!--/introduction--><h2>Contents</h2><div><ul><li><a href="#2">Create a scene and oi (irradiance) image from an array of points</a></li><li><a href="#3">Diffraction limited optics</a></li><li><a href="#4">Increase the f-number, compute and show the new image</a></li><li><a href="#5">Plot the psf of the optics</a></li><li><a href="#6">Plot the irradiance image</a></li><li><a href="#7">Change the f/# of the optics and replot</a></li><li><a href="#8">END</a></li></ul></div><pre class="codeinput">ieInit
+</pre><h2 id="2">Create a scene and oi (irradiance) image from an array of points</h2><pre class="codeinput">scene = sceneCreate(<span class="string">'point array'</span>);
+scene = sceneSet(scene,<span class="string">'hfov'</span>,1);
+ieAddObject(scene); sceneWindow;
+</pre><img vspace="5" hspace="5" src="t_oiCompute_01.png" alt=""> <h2 id="3">Diffraction limited optics</h2><pre class="codeinput">oi = oiCreate;
+
+<span class="comment">% Compute optical image and show it</span>
+oi = oiCompute(scene,oi);
+ieAddObject(oi); oiWindow;
+</pre><img vspace="5" hspace="5" src="t_oiCompute_02.png" alt=""> <h2 id="4">Increase the f-number, compute and show the new image</h2><pre class="codeinput">fnSmall = oiGet(oi,<span class="string">'optics fnumber'</span>);
+fnBig   = 1.5 * fnSmall;
+oi2 = oiSet(oi,<span class="string">'optics fnumber'</span>,fnBig);
+oi2 = oiCompute(scene,oi2);
+oi2 = oiSet(oi2,<span class="string">'name'</span>,sprintf(<span class="string">'lens f# %d\n'</span>,fnBig));
+ieAddObject(oi2); oiWindow;
+</pre><img vspace="5" hspace="5" src="t_oiCompute_03.png" alt=""> <h2 id="5">Plot the psf of the optics</h2><pre class="codeinput">vcNewGraphWin;
+thisWave = 600;
+oiPlot(oi,<span class="string">'psf'</span>,[],thisWave);
+set(gca,<span class="string">'xlim'</span>,[-20 20],<span class="string">'ylim'</span>,[-20 20]);
+colormap(0.5*copper + 0.5*ones(size(copper)));
+</pre><img vspace="5" hspace="5" src="t_oiCompute_04.png" alt=""> <img vspace="5" hspace="5" src="t_oiCompute_05.png" alt=""> <h2 id="6">Plot the irradiance image</h2><pre class="codeinput">vcNewGraphWin;
+gridSpacing = 5; <span class="comment">% um</span>
+oiPlot(oi,<span class="string">'irradiance image with grid'</span>,[],gridSpacing);
+set(gca,<span class="string">'xlim'</span>,[-20 20],<span class="string">'ylim'</span>,[-20 20])
+title(sprintf(<span class="string">'F-number = %d'</span>,fnSmall))
+</pre><img vspace="5" hspace="5" src="t_oiCompute_06.png" alt=""> <img vspace="5" hspace="5" src="t_oiCompute_07.png" alt=""> <h2 id="7">Change the f/# of the optics and replot</h2><pre class="codeinput">vcNewGraphWin;
+oiPlot(oi2,<span class="string">'psf'</span>,[],thisWave);
+set(gca,<span class="string">'xlim'</span>,[-20 20],<span class="string">'ylim'</span>,[-20 20])
+
+colormap(0.5*copper + 0.5*ones(size(copper)))
+title(sprintf(<span class="string">'F-number = %d'</span>,fnBig))
+
+vcNewGraphWin;
+gridSpacing = 5;
+oiPlot(oi2,<span class="string">'irradiance image with grid'</span>,[],gridSpacing);
+set(gca,<span class="string">'xlim'</span>,[-20 20],<span class="string">'ylim'</span>,[-20 20])
+title(sprintf(<span class="string">'F-number = %d'</span>,fnBig))
+</pre><img vspace="5" hspace="5" src="t_oiCompute_08.png" alt=""> <img vspace="5" hspace="5" src="t_oiCompute_09.png" alt=""> <img vspace="5" hspace="5" src="t_oiCompute_10.png" alt=""> <img vspace="5" hspace="5" src="t_oiCompute_11.png" alt=""> <h2 id="8">END</h2><p class="footer"><br><a href="https://www.mathworks.com/products/matlab/">Published with MATLAB&reg; R2018b</a><br></p></div><!--
+##### SOURCE BEGIN #####
+%% Using the oiCompute function
+%
+% This script illustrates how the scene spectral radiance is
+% transformed by the optics to the sensor irradiance. The key
+% function is *oiCompute*.
+%
+% We use the term optical image (oi) to refer to the object that
+% describes the basic properties of the spectral irradiance at
+% the sensor.  The conversion of the scene radiance to spectral
+% radiance is largely determined by the parameters of the
+% *optics*.  The optics object is attached to the oi object.
+% 
+% The oiCompute function governs the computation from scene to
+% the oi.  For a longer discussion see t_oiIntroduction.
+%
+% See also:  t_oiComputeDetails, oiCompute, t_oiIntroduction,
+% t_sceneIntroduction, t_optics<TAB>
+%
+% Copyright ImagEval Consultants, LLC, 2010.
+
+%%
+ieInit
+
+%% Create a scene and oi (irradiance) image from an array of points
+
+scene = sceneCreate('point array');   
+scene = sceneSet(scene,'hfov',1);  
+ieAddObject(scene); sceneWindow;
+
+%% Diffraction limited optics
+oi = oiCreate;                        
+
+% Compute optical image and show it
+oi = oiCompute(scene,oi);
+ieAddObject(oi); oiWindow;
+
+%% Increase the f-number, compute and show the new image
+fnSmall = oiGet(oi,'optics fnumber');
+fnBig   = 1.5 * fnSmall;
+oi2 = oiSet(oi,'optics fnumber',fnBig);
+oi2 = oiCompute(scene,oi2);
+oi2 = oiSet(oi2,'name',sprintf('lens f# %d\n',fnBig));
+ieAddObject(oi2); oiWindow;
+
+%% Plot the psf of the optics
+
+vcNewGraphWin;
+thisWave = 600;
+oiPlot(oi,'psf',[],thisWave);
+set(gca,'xlim',[-20 20],'ylim',[-20 20]);
+colormap(0.5*copper + 0.5*ones(size(copper)));
+
+%% Plot the irradiance image
+
+vcNewGraphWin;
+gridSpacing = 5; % um
+oiPlot(oi,'irradiance image with grid',[],gridSpacing);
+set(gca,'xlim',[-20 20],'ylim',[-20 20])
+title(sprintf('F-number = %d',fnSmall))
+
+%% Change the f/# of the optics and replot
+
+vcNewGraphWin;
+oiPlot(oi2,'psf',[],thisWave);
+set(gca,'xlim',[-20 20],'ylim',[-20 20])
+
+colormap(0.5*copper + 0.5*ones(size(copper)))
+title(sprintf('F-number = %d',fnBig))
+
+vcNewGraphWin;
+gridSpacing = 5;
+oiPlot(oi2,'irradiance image with grid',[],gridSpacing);
+set(gca,'xlim',[-20 20],'ylim',[-20 20])
+title(sprintf('F-number = %d',fnBig))
+
+%% END
+
+##### SOURCE END #####
+--></body></html>

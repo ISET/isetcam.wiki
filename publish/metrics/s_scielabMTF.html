@@ -1,0 +1,235 @@
+
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+   <!--
+This HTML was auto-generated from MATLAB code.
+To make changes, update the MATLAB code and republish this document.
+      --><title>S-CIELAB calculation as a function of spatial frequency</title><meta name="generator" content="MATLAB 9.5"><link rel="schema.DC" href="http://purl.org/dc/elements/1.1/"><meta name="DC.date" content="2020-02-29"><meta name="DC.source" content="s_scielabMTF.m"><style type="text/css">
+html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,font,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none}:focus{outine:0}ins{text-decoration:none}del{text-decoration:line-through}table{border-collapse:collapse;border-spacing:0}
+
+html { min-height:100%; margin-bottom:1px; }
+html body { height:100%; margin:0px; font-family:Georgia, Helvetica, sans-serif; font-size:12px; color:#000; line-height:140%; background:#fff none; overflow-y:scroll; }
+html body td { vertical-align:top; text-align:left; }
+
+h1 { padding:0px; margin:0px 0px 25px; font-family:Arial, Helvetica, sans-serif; font-size:1.5em; color:#d55000; line-height:100%; font-weight:normal; }
+h2 { padding:0px; margin:0px 0px 8px; font-family:Arial, Helvetica, sans-serif; font-size:1.2em; color:#000; font-weight:bold; line-height:140%; border-bottom:1px solid #d6d4d4; display:block; }
+h3 { padding:0px; margin:0px 0px 5px; font-family:Arial, Helvetica, sans-serif; font-size:1.1em; color:#000; font-weight:bold; line-height:140%; }
+
+a { color:#005fce; text-decoration:none; }
+a:hover { color:#005fce; text-decoration:underline; }
+a:visited { color:#004aa0; text-decoration:none; }
+
+p { padding:0px; margin:0px 0px 20px; }
+img { padding:0px; margin:0px 0px 20px; border:none; }
+p img, pre img, tt img, li img, h1 img, h2 img { margin-bottom:0px; } 
+
+ul { padding:0px; margin:0px 0px 20px 23px; list-style:square; }
+ul li { padding:0px; margin:0px 0px 7px 0px; }
+ul li ul { padding:5px 0px 0px; margin:0px 0px 7px 23px; }
+ul li ol li { list-style:decimal; }
+ol { padding:0px; margin:0px 0px 20px 0px; list-style:decimal; }
+ol li { padding:0px; margin:0px 0px 7px 23px; list-style-type:decimal; }
+ol li ol { padding:5px 0px 0px; margin:0px 0px 7px 0px; }
+ol li ol li { list-style-type:lower-alpha; }
+ol li ul { padding-top:7px; }
+ol li ul li { list-style:square; }
+
+.content { font-size:1.2em; line-height:140%; padding: 20px; }
+
+pre, code { font-size:14px; }
+tt { font-size: 1.2em; }
+pre { margin:0px 0px 20px; }
+pre.codeinput { padding:10px; border:1px solid #d3d3d3; background:#f7f7f7; }
+pre.codeoutput { padding:10px 11px; margin:0px 0px 20px; color:#4c4c4c; }
+pre.error { color:red; }
+
+@media print { pre.codeinput, pre.codeoutput { word-wrap:break-word; width:100%; } }
+
+span.keyword { color:#0000FF }
+span.comment { color:#228B22 }
+span.string { color:#A020F0 }
+span.untermstring { color:#B20000 }
+span.syscmd { color:#B28C00 }
+
+.footer { width:auto; padding:10px 0px; margin:25px 0px 0px; border-top:1px dotted #878787; font-size:0.8em; line-height:140%; font-style:italic; color:#878787; text-align:left; float:none; }
+.footer p { margin:0px; }
+.footer a { color:#878787; }
+.footer a:hover { color:#878787; text-decoration:underline; }
+.footer a:visited { color:#878787; }
+
+table th { padding:7px 5px; text-align:left; vertical-align:middle; border: 1px solid #d6d4d4; font-weight:bold; }
+table td { padding:7px 5px; text-align:left; vertical-align:top; border:1px solid #d6d4d4; }
+
+
+
+
+
+  </style></head><body><div class="content"><h1>S-CIELAB calculation as a function of spatial frequency</h1><!--introduction--><p>The S-CIELAB color difference matches CIELAB with a uniform background. But for a pattern, they differ.  This shows the difference.</p><p>See also:  s_scielabPatches - shows no difference for uniform patches, like the 0 spatial frequency in this chart.</p><p>Copyright Imageval 2012</p><!--/introduction--><h2>Contents</h2><div><ul><li><a href="#1">Initialize ISET and the parameters</a></li><li><a href="#2">List of frequencies to test</a></li><li><a href="#3">Calculate the delta E of S-SCIELAB between a uniform and grating</a></li><li><a href="#4">Make a test harmonic of a slightly different color than the background.</a></li><li><a href="#5">Compare delta E values computed the two ways</a></li></ul></div><h2 id="1">Initialize ISET and the parameters</h2><pre class="codeinput">ieInit
+</pre><h2 id="2">List of frequencies to test</h2><pre class="codeinput">fList = [1,2,4,8,16,32];
+nFreq = length(fList);
+
+<span class="comment">% Color parameters</span>
+w1 = 0.0; w2 = 0.0;
+</pre><h2 id="3">Calculate the delta E of S-SCIELAB between a uniform and grating</h2><pre class="codeinput"><span class="comment">% Here is a uniform patch (0 contrast)</span>
+parms.freq = fList(1);
+parms.contrast = 0.0; parms.ph = 0; parms.ang= 0;
+parms.row = 128; parms.col = 128;
+parms.GaborFlag=0;
+uStandard = sceneCreate(<span class="string">'harmonic'</span>,parms);
+uStandard = sceneSet(uStandard,<span class="string">'fov'</span>,1);
+uStandard = sceneSet(uStandard,<span class="string">'name'</span>,<span class="string">'standard'</span>);
+ieAddObject(uStandard); sceneWindow;
+
+whiteXYZ    = sceneGet(uStandard,<span class="string">'illuminant xyz'</span>);
+illuminantE = sceneGet(uStandard,<span class="string">'illuminant energy'</span>);
+wave   = sceneGet(uStandard,<span class="string">'wave'</span>);
+nWave  = sceneGet(uStandard,<span class="string">'nwave'</span>);
+lambda = (1:nWave)/nWave;
+</pre><img vspace="5" hspace="5" src="s_scielabMTF_01.png" alt=""> <h2 id="4">Make a test harmonic of a slightly different color than the background.</h2><pre class="codeinput"><span class="comment">% These weights can be used to set the color.  When they are both 0, then</span>
+<span class="comment">% the harmonic has the same color as the background.</span>
+parms.contrast = 0.5;
+
+<span class="comment">% Allocate space for the two types of delta E valkues</span>
+dE = ones(nFreq,1);
+dES = ones(nFreq,1);
+
+<span class="comment">% Create harmonic scene that will add to uniform</span>
+<span class="keyword">for</span> ii=1:nFreq
+    parms.freq = fList(ii);
+    uTest = sceneCreate(<span class="string">'harmonic'</span>,parms);
+    uTest = sceneSet(uTest,<span class="string">'fov'</span>,1);
+
+    <span class="comment">% Funny way to adjust the color.  We should figure out a way that</span>
+    <span class="comment">% specifies the XYZ of the uniform field directly, without this kind of</span>
+    <span class="comment">% a cheap trick.</span>
+    <span class="keyword">if</span> (w1 ~= 0) || (w2 ~= 0)
+        eAdjust1 = w1*sin(2*pi*lambda);
+        eAdjust2 = w2*cos(2*pi*lambda);
+        newIlluminant = illuminantE .*  (w1*eAdjust1 + w2*eAdjust2 + 1);
+        uTest = sceneAdjustIlluminant(uTest,newIlluminant);
+    <span class="keyword">end</span>
+
+    uTest = sceneAdd(uStandard,uTest,<span class="string">'remove spatial mean'</span>);
+    uTest = sceneSet(uTest,<span class="string">'name'</span>,sprintf(<span class="string">'Test %d'</span>,fList(ii)));
+    ieAddObject(uTest); sceneWindow;
+
+    <span class="comment">% Compute CIELAB difference</span>
+    xyz1   = sceneGet(uStandard,<span class="string">'xyz'</span>);
+    xyz2   = sceneGet(uTest,<span class="string">'xyz'</span>);
+    tmp    = deltaEab(xyz1,xyz2,whiteXYZ,<span class="string">'2000'</span>);
+    dE(ii) = mean(tmp(:));
+
+    <span class="comment">% Compute S-CIELAB difference map</span>
+    tmp = scielab(xyz1,xyz2,whiteXYZ,scParams);
+    dES(ii) = mean(tmp(:));
+
+<span class="keyword">end</span>
+</pre><img vspace="5" hspace="5" src="s_scielabMTF_02.png" alt=""> <h2 id="5">Compare delta E values computed the two ways</h2><pre class="codeinput">vcNewGraphWin;
+
+p = semilogx(fList,dES(:),<span class="string">'-s'</span>,fList,dE(:),<span class="string">':o'</span>);
+set(p,<span class="string">'linewidth'</span>,2);
+
+set(gca,<span class="string">'ylim'</span>,[0 max(dES(:))*1.2]); grid <span class="string">on</span>
+xlabel(<span class="string">'Spatial frequency (cpd)'</span>); ylabel(<span class="string">'\Delta E'</span>);
+title(<span class="string">'CIELAB and S-CIELAB MTF'</span>);
+legend(<span class="string">'S-CIELAB'</span>,<span class="string">'CIELAB'</span>);
+</pre><img vspace="5" hspace="5" src="s_scielabMTF_03.png" alt=""> <p class="footer"><br><a href="https://www.mathworks.com/products/matlab/">Published with MATLAB&reg; R2018b</a><br></p></div><!--
+##### SOURCE BEGIN #####
+%% S-CIELAB calculation as a function of spatial frequency
+%
+% The S-CIELAB color difference matches CIELAB with a uniform background.
+% But for a pattern, they differ.  This shows the difference.
+%
+% See also:  s_scielabPatches - shows no difference for uniform patches,
+% like the 0 spatial frequency in this chart.
+%
+% Copyright Imageval 2012
+
+%% Initialize ISET and the parameters
+ieInit
+
+%% List of frequencies to test
+fList = [1,2,4,8,16,32];
+nFreq = length(fList);
+
+% Color parameters
+w1 = 0.0; w2 = 0.0;
+
+%% Calculate the delta E of S-SCIELAB between a uniform and grating
+
+% Here is a uniform patch (0 contrast)
+parms.freq = fList(1); 
+parms.contrast = 0.0; parms.ph = 0; parms.ang= 0; 
+parms.row = 128; parms.col = 128;
+parms.GaborFlag=0;
+uStandard = sceneCreate('harmonic',parms);
+uStandard = sceneSet(uStandard,'fov',1);
+uStandard = sceneSet(uStandard,'name','standard');
+ieAddObject(uStandard); sceneWindow;
+
+whiteXYZ    = sceneGet(uStandard,'illuminant xyz');
+illuminantE = sceneGet(uStandard,'illuminant energy');
+wave   = sceneGet(uStandard,'wave');
+nWave  = sceneGet(uStandard,'nwave');
+lambda = (1:nWave)/nWave;
+
+%% Make a test harmonic of a slightly different color than the background.
+
+% These weights can be used to set the color.  When they are both 0, then
+% the harmonic has the same color as the background.
+parms.contrast = 0.5;
+
+% Allocate space for the two types of delta E valkues
+dE = ones(nFreq,1);
+dES = ones(nFreq,1);
+
+% Create harmonic scene that will add to uniform
+for ii=1:nFreq    
+    parms.freq = fList(ii);
+    uTest = sceneCreate('harmonic',parms);
+    uTest = sceneSet(uTest,'fov',1);
+
+    % Funny way to adjust the color.  We should figure out a way that
+    % specifies the XYZ of the uniform field directly, without this kind of
+    % a cheap trick.
+    if (w1 ~= 0) || (w2 ~= 0)
+        eAdjust1 = w1*sin(2*pi*lambda);
+        eAdjust2 = w2*cos(2*pi*lambda);
+        newIlluminant = illuminantE .*  (w1*eAdjust1 + w2*eAdjust2 + 1);
+        uTest = sceneAdjustIlluminant(uTest,newIlluminant);
+    end
+    
+    uTest = sceneAdd(uStandard,uTest,'remove spatial mean');
+    uTest = sceneSet(uTest,'name',sprintf('Test %d',fList(ii)));
+    ieAddObject(uTest); sceneWindow;
+    
+    % Compute CIELAB difference
+    xyz1   = sceneGet(uStandard,'xyz');
+    xyz2   = sceneGet(uTest,'xyz');
+    tmp    = deltaEab(xyz1,xyz2,whiteXYZ,'2000');
+    dE(ii) = mean(tmp(:));
+    
+    % Compute S-CIELAB difference map
+    tmp = scielab(xyz1,xyz2,whiteXYZ,scParams);
+    dES(ii) = mean(tmp(:));
+    
+end
+
+
+%% Compare delta E values computed the two ways
+vcNewGraphWin;
+
+p = semilogx(fList,dES(:),'-s',fList,dE(:),':o');
+set(p,'linewidth',2);
+
+set(gca,'ylim',[0 max(dES(:))*1.2]); grid on
+xlabel('Spatial frequency (cpd)'); ylabel('\Delta E');
+title('CIELAB and S-CIELAB MTF');
+legend('S-CIELAB','CIELAB');
+
+%%
+
+##### SOURCE END #####
+--></body></html>

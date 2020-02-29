@@ -1,0 +1,197 @@
+
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+   <!--
+This HTML was auto-generated from MATLAB code.
+To make changes, update the MATLAB code and republish this document.
+      --><title>Introduction to ISET display structure.</title><meta name="generator" content="MATLAB 9.5"><link rel="schema.DC" href="http://purl.org/dc/elements/1.1/"><meta name="DC.date" content="2020-02-29"><meta name="DC.source" content="t_displayIntroduction.m"><style type="text/css">
+html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,font,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none}:focus{outine:0}ins{text-decoration:none}del{text-decoration:line-through}table{border-collapse:collapse;border-spacing:0}
+
+html { min-height:100%; margin-bottom:1px; }
+html body { height:100%; margin:0px; font-family:Georgia, Helvetica, sans-serif; font-size:12px; color:#000; line-height:140%; background:#fff none; overflow-y:scroll; }
+html body td { vertical-align:top; text-align:left; }
+
+h1 { padding:0px; margin:0px 0px 25px; font-family:Arial, Helvetica, sans-serif; font-size:1.5em; color:#d55000; line-height:100%; font-weight:normal; }
+h2 { padding:0px; margin:0px 0px 8px; font-family:Arial, Helvetica, sans-serif; font-size:1.2em; color:#000; font-weight:bold; line-height:140%; border-bottom:1px solid #d6d4d4; display:block; }
+h3 { padding:0px; margin:0px 0px 5px; font-family:Arial, Helvetica, sans-serif; font-size:1.1em; color:#000; font-weight:bold; line-height:140%; }
+
+a { color:#005fce; text-decoration:none; }
+a:hover { color:#005fce; text-decoration:underline; }
+a:visited { color:#004aa0; text-decoration:none; }
+
+p { padding:0px; margin:0px 0px 20px; }
+img { padding:0px; margin:0px 0px 20px; border:none; }
+p img, pre img, tt img, li img, h1 img, h2 img { margin-bottom:0px; } 
+
+ul { padding:0px; margin:0px 0px 20px 23px; list-style:square; }
+ul li { padding:0px; margin:0px 0px 7px 0px; }
+ul li ul { padding:5px 0px 0px; margin:0px 0px 7px 23px; }
+ul li ol li { list-style:decimal; }
+ol { padding:0px; margin:0px 0px 20px 0px; list-style:decimal; }
+ol li { padding:0px; margin:0px 0px 7px 23px; list-style-type:decimal; }
+ol li ol { padding:5px 0px 0px; margin:0px 0px 7px 0px; }
+ol li ol li { list-style-type:lower-alpha; }
+ol li ul { padding-top:7px; }
+ol li ul li { list-style:square; }
+
+.content { font-size:1.2em; line-height:140%; padding: 20px; }
+
+pre, code { font-size:14px; }
+tt { font-size: 1.2em; }
+pre { margin:0px 0px 20px; }
+pre.codeinput { padding:10px; border:1px solid #d3d3d3; background:#f7f7f7; }
+pre.codeoutput { padding:10px 11px; margin:0px 0px 20px; color:#4c4c4c; }
+pre.error { color:red; }
+
+@media print { pre.codeinput, pre.codeoutput { word-wrap:break-word; width:100%; } }
+
+span.keyword { color:#0000FF }
+span.comment { color:#228B22 }
+span.string { color:#A020F0 }
+span.untermstring { color:#B20000 }
+span.syscmd { color:#B28C00 }
+
+.footer { width:auto; padding:10px 0px; margin:25px 0px 0px; border-top:1px dotted #878787; font-size:0.8em; line-height:140%; font-style:italic; color:#878787; text-align:left; float:none; }
+.footer p { margin:0px; }
+.footer a { color:#878787; }
+.footer a:hover { color:#878787; text-decoration:underline; }
+.footer a:visited { color:#878787; }
+
+table th { padding:7px 5px; text-align:left; vertical-align:middle; border: 1px solid #d6d4d4; font-weight:bold; }
+table td { padding:7px 5px; text-align:left; vertical-align:top; border:1px solid #d6d4d4; }
+
+
+
+
+
+  </style></head><body><div class="content"><h1>Introduction to ISET display structure.</h1><!--introduction--><p>Create a default display object. Set and get the display object parameters and features.</p><p>Copyright Imageval LLC, 2015</p><!--/introduction--><h2>Contents</h2><div><ul><li><a href="#2">Create a display</a></li><li><a href="#3">Show default image and GUI</a></li><li><a href="#4">Get and Set methods</a></li><li><a href="#5">Plot for display basics</a></li><li><a href="#6">Create scene from image and display</a></li><li><a href="#7">Adjust illuminant and radiance</a></li><li><a href="#8">Adjust the illuminant and preserve the scene radiance</a></li></ul></div><pre class="codeinput">ieInit;
+</pre><h2 id="2">Create a display</h2><pre class="codeinput"><span class="comment">% Create a default display</span>
+<span class="comment">% Other displays</span>
+<span class="comment">%  d = displayCreate('LCD-Apple');</span>
+<span class="comment">%  d = displayCreate('OLED-Sony');</span>
+<span class="comment">%  d = displayCreate('CRT-Dell');</span>
+d = displayCreate(<span class="string">'OLED-Samsung'</span>);
+</pre><h2 id="3">Show default image and GUI</h2><pre class="codeinput"><span class="comment">% Show display structure in a GUI window</span>
+ieAddObject(d); displayWindow;
+</pre><img vspace="5" hspace="5" src="t_displayIntroduction_01.png" alt=""> <h2 id="4">Get and Set methods</h2><pre class="codeinput"><span class="comment">% Example display parameters</span>
+<span class="comment">%   displayGet(d, 'name');</span>
+<span class="comment">%   displayGet(d, 'gamma table');</span>
+<span class="comment">%   displayGet(d, 'white xyz');</span>
+<span class="comment">%   displayGet(d, 'primaries xyz');</span>
+<span class="comment">%   displayGet(d, 'rgb2xyz');</span>
+<span class="comment">%</span>
+<span class="comment">% For the full list type - doc('displayGet') or doc('displaySet');</span>
+d = displaySet(d, <span class="string">'dpi'</span>, 150);
+displayGet(d,<span class="string">'dpi'</span>)
+</pre><pre class="codeoutput">
+ans =
+
+   150
+
+</pre><h2 id="5">Plot for display basics</h2><pre class="codeinput"><span class="comment">% Plot for display primaries spd, gamma table, etc.</span>
+<span class="comment">% More plot options can be found in displayPlot</span>
+displayPlot(d, <span class="string">'spd'</span>);   <span class="comment">% spectral power distribution</span>
+displayPlot(d, <span class="string">'gamma'</span>); <span class="comment">% gamma table</span>
+displayPlot(d, <span class="string">'gamut'</span>);
+</pre><img vspace="5" hspace="5" src="t_displayIntroduction_02.png" alt=""> <img vspace="5" hspace="5" src="t_displayIntroduction_03.png" alt=""> <img vspace="5" hspace="5" src="t_displayIntroduction_04.png" alt=""> <h2 id="6">Create scene from image and display</h2><pre class="codeinput"><span class="comment">% Create scene by specifying image on display</span>
+I = im2double(imread(<span class="string">'eagle.jpg'</span>));
+scene = sceneFromFile(I, <span class="string">'rgb'</span>, [], d);  <span class="comment">% Note display included</span>
+ieAddObject(scene); sceneWindow;
+
+<span class="comment">% Note that by default the spectral power distribution of the scene is</span>
+<span class="comment">% based on the primaries of the display.  Also, notice that the</span>
+<span class="comment">% illuminant is equal to the white point of the display</span>
+scenePlot(scene,<span class="string">'illuminant photons'</span>);
+</pre><img vspace="5" hspace="5" src="t_displayIntroduction_05.png" alt=""> <img vspace="5" hspace="5" src="t_displayIntroduction_06.png" alt=""> <h2 id="7">Adjust illuminant and radiance</h2><pre class="codeinput"><span class="comment">% This preserves reflectance but changes the illuminant and radiance.</span>
+<span class="comment">% Rendered image changes appearance.</span>
+scene2 = sceneAdjustIlluminant(scene,<span class="string">'Fluorescent.mat'</span>);
+scene2 = sceneSet(scene2,<span class="string">'name'</span>,<span class="string">'fluorescent'</span>);
+ieAddObject(scene2); sceneWindow;
+</pre><img vspace="5" hspace="5" src="t_displayIntroduction_07.png" alt=""> <h2 id="8">Adjust the illuminant and preserve the scene radiance</h2><pre class="codeinput"><span class="comment">% This changes the reflectance.  Radiance is unchanged, so the</span>
+<span class="comment">% rendered image is unchanged</span>
+ill = illuminantCreate(<span class="string">'d50'</span>);
+scene3 = sceneSet(scene,<span class="string">'illuminant'</span>,ill);
+scene3 = sceneSet(scene3,<span class="string">'name'</span>,<span class="string">'d50'</span>);
+ieAddObject(scene3); sceneWindow;
+</pre><img vspace="5" hspace="5" src="t_displayIntroduction_08.png" alt=""> <p class="footer"><br><a href="https://www.mathworks.com/products/matlab/">Published with MATLAB&reg; R2018b</a><br></p></div><!--
+##### SOURCE BEGIN #####
+%% Introduction to ISET display structure.
+%
+% Create a default display object.
+% Set and get the display object parameters and features.
+%
+% Copyright Imageval LLC, 2015
+
+%% 
+ieInit;
+
+%% Create a display
+
+% Create a default display
+% Other displays
+%  d = displayCreate('LCD-Apple');
+%  d = displayCreate('OLED-Sony');
+%  d = displayCreate('CRT-Dell');
+d = displayCreate('OLED-Samsung');
+
+%% Show default image and GUI
+
+% Show display structure in a GUI window
+ieAddObject(d); displayWindow;
+
+%% Get and Set methods
+
+% Example display parameters
+%   displayGet(d, 'name');
+%   displayGet(d, 'gamma table');
+%   displayGet(d, 'white xyz');
+%   displayGet(d, 'primaries xyz');
+%   displayGet(d, 'rgb2xyz');
+%
+% For the full list type - doc('displayGet') or doc('displaySet');
+d = displaySet(d, 'dpi', 150);
+displayGet(d,'dpi')
+
+%% Plot for display basics
+
+% Plot for display primaries spd, gamma table, etc.
+% More plot options can be found in displayPlot
+displayPlot(d, 'spd');   % spectral power distribution
+displayPlot(d, 'gamma'); % gamma table
+displayPlot(d, 'gamut');
+
+%% Create scene from image and display
+
+% Create scene by specifying image on display
+I = im2double(imread('eagle.jpg'));
+scene = sceneFromFile(I, 'rgb', [], d);  % Note display included
+ieAddObject(scene); sceneWindow;
+
+% Note that by default the spectral power distribution of the scene is
+% based on the primaries of the display.  Also, notice that the
+% illuminant is equal to the white point of the display
+scenePlot(scene,'illuminant photons');
+
+%% Adjust illuminant and radiance
+
+% This preserves reflectance but changes the illuminant and radiance.
+% Rendered image changes appearance.
+scene2 = sceneAdjustIlluminant(scene,'Fluorescent.mat');
+scene2 = sceneSet(scene2,'name','fluorescent');
+ieAddObject(scene2); sceneWindow;
+
+%% Adjust the illuminant and preserve the scene radiance
+
+% This changes the reflectance.  Radiance is unchanged, so the
+% rendered image is unchanged
+ill = illuminantCreate('d50');
+scene3 = sceneSet(scene,'illuminant',ill);
+scene3 = sceneSet(scene3,'name','d50');
+ieAddObject(scene3); sceneWindow;
+
+%% 
+
+##### SOURCE END #####
+--></body></html>

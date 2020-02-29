@@ -1,0 +1,223 @@
+
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+   <!--
+This HTML was auto-generated from MATLAB code.
+To make changes, update the MATLAB code and republish this document.
+      --><title>t_opticsAiryDisk</title><meta name="generator" content="MATLAB 9.5"><link rel="schema.DC" href="http://purl.org/dc/elements/1.1/"><meta name="DC.date" content="2020-02-29"><meta name="DC.source" content="t_opticsAiryDisk.m"><style type="text/css">
+html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,font,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none}:focus{outine:0}ins{text-decoration:none}del{text-decoration:line-through}table{border-collapse:collapse;border-spacing:0}
+
+html { min-height:100%; margin-bottom:1px; }
+html body { height:100%; margin:0px; font-family:Georgia, Helvetica, sans-serif; font-size:12px; color:#000; line-height:140%; background:#fff none; overflow-y:scroll; }
+html body td { vertical-align:top; text-align:left; }
+
+h1 { padding:0px; margin:0px 0px 25px; font-family:Arial, Helvetica, sans-serif; font-size:1.5em; color:#d55000; line-height:100%; font-weight:normal; }
+h2 { padding:0px; margin:0px 0px 8px; font-family:Arial, Helvetica, sans-serif; font-size:1.2em; color:#000; font-weight:bold; line-height:140%; border-bottom:1px solid #d6d4d4; display:block; }
+h3 { padding:0px; margin:0px 0px 5px; font-family:Arial, Helvetica, sans-serif; font-size:1.1em; color:#000; font-weight:bold; line-height:140%; }
+
+a { color:#005fce; text-decoration:none; }
+a:hover { color:#005fce; text-decoration:underline; }
+a:visited { color:#004aa0; text-decoration:none; }
+
+p { padding:0px; margin:0px 0px 20px; }
+img { padding:0px; margin:0px 0px 20px; border:none; }
+p img, pre img, tt img, li img, h1 img, h2 img { margin-bottom:0px; } 
+
+ul { padding:0px; margin:0px 0px 20px 23px; list-style:square; }
+ul li { padding:0px; margin:0px 0px 7px 0px; }
+ul li ul { padding:5px 0px 0px; margin:0px 0px 7px 23px; }
+ul li ol li { list-style:decimal; }
+ol { padding:0px; margin:0px 0px 20px 0px; list-style:decimal; }
+ol li { padding:0px; margin:0px 0px 7px 23px; list-style-type:decimal; }
+ol li ol { padding:5px 0px 0px; margin:0px 0px 7px 0px; }
+ol li ol li { list-style-type:lower-alpha; }
+ol li ul { padding-top:7px; }
+ol li ul li { list-style:square; }
+
+.content { font-size:1.2em; line-height:140%; padding: 20px; }
+
+pre, code { font-size:14px; }
+tt { font-size: 1.2em; }
+pre { margin:0px 0px 20px; }
+pre.codeinput { padding:10px; border:1px solid #d3d3d3; background:#f7f7f7; }
+pre.codeoutput { padding:10px 11px; margin:0px 0px 20px; color:#4c4c4c; }
+pre.error { color:red; }
+
+@media print { pre.codeinput, pre.codeoutput { word-wrap:break-word; width:100%; } }
+
+span.keyword { color:#0000FF }
+span.comment { color:#228B22 }
+span.string { color:#A020F0 }
+span.untermstring { color:#B20000 }
+span.syscmd { color:#B28C00 }
+
+.footer { width:auto; padding:10px 0px; margin:25px 0px 0px; border-top:1px dotted #878787; font-size:0.8em; line-height:140%; font-style:italic; color:#878787; text-align:left; float:none; }
+.footer p { margin:0px; }
+.footer a { color:#878787; }
+.footer a:hover { color:#878787; text-decoration:underline; }
+.footer a:visited { color:#878787; }
+
+table th { padding:7px 5px; text-align:left; vertical-align:middle; border: 1px solid #d6d4d4; font-weight:bold; }
+table td { padding:7px 5px; text-align:left; vertical-align:top; border:1px solid #d6d4d4; }
+
+
+
+
+
+  </style></head><body><div class="content"><h2>Contents</h2><div><ul><li><a href="#1">The Airy Disk of a diffraction limited system</a></li><li><a href="#2">Establish a scene and a diffraction limited optics</a></li><li><a href="#4">Select spatial samples and wavelength for plotting</a></li><li><a href="#6">Calculate the OTF using diffraction limited MTF (dlMTF)</a></li><li><a href="#8">Plot the diffraction limited PSF.</a></li><li><a href="#10">The same result obtains if you use the ISET function</a></li></ul></div><h2 id="1">The Airy Disk of a diffraction limited system</h2><p>The <b>Airy Disk</b> describes the blur arising from an ideal (diffraction-limited) uniformly illuminated, circular aperture. Its name arises from the astronomer, Lord Airy <a href="https://en.wikipedia.org/wiki/Airy_disk">(George Biddell Airy)</a>. This script exposes the code used to calculate and plot the Airy disk for diffraction limited optics.</p><p>See also: dlMTF, oiCreate; oiCompute, ieShape, ieDrawShape</p><p>Copyright ImagEval Consultants, LLC, 2010.</p><pre class="codeinput">ieInit
+</pre><h2 id="2">Establish a scene and a diffraction limited optics</h2><pre class="codeinput">scene = sceneCreate;
+oi    = oiCreate;
+oi    = oiCompute(scene,oi);
+
+<span class="comment">% Pull out the optics</span>
+optics = oiGet(oi,<span class="string">'optics'</span>);
+</pre><h2 id="4">Select spatial samples and wavelength for plotting</h2><pre class="codeinput">nSamp = 25; thisWave = 500; units = <span class="string">'um'</span>;
+
+clear <span class="string">fSupport</span>
+val = opticsGet(optics,<span class="string">'dlFSupport'</span>,thisWave,units,nSamp);
+[fSupport(:,:,1),fSupport(:,:,2)] = meshgrid(val{1},val{2});
+
+<span class="comment">%Over sample to make a smooth image. This move increases the spatial</span>
+<span class="comment">%frequency resolution (highest spatial frequency) by a factor of 4.</span>
+fSupport = fSupport*4;
+
+<span class="comment">% Frequency units are cycles/micron. The spatial frequency support runs</span>
+<span class="comment">% from -Nyquist:Nyquist. With this support, the Nyquist frequency is</span>
+<span class="comment">% actually the highest (peak) frequency value. There are two samples per</span>
+<span class="comment">% Nyquist, so the sample spacing is 1/(2*peakF)</span>
+<span class="comment">%</span>
+peakF = max(fSupport(:));
+deltaSpace = 1/(2*peakF);
+</pre><h2 id="6">Calculate the OTF using diffraction limited MTF (dlMTF)</h2><pre class="codeinput">otf = dlMTF(oi,fSupport,thisWave,units);
+
+<span class="comment">% Derive the psf from the OTF</span>
+psf = fftshift(ifft2(otf));
+
+<span class="comment">% Make the spatial support for the PSF</span>
+clear <span class="string">sSupport</span>
+samp = (-nSamp:(nSamp-1));
+[X,Y] = meshgrid(samp,samp);
+sSupport(:,:,1) = X*deltaSpace;
+sSupport(:,:,2) = Y*deltaSpace;
+
+<span class="comment">% Calculate the Airy disk</span>
+fNumber = opticsGet(optics,<span class="string">'fNumber'</span>);
+
+<span class="comment">% This is the Airy disk radius, by formula</span>
+radius = (2.44*fNumber*thisWave*10^-9)/2 * ieUnitScaleFactor(units);
+
+<span class="comment">% Draw a circle at the first zero crossing (Airy disk)</span>
+nCircleSamples = 200;
+[adX,adY,adZ] = ieShape(<span class="string">'circle'</span>,nCircleSamples,radius);
+</pre><h2 id="8">Plot the diffraction limited PSF.</h2><pre class="codeinput">x = sSupport(:,:,1); y = sSupport(:,:,2);
+vcNewGraphWin;
+mesh(x,y,psf);
+colormap(jet)
+
+<span class="comment">% Label the graph and draw the Airy disk</span>
+ringZ = max(psf(:))*1e-3;
+hold <span class="string">on</span>; p = plot3(adX,adY,adZ + ringZ,<span class="string">'k-'</span>);
+set(p,<span class="string">'linewidth'</span>,3); hold <span class="string">off</span>;
+xlabel(<span class="string">'Position (um)'</span>); ylabel(<span class="string">'Position (um)'</span>);
+zlabel(<span class="string">'Irradiance (relative)'</span>);
+title(sprintf(<span class="string">'Point spread (%.0f nm)'</span>,thisWave));
+
+<span class="comment">% Return the plotted values to the user.  They can retrieve these using</span>
+<span class="comment">%</span>
+<span class="comment">% uData = get(gcf,'userData');   %  Note that case sensitivity is ignored</span>
+udata.x = x; udata.y = y; udata.psf = psf;
+set(gcf,<span class="string">'userdata'</span>,udata);
+</pre><img vspace="5" hspace="5" src="t_opticsAiryDisk_01.png" alt=""> <h2 id="10">The same result obtains if you use the ISET function</h2><pre class="codeinput">f = oiPlot(oi,<span class="string">'psf'</span>,[],500,<span class="string">'um'</span>);
+</pre><img vspace="5" hspace="5" src="t_opticsAiryDisk_02.png" alt=""> <p class="footer"><br><a href="https://www.mathworks.com/products/matlab/">Published with MATLAB&reg; R2018b</a><br></p></div><!--
+##### SOURCE BEGIN #####
+%% The Airy Disk of a diffraction limited system
+% The *Airy Disk* describes the blur arising from an ideal (diffraction-limited) 
+% uniformly illuminated, circular aperture. Its name arises from the astronomer, 
+% Lord Airy <https://en.wikipedia.org/wiki/Airy_disk (George Biddell Airy)>.  
+% This script exposes the code used to calculate and plot the Airy disk for diffraction 
+% limited optics.
+% 
+% See also: dlMTF, oiCreate; oiCompute, ieShape, ieDrawShape
+% 
+% Copyright ImagEval Consultants, LLC, 2010.
+
+ieInit
+%% Establish a scene and a diffraction limited optics
+%%
+scene = sceneCreate;
+oi    = oiCreate;
+oi    = oiCompute(scene,oi); 
+
+% Pull out the optics
+optics = oiGet(oi,'optics');
+%% Select spatial samples and wavelength for plotting
+%%
+nSamp = 25; thisWave = 500; units = 'um';
+
+clear fSupport
+val = opticsGet(optics,'dlFSupport',thisWave,units,nSamp);
+[fSupport(:,:,1),fSupport(:,:,2)] = meshgrid(val{1},val{2});
+
+%Over sample to make a smooth image. This move increases the spatial
+%frequency resolution (highest spatial frequency) by a factor of 4.
+fSupport = fSupport*4;  
+
+% Frequency units are cycles/micron. The spatial frequency support runs
+% from -Nyquist:Nyquist. With this support, the Nyquist frequency is
+% actually the highest (peak) frequency value. There are two samples per
+% Nyquist, so the sample spacing is 1/(2*peakF)
+%
+peakF = max(fSupport(:));
+deltaSpace = 1/(2*peakF);
+%% Calculate the OTF using diffraction limited MTF (dlMTF)
+%%
+otf = dlMTF(oi,fSupport,thisWave,units);
+
+% Derive the psf from the OTF
+psf = fftshift(ifft2(otf));
+
+% Make the spatial support for the PSF
+clear sSupport
+samp = (-nSamp:(nSamp-1));
+[X,Y] = meshgrid(samp,samp);
+sSupport(:,:,1) = X*deltaSpace;
+sSupport(:,:,2) = Y*deltaSpace;
+
+% Calculate the Airy disk
+fNumber = opticsGet(optics,'fNumber');
+
+% This is the Airy disk radius, by formula
+radius = (2.44*fNumber*thisWave*10^-9)/2 * ieUnitScaleFactor(units);
+
+% Draw a circle at the first zero crossing (Airy disk)
+nCircleSamples = 200;
+[adX,adY,adZ] = ieShape('circle',nCircleSamples,radius);
+%% Plot the diffraction limited PSF.
+%%
+x = sSupport(:,:,1); y = sSupport(:,:,2);
+vcNewGraphWin;
+mesh(x,y,psf);
+colormap(jet)
+
+% Label the graph and draw the Airy disk
+ringZ = max(psf(:))*1e-3;
+hold on; p = plot3(adX,adY,adZ + ringZ,'k-');
+set(p,'linewidth',3); hold off;
+xlabel('Position (um)'); ylabel('Position (um)');
+zlabel('Irradiance (relative)');
+title(sprintf('Point spread (%.0f nm)',thisWave));
+
+% Return the plotted values to the user.  They can retrieve these using
+%
+% uData = get(gcf,'userData');   %  Note that case sensitivity is ignored
+udata.x = x; udata.y = y; udata.psf = psf;
+set(gcf,'userdata',udata);
+%% The same result obtains if you use the ISET function
+%%
+f = oiPlot(oi,'psf',[],500,'um');
+%% 
+%
+##### SOURCE END #####
+--></body></html>

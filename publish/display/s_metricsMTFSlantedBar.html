@@ -1,0 +1,356 @@
+
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+   <!--
+This HTML was auto-generated from MATLAB code.
+To make changes, update the MATLAB code and republish this document.
+      --><title>The slanted Bar and ISO 12233 metric</title><meta name="generator" content="MATLAB 9.5"><link rel="schema.DC" href="http://purl.org/dc/elements/1.1/"><meta name="DC.date" content="2020-02-29"><meta name="DC.source" content="s_metricsMTFSlantedBar.m"><style type="text/css">
+html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,font,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none}:focus{outine:0}ins{text-decoration:none}del{text-decoration:line-through}table{border-collapse:collapse;border-spacing:0}
+
+html { min-height:100%; margin-bottom:1px; }
+html body { height:100%; margin:0px; font-family:Georgia, Helvetica, sans-serif; font-size:12px; color:#000; line-height:140%; background:#fff none; overflow-y:scroll; }
+html body td { vertical-align:top; text-align:left; }
+
+h1 { padding:0px; margin:0px 0px 25px; font-family:Arial, Helvetica, sans-serif; font-size:1.5em; color:#d55000; line-height:100%; font-weight:normal; }
+h2 { padding:0px; margin:0px 0px 8px; font-family:Arial, Helvetica, sans-serif; font-size:1.2em; color:#000; font-weight:bold; line-height:140%; border-bottom:1px solid #d6d4d4; display:block; }
+h3 { padding:0px; margin:0px 0px 5px; font-family:Arial, Helvetica, sans-serif; font-size:1.1em; color:#000; font-weight:bold; line-height:140%; }
+
+a { color:#005fce; text-decoration:none; }
+a:hover { color:#005fce; text-decoration:underline; }
+a:visited { color:#004aa0; text-decoration:none; }
+
+p { padding:0px; margin:0px 0px 20px; }
+img { padding:0px; margin:0px 0px 20px; border:none; }
+p img, pre img, tt img, li img, h1 img, h2 img { margin-bottom:0px; } 
+
+ul { padding:0px; margin:0px 0px 20px 23px; list-style:square; }
+ul li { padding:0px; margin:0px 0px 7px 0px; }
+ul li ul { padding:5px 0px 0px; margin:0px 0px 7px 23px; }
+ul li ol li { list-style:decimal; }
+ol { padding:0px; margin:0px 0px 20px 0px; list-style:decimal; }
+ol li { padding:0px; margin:0px 0px 7px 23px; list-style-type:decimal; }
+ol li ol { padding:5px 0px 0px; margin:0px 0px 7px 0px; }
+ol li ol li { list-style-type:lower-alpha; }
+ol li ul { padding-top:7px; }
+ol li ul li { list-style:square; }
+
+.content { font-size:1.2em; line-height:140%; padding: 20px; }
+
+pre, code { font-size:14px; }
+tt { font-size: 1.2em; }
+pre { margin:0px 0px 20px; }
+pre.codeinput { padding:10px; border:1px solid #d3d3d3; background:#f7f7f7; }
+pre.codeoutput { padding:10px 11px; margin:0px 0px 20px; color:#4c4c4c; }
+pre.error { color:red; }
+
+@media print { pre.codeinput, pre.codeoutput { word-wrap:break-word; width:100%; } }
+
+span.keyword { color:#0000FF }
+span.comment { color:#228B22 }
+span.string { color:#A020F0 }
+span.untermstring { color:#B20000 }
+span.syscmd { color:#B28C00 }
+
+.footer { width:auto; padding:10px 0px; margin:25px 0px 0px; border-top:1px dotted #878787; font-size:0.8em; line-height:140%; font-style:italic; color:#878787; text-align:left; float:none; }
+.footer p { margin:0px; }
+.footer a { color:#878787; }
+.footer a:hover { color:#878787; text-decoration:underline; }
+.footer a:visited { color:#878787; }
+
+table th { padding:7px 5px; text-align:left; vertical-align:middle; border: 1px solid #d6d4d4; font-weight:bold; }
+table td { padding:7px 5px; text-align:left; vertical-align:top; border:1px solid #d6d4d4; }
+
+
+
+
+
+  </style></head><body><div class="content"><h1>The slanted Bar and ISO 12233 metric</h1><!--introduction--><p>The ISO 12233 standard defines a modulation transfer function for assessing system acuity.</p><p>This script also illustrates how to # define a scene # create an optical image from the scene # define a monochrome sensor # evaluate the sensor MTF</p><p>We measure the system MTF properties using a simple slanted bar target along with the ISO 12233 standard methods.</p><p>This script is an example of a complicated (but useful) calculation.  We suggest that you begin programming scripts using other, simpler routines.  We include this script because it shows many features of the scripting language and the ability to interact with the GUI from scripts.</p><p>See also:  ISO12233, s_pixelSizeMTF, ISOFindSlantedBar, ieDrawShape, ipCompute</p><p>Copyright ImagEval Consultants, LLC, 2005.</p><!--/introduction--><h2>Contents</h2><div><ul><li><a href="#2">First, create a slanted bar image.  Make the slope some uneven value</a></li><li><a href="#3">Create an optical image with some default optics.</a></li><li><a href="#4">Create a default monochrome image sensor array</a></li><li><a href="#5">Run the computation for the monochrome sensor</a></li><li><a href="#6">Should be the same, but from the ie routine</a></li><li><a href="#7">Now for a monochrome sensor</a></li><li><a href="#8">Plot MTF data</a></li></ul></div><pre class="codeinput">ieInit
+</pre><h2 id="2">First, create a slanted bar image.  Make the slope some uneven value</h2><pre class="codeinput">sz = 512;    <span class="comment">%Row and col samples</span>
+slope = 7/3;
+meanL = 100; <span class="comment">% cd/m2</span>
+viewD = 1;   <span class="comment">% Viewing distance (m)</span>
+fov   = 5;   <span class="comment">% Horizontal field of view  (deg)</span>
+
+scene = sceneCreate(<span class="string">'slantedBar'</span>,sz,slope);
+
+<span class="comment">% Now we will set the parameters of these various objects.</span>
+<span class="comment">% First, let's set the scene field of view.</span>
+scene = sceneAdjustLuminance(scene,meanL);    <span class="comment">% Candelas/m2</span>
+scene = sceneSet(scene,<span class="string">'distance'</span>,viewD);       <span class="comment">% meters</span>
+scene = sceneSet(scene,<span class="string">'fov'</span>,fov);            <span class="comment">% Field of view in degrees</span>
+<span class="comment">% vcAddAndSelectObject(scene); sceneWindow;</span>
+</pre><h2 id="3">Create an optical image with some default optics.</h2><pre class="codeinput">oi = oiCreate;
+
+fNumber = 2;
+optics = oiGet(oi,<span class="string">'optics'</span>);
+optics = opticsSet(optics,<span class="string">'fnumber'</span>,fNumber);
+oi = oiSet(oi,<span class="string">'optics'</span>,optics');
+
+<span class="comment">% Now, compute the optical image from this scene and the current optical</span>
+<span class="comment">% image properties</span>
+oi = oiCompute(scene,oi);
+<span class="comment">% ieAddObject(oi); oiWindow;</span>
+</pre><h2 id="4">Create a default monochrome image sensor array</h2><pre class="codeinput">sensorM = sensorCreate(<span class="string">'monochrome'</span>);   <span class="comment">% Monocrhome sensor</span>
+sensorC = sensorCreate;                 <span class="comment">% RGB sensor</span>
+
+sensorM = sensorSet(sensorM,<span class="string">'autoExposure'</span>,1);
+sensorC = sensorSet(sensorC,<span class="string">'autoExposure'</span>,1);
+
+<span class="comment">% We are now ready to set sensor and pixel parameters to produce a variety</span>
+<span class="comment">% of captured images. Set the rendering properties for the monochrome</span>
+<span class="comment">% imager. The default does not color convert or color balance, so it is</span>
+<span class="comment">% appropriate.</span>
+vci = ipCreate;
+
+<span class="comment">% To see the scene, optical image, sensor or virtual camera image in the</span>
+<span class="comment">% GUI, use these commands</span>
+<span class="comment">%    vcReplaceObject(scene); sceneWindow;</span>
+<span class="comment">%    vcReplaceObject(oi); oiWindow;</span>
+<span class="comment">%    vcReplaceObject(sensor); sensorImageWindow;</span>
+<span class="comment">%    vcReplaceObject(vci); ipWindow;</span>
+
+<span class="comment">% To determine the masterRect size, run this code and use the</span>
+<span class="comment">% measured values of masterRect.</span>
+<span class="comment">%</span>
+<span class="comment">%    sensor = sensorCompute(sensor,oi);</span>
+<span class="comment">%    vcReplaceObject(sensor);</span>
+<span class="comment">%    vci = ipCompute(vci,sensor);</span>
+<span class="comment">%    vcReplaceObject(vci); ipWindow;</span>
+<span class="comment">%    [roiLocs,masterRect] = vcROISelect(vci);</span>
+<span class="comment">%</span>
+<span class="comment">%    masterRect = [ 27    13    35    53];   % October 2, 2010</span>
+</pre><pre class="codeoutput">Interpolating display SPD for consistency with new wave.
+</pre><h2 id="5">Run the computation for the monochrome sensor</h2><pre class="codeinput">sensor = sensorCompute(sensorC,oi);
+vcReplaceObject(sensor);
+vci = ipCompute(vci,sensor);
+vcReplaceObject(vci); ipWindow;
+
+<span class="comment">% Find a good rectangle</span>
+masterRect = ISOFindSlantedBar(vci);
+h = ieDrawShape(vci,<span class="string">'rectangle'</span>,masterRect);
+
+barImage = vcGetROIData(vci,masterRect,<span class="string">'results'</span>);
+c = masterRect(3)+1;
+r = masterRect(4)+1;
+barImage = reshape(barImage,r,c,3);
+<span class="comment">% vcNewGraphWin; imagesc(barImage(:,:,1)); axis image; colormap(gray);</span>
+
+<span class="comment">% Run the ISO 12233 code.  The results are stored in the window.</span>
+pixel = sensorGet(sensor,<span class="string">'pixel'</span>);
+dx = pixelGet(pixel,<span class="string">'width'</span>,<span class="string">'mm'</span>);
+ISO12233(barImage, dx)
+</pre><pre class="codeoutput">No black border detected
+
+ans = 
+
+  struct with fields:
+
+                  freq: [26&times;1 double]
+                   mtf: [26&times;4 double]
+              nyquistf: 178.5714
+                 mtf50: 82.8000
+    aliasingPercentage: 21.5602
+
+</pre><img vspace="5" hspace="5" src="s_metricsMTFSlantedBar_01.png" alt=""> <img vspace="5" hspace="5" src="s_metricsMTFSlantedBar_02.png" alt=""> <h2 id="6">Should be the same, but from the ie routine</h2><pre class="codeinput">ieISO12233(vci);
+</pre><pre class="codeoutput">Using selected sensor
+No black border detected
+</pre><img vspace="5" hspace="5" src="s_metricsMTFSlantedBar_03.png" alt=""> <h2 id="7">Now for a monochrome sensor</h2><pre class="codeinput">sensor = sensorCompute(sensorM,oi);
+vcReplaceObject(sensor);
+<span class="comment">% sensorImageWindow;</span>
+
+vci = ipCompute(vci,sensor);
+vcReplaceObject(vci); ipWindow;
+h = ieDrawShape(vci,<span class="string">'rectangle'</span>,masterRect);
+<span class="comment">% To get rid of the bar, use:  delete(h)</span>
+<span class="comment">% or just refresh</span>
+
+barImage = vcGetROIData(vci,masterRect,<span class="string">'results'</span>);
+c = masterRect(3)+1;
+r = masterRect(4)+1;
+barImage = reshape(barImage,r,c,3);
+<span class="comment">% vcNewGraphWin; imagesc(barImage(:,:,1)); axis image; colormap(gray);</span>
+
+<span class="comment">% Run the ISO 12233 code.  The results are stored in the window.</span>
+dx = sensorGet(sensor,<span class="string">'pixel width'</span>,<span class="string">'mm'</span>);
+
+<span class="comment">% Run the code, and plot</span>
+ISO12233(barImage, dx, [], <span class="string">'all'</span>);
+</pre><img vspace="5" hspace="5" src="s_metricsMTFSlantedBar_04.png" alt=""> <img vspace="5" hspace="5" src="s_metricsMTFSlantedBar_05.png" alt=""> <h2 id="8">Plot MTF data</h2><pre class="codeinput"><span class="comment">% The mtfData variable contains all the information plotted in this figure.</span>
+<span class="comment">% We graph the results again just to illustrate what is in the data</span>
+<span class="comment">% structure.</span>
+mtfData = get(gcf,<span class="string">'userdata'</span>);
+
+vcNewGraphWin;
+h = plot(mtfData.freq,mtfData.mtf,<span class="string">'-k'</span>);
+hold <span class="string">on</span>
+nfreq = mtfData.nyquistf;
+l = line([nfreq ,nfreq],[0.1,0],<span class="string">'color'</span>,<span class="string">'k'</span>);
+<span class="comment">% text((nfreq-10),0.12,newText,'color','k');</span>
+xlabel(<span class="string">'lines/mm'</span>);
+ylabel(<span class="string">'Relative amplitude'</span>);
+title(<span class="string">'MTF'</span>);
+hold <span class="string">off</span>; grid <span class="string">on</span>
+</pre><img vspace="5" hspace="5" src="s_metricsMTFSlantedBar_06.png" alt=""> <p class="footer"><br><a href="https://www.mathworks.com/products/matlab/">Published with MATLAB&reg; R2018b</a><br></p></div><!--
+##### SOURCE BEGIN #####
+%% The slanted Bar and ISO 12233 metric
+%
+% The ISO 12233 standard defines a modulation transfer function
+% for assessing system acuity.
+%
+% This script also illustrates how to
+% # define a scene
+% # create an optical image from the scene
+% # define a monochrome sensor
+% # evaluate the sensor MTF 
+%
+% We measure the system MTF properties using a simple slanted bar
+% target along with the ISO 12233 standard methods.
+%
+% This script is an example of a complicated (but useful)
+% calculation.  We suggest that you begin programming scripts
+% using other, simpler routines.  We include this script because
+% it shows many features of the scripting language and the
+% ability to interact with the GUI from scripts.
+%
+% See also:  ISO12233, s_pixelSizeMTF, ISOFindSlantedBar,
+% ieDrawShape, ipCompute
+%
+% Copyright ImagEval Consultants, LLC, 2005.
+
+%%
+ieInit
+
+%% First, create a slanted bar image.  Make the slope some uneven value
+sz = 512;    %Row and col samples
+slope = 7/3;
+meanL = 100; % cd/m2
+viewD = 1;   % Viewing distance (m)
+fov   = 5;   % Horizontal field of view  (deg)
+
+scene = sceneCreate('slantedBar',sz,slope);
+
+% Now we will set the parameters of these various objects.
+% First, let's set the scene field of view.
+scene = sceneAdjustLuminance(scene,meanL);    % Candelas/m2
+scene = sceneSet(scene,'distance',viewD);       % meters
+scene = sceneSet(scene,'fov',fov);            % Field of view in degrees
+% vcAddAndSelectObject(scene); sceneWindow;
+
+%% Create an optical image with some default optics.
+oi = oiCreate;
+
+fNumber = 2;
+optics = oiGet(oi,'optics');
+optics = opticsSet(optics,'fnumber',fNumber);
+oi = oiSet(oi,'optics',optics');
+
+% Now, compute the optical image from this scene and the current optical
+% image properties
+oi = oiCompute(scene,oi);
+% ieAddObject(oi); oiWindow;
+
+%%  Create a default monochrome image sensor array
+sensorM = sensorCreate('monochrome');   % Monocrhome sensor
+sensorC = sensorCreate;                 % RGB sensor
+
+sensorM = sensorSet(sensorM,'autoExposure',1);
+sensorC = sensorSet(sensorC,'autoExposure',1);
+
+% We are now ready to set sensor and pixel parameters to produce a variety
+% of captured images. Set the rendering properties for the monochrome
+% imager. The default does not color convert or color balance, so it is
+% appropriate. 
+vci = ipCreate;
+
+% To see the scene, optical image, sensor or virtual camera image in the
+% GUI, use these commands
+%    vcReplaceObject(scene); sceneWindow;
+%    vcReplaceObject(oi); oiWindow;
+%    vcReplaceObject(sensor); sensorImageWindow;
+%    vcReplaceObject(vci); ipWindow;
+
+% To determine the masterRect size, run this code and use the
+% measured values of masterRect.
+%
+%    sensor = sensorCompute(sensor,oi); 
+%    vcReplaceObject(sensor);
+%    vci = ipCompute(vci,sensor);
+%    vcReplaceObject(vci); ipWindow;
+%    [roiLocs,masterRect] = vcROISelect(vci);
+%
+%    masterRect = [ 27    13    35    53];   % October 2, 2010
+
+%% Run the computation for the monochrome sensor
+
+sensor = sensorCompute(sensorC,oi);
+vcReplaceObject(sensor);   
+vci = ipCompute(vci,sensor);
+vcReplaceObject(vci); ipWindow;
+
+% Find a good rectangle
+masterRect = ISOFindSlantedBar(vci);
+h = ieDrawShape(vci,'rectangle',masterRect);
+
+barImage = vcGetROIData(vci,masterRect,'results');
+c = masterRect(3)+1;
+r = masterRect(4)+1;
+barImage = reshape(barImage,r,c,3);
+% vcNewGraphWin; imagesc(barImage(:,:,1)); axis image; colormap(gray);
+
+% Run the ISO 12233 code.  The results are stored in the window.
+pixel = sensorGet(sensor,'pixel');
+dx = pixelGet(pixel,'width','mm');
+ISO12233(barImage, dx) 
+
+%% Should be the same, but from the ie routine
+
+ieISO12233(vci);
+
+%% Now for a monochrome sensor
+
+sensor = sensorCompute(sensorM,oi);
+vcReplaceObject(sensor); 
+% sensorImageWindow;
+    
+vci = ipCompute(vci,sensor);
+vcReplaceObject(vci); ipWindow;
+h = ieDrawShape(vci,'rectangle',masterRect);
+% To get rid of the bar, use:  delete(h)
+% or just refresh
+
+barImage = vcGetROIData(vci,masterRect,'results');
+c = masterRect(3)+1;
+r = masterRect(4)+1;
+barImage = reshape(barImage,r,c,3);
+% vcNewGraphWin; imagesc(barImage(:,:,1)); axis image; colormap(gray);
+
+% Run the ISO 12233 code.  The results are stored in the window.
+dx = sensorGet(sensor,'pixel width','mm');
+
+% Run the code, and plot
+ISO12233(barImage, dx, [], 'all');
+
+%% Plot MTF data
+
+% The mtfData variable contains all the information plotted in this figure.
+% We graph the results again just to illustrate what is in the data
+% structure.
+mtfData = get(gcf,'userdata');
+
+vcNewGraphWin;
+h = plot(mtfData.freq,mtfData.mtf,'-k');
+hold on
+nfreq = mtfData.nyquistf;
+l = line([nfreq ,nfreq],[0.1,0],'color','k');
+% text((nfreq-10),0.12,newText,'color','k');
+xlabel('lines/mm');
+ylabel('Relative amplitude');
+title('MTF');
+hold off; grid on
+
+%%
+
+##### SOURCE END #####
+--></body></html>

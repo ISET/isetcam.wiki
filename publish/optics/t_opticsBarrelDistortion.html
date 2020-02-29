@@ -1,0 +1,488 @@
+
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+   <!--
+This HTML was auto-generated from MATLAB code.
+To make changes, update the MATLAB code and republish this document.
+      --><title>The Blasinski implementation of barrel distortion removal</title><meta name="generator" content="MATLAB 9.5"><link rel="schema.DC" href="http://purl.org/dc/elements/1.1/"><meta name="DC.date" content="2020-02-29"><meta name="DC.source" content="t_opticsBarrelDistortion.m"><style type="text/css">
+html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,font,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none}:focus{outine:0}ins{text-decoration:none}del{text-decoration:line-through}table{border-collapse:collapse;border-spacing:0}
+
+html { min-height:100%; margin-bottom:1px; }
+html body { height:100%; margin:0px; font-family:Georgia, Helvetica, sans-serif; font-size:12px; color:#000; line-height:140%; background:#fff none; overflow-y:scroll; }
+html body td { vertical-align:top; text-align:left; }
+
+h1 { padding:0px; margin:0px 0px 25px; font-family:Arial, Helvetica, sans-serif; font-size:1.5em; color:#d55000; line-height:100%; font-weight:normal; }
+h2 { padding:0px; margin:0px 0px 8px; font-family:Arial, Helvetica, sans-serif; font-size:1.2em; color:#000; font-weight:bold; line-height:140%; border-bottom:1px solid #d6d4d4; display:block; }
+h3 { padding:0px; margin:0px 0px 5px; font-family:Arial, Helvetica, sans-serif; font-size:1.1em; color:#000; font-weight:bold; line-height:140%; }
+
+a { color:#005fce; text-decoration:none; }
+a:hover { color:#005fce; text-decoration:underline; }
+a:visited { color:#004aa0; text-decoration:none; }
+
+p { padding:0px; margin:0px 0px 20px; }
+img { padding:0px; margin:0px 0px 20px; border:none; }
+p img, pre img, tt img, li img, h1 img, h2 img { margin-bottom:0px; } 
+
+ul { padding:0px; margin:0px 0px 20px 23px; list-style:square; }
+ul li { padding:0px; margin:0px 0px 7px 0px; }
+ul li ul { padding:5px 0px 0px; margin:0px 0px 7px 23px; }
+ul li ol li { list-style:decimal; }
+ol { padding:0px; margin:0px 0px 20px 0px; list-style:decimal; }
+ol li { padding:0px; margin:0px 0px 7px 23px; list-style-type:decimal; }
+ol li ol { padding:5px 0px 0px; margin:0px 0px 7px 0px; }
+ol li ol li { list-style-type:lower-alpha; }
+ol li ul { padding-top:7px; }
+ol li ul li { list-style:square; }
+
+.content { font-size:1.2em; line-height:140%; padding: 20px; }
+
+pre, code { font-size:14px; }
+tt { font-size: 1.2em; }
+pre { margin:0px 0px 20px; }
+pre.codeinput { padding:10px; border:1px solid #d3d3d3; background:#f7f7f7; }
+pre.codeoutput { padding:10px 11px; margin:0px 0px 20px; color:#4c4c4c; }
+pre.error { color:red; }
+
+@media print { pre.codeinput, pre.codeoutput { word-wrap:break-word; width:100%; } }
+
+span.keyword { color:#0000FF }
+span.comment { color:#228B22 }
+span.string { color:#A020F0 }
+span.untermstring { color:#B20000 }
+span.syscmd { color:#B28C00 }
+
+.footer { width:auto; padding:10px 0px; margin:25px 0px 0px; border-top:1px dotted #878787; font-size:0.8em; line-height:140%; font-style:italic; color:#878787; text-align:left; float:none; }
+.footer p { margin:0px; }
+.footer a { color:#878787; }
+.footer a:hover { color:#878787; text-decoration:underline; }
+.footer a:visited { color:#878787; }
+
+table th { padding:7px 5px; text-align:left; vertical-align:middle; border: 1px solid #d6d4d4; font-weight:bold; }
+table td { padding:7px 5px; text-align:left; vertical-align:top; border:1px solid #d6d4d4; }
+
+
+
+
+
+  </style></head><body><div class="content"><h1>The Blasinski implementation of barrel distortion removal</h1><!--introduction--><p>The barrel distortion is removed in two ways:</p><pre>1. A common polynominal approach.
+   (&lt;http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=351044 Shah et. al. 1994&gt; )
+2. A hardware implementation friendly coefficient method.
+   (&lt;http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6011854&amp;tag=1 Blasinski et al. ICME 2011&gt;)</pre><p>Henryk Blasinski and BW 2012</p><!--/introduction--><h2>Contents</h2><div><ul><li><a href="#2">Create a scene of grid line</a></li><li><a href="#3">Compute irradiance through a wide angle lens</a></li><li><a href="#4">Correct the distorted image</a></li><li><a href="#5">Remove the barrel distortion from the optical image</a></li><li><a href="#6">Remove barel distortion using the coefficient method</a></li></ul></div><pre class="codeinput">ieInit
+</pre><h2 id="2">Create a scene of grid line</h2><pre class="codeinput">scene = sceneCreate(<span class="string">'gridlines'</span>,[512 512], 48);
+scene = sceneInterpolateW(scene,(450:100:650));  <span class="comment">% Small wavelength sample</span>
+scene = sceneSet(scene,<span class="string">'hfov'</span>,45);
+scene = sceneSet(scene,<span class="string">'name'</span>,<span class="string">'rtDemo-Large-grid'</span>);
+
+<span class="comment">% Show the grid line scene</span>
+ieAddObject(scene); sceneWindow;
+</pre><img vspace="5" hspace="5" src="t_opticsBarrelDistortion_01.png" alt=""> <h2 id="3">Compute irradiance through a wide angle lens</h2><pre class="codeinput"><span class="comment">% Set up default optical image</span>
+oi = oiCreate;
+
+<span class="comment">% Load in the wide angle lens optics file created by Zemax (zm)</span>
+opticsFileName = fullfile(isetRootPath,<span class="string">'data'</span>,<span class="string">'optics'</span>,<span class="string">'zmWideAngle.mat'</span>);
+load(opticsFileName,<span class="string">'optics'</span>);
+
+<span class="comment">% Set the oi with the optics loaded from the file</span>
+oi = oiSet(oi,<span class="string">'optics'</span>,optics);
+
+<span class="comment">% Retrieve it and print its name to verify and inform user</span>
+optics = oiGet(oi,<span class="string">'optics'</span>);
+fprintf(<span class="string">'Ray trace optics: %s\n'</span>,opticsGet(optics,<span class="string">'lensFile'</span>));
+
+<span class="comment">% Now, match the scene properties</span>
+oi = oiSet(oi,<span class="string">'wangular'</span>,sceneGet(scene,<span class="string">'wangular'</span>));
+oi = oiSet(oi,<span class="string">'wave'</span>,sceneGet(scene,<span class="string">'wave'</span>));
+
+<span class="comment">% Match the scene distance and the rt distance.  They are both essentially</span>
+<span class="comment">% infinite.</span>
+scene   = sceneSet(scene,<span class="string">'distance'</span>,2);  <span class="comment">% Two meters - essentially inf</span>
+optics  = opticsSet(optics,<span class="string">'rtObjectDistance'</span>,sceneGet(scene,<span class="string">'distance'</span>,<span class="string">'mm'</span>));
+
+oi = oiSet(oi,<span class="string">'optics'</span>,optics);
+oi = oiSet(oi,<span class="string">'optics model'</span>,<span class="string">'ray trace'</span>);
+
+ieSessionSet(<span class="string">'waitbar'</span>,<span class="string">'on'</span>)
+oi = oiCompute(scene,oi);
+ieAddObject(oi); oiWindow;
+</pre><pre class="codeoutput">Ray trace optics: wideAngle.zmx
+Geometric distortion ...Warning: Polynomial is not unique; degree &gt;= number of data points. 
+Warning: Polynomial is not unique; degree &gt;= number of data points. 
+Warning: Polynomial is not unique; degree &gt;= number of data points. 
+
+Pre-computing PSFs...Setting up for scene rtDemo-Large-grid
+Eccentricity bands: 0.000 (um)
+Eccentricity bands: 87.491 (um)
+Eccentricity bands: 174.981 (um)
+Eccentricity bands: 262.472 (um)
+Eccentricity bands: 349.962 (um)
+Eccentricity bands: 437.453 (um)
+PSF sample grid: 54 by 54
+Done precomputing PSFs.
+Applying PSFs.
+6 eccentricity bands
+Done applying PSFs.
+</pre><img vspace="5" hspace="5" src="t_opticsBarrelDistortion_02.png" alt=""> <h2 id="4">Correct the distorted image</h2><pre class="codeinput">Corrected = opticsGet(optics,<span class="string">'rtgeomfieldheight'</span>,<span class="string">'mm'</span>);
+CorrectedMax = opticsGet(optics,<span class="string">'rtgeommaxfieldheight'</span>,<span class="string">'mm'</span>);
+
+<span class="comment">% The distortion function depends on the wavelength, here we are somewhat</span>
+<span class="comment">% randomly selecting the middle wavelengths distortion curve.</span>
+DistWavelengths = opticsGet(optics,<span class="string">'rtgeomwavelength'</span>);
+Distorted = opticsGet(optics,<span class="string">'rtgeomfunction'</span>,DistWavelengths(2),<span class="string">'mm'</span>);
+
+<span class="comment">% Compute a 2nd order polynominal approximation</span>
+polycoefs = polyfit(Corrected,Distorted,2);
+
+<span class="comment">% Plot the approximation for 100 equally spaced sample points</span>
+CorrImHeight = linspace(0,CorrectedMax,100);
+DistImHeight = polyval(polycoefs,CorrImHeight);
+
+vcNewGraphWin;
+plot(Corrected,Distorted,<span class="string">'x'</span>,<span class="string">'LineWidth'</span>,2); hold <span class="string">on</span>;
+plot(CorrImHeight,DistImHeight,<span class="string">'g'</span>);
+xlabel(<span class="string">'Corrected image height, mm'</span>);
+ylabel(<span class="string">'Distorted image height, mm'</span>);
+title(<span class="string">'Lens distortion curves'</span>);
+legend(<span class="string">'Measured'</span>,<span class="string">'2^{nd} order approx.'</span>);
+</pre><img vspace="5" hspace="5" src="t_opticsBarrelDistortion_03.png" alt=""> <h2 id="5">Remove the barrel distortion from the optical image</h2><pre class="codeinput">imgRows = oiGet(oi,<span class="string">'rows'</span>);
+imgCols = oiGet(oi,<span class="string">'cols'</span>);
+
+<span class="comment">% Compute the width and height of a pixel in mm.</span>
+imgDistance = oiGet(oi,<span class="string">'distance per sample'</span>,<span class="string">'mm'</span>);
+pxH = imgDistance(1);
+pxW = imgDistance(2);
+
+Center = oiGet(oi,<span class="string">'centerpixel'</span>);
+yc = Center(1);
+xc = Center(2);
+
+DistortedImage = oiGet(oi,<span class="string">'rgb image'</span>,0.6);
+CorrectedImage = zeros(imgRows,imgCols,3);
+
+h = waitbar(0,<span class="string">'Correcting distortion'</span>);
+<span class="keyword">for</span> y=1:imgRows
+    waitbar(y/imgRows,h);
+    <span class="keyword">for</span> x=1:imgCols
+        <span class="comment">% Compute pixel coordinates in mm:</span>
+        xx = (x-xc)*pxW;
+        yy = (y-yc)*pxH;
+
+        <span class="comment">% Compute the azimuth angle, consider a separate case when theta=90</span>
+        <span class="comment">% degrees</span>
+        <span class="keyword">if</span> xx~=0
+            theta = atand(abs(yy/xx));
+        <span class="keyword">else</span>
+            theta = 90;
+        <span class="keyword">end</span>
+
+        <span class="comment">% Compute the height of the pixel</span>
+        r_corr = sqrt(xx^2 + yy^2);
+        <span class="comment">% Compute the corresponding height in the distorted domain</span>
+        r_dist = polyval(polycoefs,r_corr);
+
+        <span class="comment">% Convert back to rectangular coordinates, make sure the</span>
+        <span class="comment">% coordinates have consistend signs.</span>
+        x_dist = (sign(xx)*round(r_dist*cosd(theta)/pxW) + xc);
+        y_dist = (sign(yy)*round(r_dist*sind(theta)/pxH) + yc);
+
+        <span class="comment">% Copy image intensity:</span>
+        CorrectedImage(y,x,:) = DistortedImage(y_dist,x_dist,:);
+
+    <span class="keyword">end</span>
+<span class="keyword">end</span>
+close(h)
+
+vcNewGraphWin; imshow(CorrectedImage);
+title(<span class="string">'Barrel distortion removal - polynominal'</span>);
+</pre><img vspace="5" hspace="5" src="t_opticsBarrelDistortion_04.png" alt=""> <h2 id="6">Remove barel distortion using the coefficient method</h2><pre class="codeinput"><span class="comment">% First we need to compute the distortion function the classical way</span>
+Corrected = opticsGet(optics,<span class="string">'rtgeomfieldheight'</span>,<span class="string">'mm'</span>);
+CorrectedMax = opticsGet(optics,<span class="string">'rtgeommaxfieldheight'</span>,<span class="string">'mm'</span>);
+CorrImHeight = linspace(0,CorrectedMax,100);
+
+DistWavelengths = opticsGet(optics,<span class="string">'rtgeomwavelength'</span>);
+Distorted = opticsGet(optics,<span class="string">'rtgeomfunction'</span>,DistWavelengths(2),<span class="string">'mm'</span>);
+polycoefs = polyfit(Corrected,Distorted,2);
+
+<span class="comment">% Now we define the Cf as a ratio between the distorted and corrected image</span>
+<span class="comment">% heights</span>
+Cf = polyval(polycoefs,CorrImHeight,2)./CorrImHeight;
+
+<span class="comment">% Since the first element of CorrImHeight is zero we get a NaN:</span>
+Cf = Cf(2:end);
+CorrImHeight = CorrImHeight(2:end);
+<span class="comment">% And we fit in a polynominal s.t. Cf=function(height^2)</span>
+pc = polyfit(CorrImHeight.^2,Cf,2);
+CfApprox = polyval(pc,CorrImHeight.^2);
+
+<span class="comment">% Plot the distortion curves</span>
+vcNewGraphWin;
+plot(CorrImHeight.^2,Cf,<span class="string">'r'</span>,<span class="string">'LineWidth'</span>,2); hold <span class="string">on</span>;
+plot(CorrImHeight.^2,CfApprox,<span class="string">'gx'</span>);
+xlabel(<span class="string">'{Image height}^2'</span>);
+ylabel(<span class="string">'C_f'</span>);
+title(<span class="string">'Coefficient method distortion curve'</span>);
+legend(<span class="string">'Actual'</span>,<span class="string">'Approximated'</span>);
+
+
+<span class="comment">% As previously we extract optical image parameters.</span>
+imgRows = oiGet(oi,<span class="string">'rows'</span>);
+imgCols = oiGet(oi,<span class="string">'cols'</span>);
+
+<span class="comment">% Compute the width and height of a pixel in mm.</span>
+imgDistance = oiGet(oi,<span class="string">'distance per sample'</span>,<span class="string">'mm'</span>);
+pxH = imgDistance(1);
+pxW = imgDistance(2);
+
+Center = oiGet(oi,<span class="string">'centerpixel'</span>);
+yc = Center(1);
+xc = Center(2);
+
+<span class="comment">% Remove the distortion</span>
+DistortedImage = oiGet(oi,<span class="string">'rgb image'</span>,0.6);
+CorrectedImage = zeros(imgRows,imgCols,3);
+
+h = waitbar(0,<span class="string">'Correcting distortion'</span>);
+<span class="keyword">for</span> y=1:imgRows
+    waitbar(y/imgRows,h);
+    <span class="keyword">for</span> x=1:imgCols
+        <span class="comment">% Compute pixel coordinates in mm:</span>
+        xx = (x-xc)*pxW;
+        yy = (y-yc)*pxH;
+
+        <span class="comment">% Compute the pixel height</span>
+        r_corr = xx^2 + yy^2;
+
+        <span class="comment">% Compyte the coordinate correction coefficient</span>
+        C_f = polyval(pc,r_corr);
+
+        <span class="comment">% Apply the correction coefficient to corrected coordinates:</span>
+        y_dist = round(yy/pxH*C_f + yc);
+        x_dist = round(xx/pxW*C_f + xc);
+
+        <span class="comment">% Copy image intensity:</span>
+        CorrectedImage(y,x,:) = DistortedImage(y_dist,x_dist,:);
+
+    <span class="keyword">end</span>
+<span class="keyword">end</span>
+close(h)
+
+vcNewGraphWin; imshow(CorrectedImage);
+title(<span class="string">'Barrel distortion removal - coefficient'</span>);
+</pre><img vspace="5" hspace="5" src="t_opticsBarrelDistortion_05.png" alt=""> <img vspace="5" hspace="5" src="t_opticsBarrelDistortion_06.png" alt=""> <p class="footer"><br><a href="https://www.mathworks.com/products/matlab/">Published with MATLAB&reg; R2018b</a><br></p></div><!--
+##### SOURCE BEGIN #####
+%% The Blasinski implementation of barrel distortion removal
+%
+% The barrel distortion is removed in two ways:
+%
+%  1. A common polynominal approach. 
+%     (<http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=351044 Shah et. al. 1994> )
+%  2. A hardware implementation friendly coefficient method. 
+%     (<http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6011854&tag=1 Blasinski et al. ICME 2011>)
+%
+% Henryk Blasinski and BW 2012
+%
+
+%%
+ieInit
+
+%% Create a scene of grid line
+scene = sceneCreate('gridlines',[512 512], 48);
+scene = sceneInterpolateW(scene,(450:100:650));  % Small wavelength sample
+scene = sceneSet(scene,'hfov',45);
+scene = sceneSet(scene,'name','rtDemo-Large-grid');
+
+% Show the grid line scene
+ieAddObject(scene); sceneWindow;
+
+%% Compute irradiance through a wide angle lens
+
+% Set up default optical image
+oi = oiCreate;
+
+% Load in the wide angle lens optics file created by Zemax (zm)
+opticsFileName = fullfile(isetRootPath,'data','optics','zmWideAngle.mat');
+load(opticsFileName,'optics');
+
+% Set the oi with the optics loaded from the file
+oi = oiSet(oi,'optics',optics);
+
+% Retrieve it and print its name to verify and inform user
+optics = oiGet(oi,'optics');
+fprintf('Ray trace optics: %s\n',opticsGet(optics,'lensFile'));
+
+% Now, match the scene properties
+oi = oiSet(oi,'wangular',sceneGet(scene,'wangular'));
+oi = oiSet(oi,'wave',sceneGet(scene,'wave'));
+
+% Match the scene distance and the rt distance.  They are both essentially
+% infinite.
+scene   = sceneSet(scene,'distance',2);  % Two meters - essentially inf
+optics  = opticsSet(optics,'rtObjectDistance',sceneGet(scene,'distance','mm'));
+
+oi = oiSet(oi,'optics',optics);
+oi = oiSet(oi,'optics model','ray trace');
+
+ieSessionSet('waitbar','on')
+oi = oiCompute(scene,oi);
+ieAddObject(oi); oiWindow;
+
+%% Correct the distorted image
+
+Corrected = opticsGet(optics,'rtgeomfieldheight','mm');
+CorrectedMax = opticsGet(optics,'rtgeommaxfieldheight','mm');
+
+% The distortion function depends on the wavelength, here we are somewhat
+% randomly selecting the middle wavelengths distortion curve.
+DistWavelengths = opticsGet(optics,'rtgeomwavelength');
+Distorted = opticsGet(optics,'rtgeomfunction',DistWavelengths(2),'mm'); 
+
+% Compute a 2nd order polynominal approximation
+polycoefs = polyfit(Corrected,Distorted,2);
+
+% Plot the approximation for 100 equally spaced sample points
+CorrImHeight = linspace(0,CorrectedMax,100);
+DistImHeight = polyval(polycoefs,CorrImHeight);
+
+vcNewGraphWin;
+plot(Corrected,Distorted,'x','LineWidth',2); hold on;
+plot(CorrImHeight,DistImHeight,'g');
+xlabel('Corrected image height, mm'); 
+ylabel('Distorted image height, mm');
+title('Lens distortion curves');
+legend('Measured','2^{nd} order approx.');
+
+%% Remove the barrel distortion from the optical image
+
+imgRows = oiGet(oi,'rows');
+imgCols = oiGet(oi,'cols');
+
+% Compute the width and height of a pixel in mm.
+imgDistance = oiGet(oi,'distance per sample','mm');
+pxH = imgDistance(1);
+pxW = imgDistance(2);
+
+Center = oiGet(oi,'centerpixel');
+yc = Center(1);
+xc = Center(2);
+
+DistortedImage = oiGet(oi,'rgb image',0.6);
+CorrectedImage = zeros(imgRows,imgCols,3);
+
+h = waitbar(0,'Correcting distortion');
+for y=1:imgRows
+    waitbar(y/imgRows,h);
+    for x=1:imgCols
+        % Compute pixel coordinates in mm:
+        xx = (x-xc)*pxW;
+        yy = (y-yc)*pxH;
+        
+        % Compute the azimuth angle, consider a separate case when theta=90
+        % degrees
+        if xx~=0
+            theta = atand(abs(yy/xx));
+        else
+            theta = 90;
+        end
+        
+        % Compute the height of the pixel
+        r_corr = sqrt(xx^2 + yy^2);
+        % Compute the corresponding height in the distorted domain
+        r_dist = polyval(polycoefs,r_corr);
+        
+        % Convert back to rectangular coordinates, make sure the
+        % coordinates have consistend signs.
+        x_dist = (sign(xx)*round(r_dist*cosd(theta)/pxW) + xc);
+        y_dist = (sign(yy)*round(r_dist*sind(theta)/pxH) + yc);
+        
+        % Copy image intensity:
+        CorrectedImage(y,x,:) = DistortedImage(y_dist,x_dist,:);
+        
+    end
+end
+close(h)
+
+vcNewGraphWin; imshow(CorrectedImage); 
+title('Barrel distortion removal - polynominal');
+
+
+%% Remove barel distortion using the coefficient method
+
+% First we need to compute the distortion function the classical way
+Corrected = opticsGet(optics,'rtgeomfieldheight','mm');
+CorrectedMax = opticsGet(optics,'rtgeommaxfieldheight','mm');
+CorrImHeight = linspace(0,CorrectedMax,100);
+
+DistWavelengths = opticsGet(optics,'rtgeomwavelength');
+Distorted = opticsGet(optics,'rtgeomfunction',DistWavelengths(2),'mm'); 
+polycoefs = polyfit(Corrected,Distorted,2);
+
+% Now we define the Cf as a ratio between the distorted and corrected image
+% heights
+Cf = polyval(polycoefs,CorrImHeight,2)./CorrImHeight;
+
+% Since the first element of CorrImHeight is zero we get a NaN:
+Cf = Cf(2:end);
+CorrImHeight = CorrImHeight(2:end);
+% And we fit in a polynominal s.t. Cf=function(height^2)
+pc = polyfit(CorrImHeight.^2,Cf,2);
+CfApprox = polyval(pc,CorrImHeight.^2);
+
+% Plot the distortion curves
+vcNewGraphWin;
+plot(CorrImHeight.^2,Cf,'r','LineWidth',2); hold on;
+plot(CorrImHeight.^2,CfApprox,'gx');
+xlabel('{Image height}^2');
+ylabel('C_f');
+title('Coefficient method distortion curve');
+legend('Actual','Approximated');
+        
+
+% As previously we extract optical image parameters.
+imgRows = oiGet(oi,'rows');
+imgCols = oiGet(oi,'cols');
+
+% Compute the width and height of a pixel in mm.
+imgDistance = oiGet(oi,'distance per sample','mm');
+pxH = imgDistance(1);
+pxW = imgDistance(2);
+
+Center = oiGet(oi,'centerpixel');
+yc = Center(1);
+xc = Center(2);
+
+% Remove the distortion
+DistortedImage = oiGet(oi,'rgb image',0.6);
+CorrectedImage = zeros(imgRows,imgCols,3);
+
+h = waitbar(0,'Correcting distortion');
+for y=1:imgRows
+    waitbar(y/imgRows,h);
+    for x=1:imgCols
+        % Compute pixel coordinates in mm:
+        xx = (x-xc)*pxW;
+        yy = (y-yc)*pxH;
+        
+        % Compute the pixel height
+        r_corr = xx^2 + yy^2;
+        
+        % Compyte the coordinate correction coefficient
+        C_f = polyval(pc,r_corr);
+        
+        % Apply the correction coefficient to corrected coordinates:
+        y_dist = round(yy/pxH*C_f + yc);
+        x_dist = round(xx/pxW*C_f + xc);
+        
+        % Copy image intensity:
+        CorrectedImage(y,x,:) = DistortedImage(y_dist,x_dist,:);
+        
+    end
+end
+close(h)
+
+vcNewGraphWin; imshow(CorrectedImage);
+title('Barrel distortion removal - coefficient');        
+
+%% 
+##### SOURCE END #####
+--></body></html>

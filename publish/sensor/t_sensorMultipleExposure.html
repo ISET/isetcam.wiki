@@ -1,0 +1,265 @@
+
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+   <!--
+This HTML was auto-generated from MATLAB code.
+To make changes, update the MATLAB code and republish this document.
+      --><title>Multiple exposures</title><meta name="generator" content="MATLAB 9.5"><link rel="schema.DC" href="http://purl.org/dc/elements/1.1/"><meta name="DC.date" content="2020-02-29"><meta name="DC.source" content="t_sensorMultipleExposure.m"><style type="text/css">
+html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,font,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none}:focus{outine:0}ins{text-decoration:none}del{text-decoration:line-through}table{border-collapse:collapse;border-spacing:0}
+
+html { min-height:100%; margin-bottom:1px; }
+html body { height:100%; margin:0px; font-family:Georgia, Helvetica, sans-serif; font-size:12px; color:#000; line-height:140%; background:#fff none; overflow-y:scroll; }
+html body td { vertical-align:top; text-align:left; }
+
+h1 { padding:0px; margin:0px 0px 25px; font-family:Arial, Helvetica, sans-serif; font-size:1.5em; color:#d55000; line-height:100%; font-weight:normal; }
+h2 { padding:0px; margin:0px 0px 8px; font-family:Arial, Helvetica, sans-serif; font-size:1.2em; color:#000; font-weight:bold; line-height:140%; border-bottom:1px solid #d6d4d4; display:block; }
+h3 { padding:0px; margin:0px 0px 5px; font-family:Arial, Helvetica, sans-serif; font-size:1.1em; color:#000; font-weight:bold; line-height:140%; }
+
+a { color:#005fce; text-decoration:none; }
+a:hover { color:#005fce; text-decoration:underline; }
+a:visited { color:#004aa0; text-decoration:none; }
+
+p { padding:0px; margin:0px 0px 20px; }
+img { padding:0px; margin:0px 0px 20px; border:none; }
+p img, pre img, tt img, li img, h1 img, h2 img { margin-bottom:0px; } 
+
+ul { padding:0px; margin:0px 0px 20px 23px; list-style:square; }
+ul li { padding:0px; margin:0px 0px 7px 0px; }
+ul li ul { padding:5px 0px 0px; margin:0px 0px 7px 23px; }
+ul li ol li { list-style:decimal; }
+ol { padding:0px; margin:0px 0px 20px 0px; list-style:decimal; }
+ol li { padding:0px; margin:0px 0px 7px 23px; list-style-type:decimal; }
+ol li ol { padding:5px 0px 0px; margin:0px 0px 7px 0px; }
+ol li ol li { list-style-type:lower-alpha; }
+ol li ul { padding-top:7px; }
+ol li ul li { list-style:square; }
+
+.content { font-size:1.2em; line-height:140%; padding: 20px; }
+
+pre, code { font-size:14px; }
+tt { font-size: 1.2em; }
+pre { margin:0px 0px 20px; }
+pre.codeinput { padding:10px; border:1px solid #d3d3d3; background:#f7f7f7; }
+pre.codeoutput { padding:10px 11px; margin:0px 0px 20px; color:#4c4c4c; }
+pre.error { color:red; }
+
+@media print { pre.codeinput, pre.codeoutput { word-wrap:break-word; width:100%; } }
+
+span.keyword { color:#0000FF }
+span.comment { color:#228B22 }
+span.string { color:#A020F0 }
+span.untermstring { color:#B20000 }
+span.syscmd { color:#B28C00 }
+
+.footer { width:auto; padding:10px 0px; margin:25px 0px 0px; border-top:1px dotted #878787; font-size:0.8em; line-height:140%; font-style:italic; color:#878787; text-align:left; float:none; }
+.footer p { margin:0px; }
+.footer a { color:#878787; }
+.footer a:hover { color:#878787; text-decoration:underline; }
+.footer a:visited { color:#878787; }
+
+table th { padding:7px 5px; text-align:left; vertical-align:middle; border: 1px solid #d6d4d4; font-weight:bold; }
+table td { padding:7px 5px; text-align:left; vertical-align:top; border:1px solid #d6d4d4; }
+
+
+
+
+
+  </style></head><body><div class="content"><h1>Multiple exposures</h1><!--introduction--><p>Multiple capture (e.g., bracketing) are common.  Here is an example of combining multiple exposures in ISETCam.</p><p>Wandell, 2019</p><p>See also  sensorComputeMEV, t_sensorBurst</p><!--/introduction--><h2>Contents</h2><div><ul><li><a href="#2">Set up the default scene and the oi</a></li><li><a href="#3">Run the sensor simulation</a></li><li><a href="#5">Now in MEV mode</a></li><li><a href="#6">One combination method</a></li><li><a href="#7">Notice that there is less noise in the dark regions</a></li><li><a href="#8">For comparison with multiple exposure</a></li><li><a href="#9">This is the same computation but using the sensorComputeMEV method</a></li><li><a href="#10">END</a></li></ul></div><pre class="codeinput">ieInit
+</pre><h2 id="2">Set up the default scene and the oi</h2><pre class="codeinput"><span class="comment">% We will use an HDR scene before long, rather than this default.</span>
+<span class="comment">% scene = sceneCreate;</span>
+scene = sceneFromFile(<span class="string">'Feng_Office-hdrs.mat'</span>,<span class="string">'multispectral'</span>);
+<span class="comment">% sceneWindow(scene); sceneSet(scene,'display mode','hdr');</span>
+oi = oiCreate; oi = oiCompute(oi,scene);
+</pre><pre class="codeoutput">Reading multispectral data with mcCOEF.
+Saved using svd method
+</pre><h2 id="3">Run the sensor simulation</h2><pre class="codeinput"><span class="comment">% First in single auto exposure mode</span>
+sensor = sensorCreate;
+sensor = sensorSet(sensor,<span class="string">'fov'</span>,sceneGet(scene,<span class="string">'fov'</span>));
+sensor = sensorCompute(sensor,oi);
+sensor = sensorSet(sensor,<span class="string">'name'</span>,<span class="string">'Auto exposure'</span>);
+sensorWindow(sensor);
+sensorSet(sensor,<span class="string">'gamma'</span>,0.3);
+</pre><img vspace="5" hspace="5" src="t_sensorMultipleExposure_01.png" alt=""> <pre class="codeinput">ip = ipCreate;
+ip = ipCompute(ip,sensor); ipWindow(ip);
+rgb = hdrRender(ipGet(ip,<span class="string">'srgb'</span>));
+figH = ieNewGraphWin([],<span class="string">'wide'</span>);
+subplot(1,2,1); imagescRGB(rgb); title(<span class="string">'Auto exposure'</span>)
+</pre><pre class="codeoutput">Interpolating display SPD for consistency with new wave.
+</pre><img vspace="5" hspace="5" src="t_sensorMultipleExposure_02.png" alt=""> <img vspace="5" hspace="5" src="t_sensorMultipleExposure_03.png" alt=""> <h2 id="5">Now in MEV mode</h2><p>You might find a maximum time this way. expTime   = autoExposure(oi,sensor);</p><pre class="codeinput">maxTime = 0.2;   <span class="comment">% seconds</span>
+
+<span class="comment">% Simple bracketing case.  Increasing order of equally scaled exposure</span>
+<span class="comment">% times.</span>
+expTimes  = [maxTime/10, maxTime];
+sensorMEV = sensorSet(sensor,<span class="string">'exp time'</span>,expTimes);
+
+<span class="comment">% Get the multiple exposures.  This will display in bracketing mode</span>
+sensorMEV = sensorCompute(sensorMEV,oi);
+sensorMEV = sensorSet(sensorMEV,<span class="string">'name'</span>,<span class="string">'Multiple'</span>);
+sensorWindow(sensorMEV);
+</pre><img vspace="5" hspace="5" src="t_sensorMultipleExposure_04.png" alt=""> <h2 id="6">One combination method</h2><pre class="codeinput"><span class="comment">% Get the voltages from the multiple exposures</span>
+volts      = sensorGet(sensorMEV,<span class="string">'volts'</span>);
+vSwing     = sensorGet(sensorMEV,<span class="string">'pixel voltage swing'</span>);
+nExposures = sensorGet(sensorMEV,<span class="string">'n exposures'</span>);
+expTimes   = sensorGet(sensorMEV,<span class="string">'exp time'</span>);
+maxTime    = max(expTimes(:));
+
+<span class="comment">% Start out with the volts from the longest exposure time</span>
+combinedV = volts(:,:,end);
+
+<span class="comment">% Find the saturated pixels and replace them with estimates from</span>
+<span class="comment">% shorter durations.  These may be saturated, too.  So, we loop down until</span>
+<span class="comment">% there are no saturated pixels</span>
+thisExp = 1;
+maxV = vSwing*0.95;
+<span class="keyword">for</span> thisExposure = (nExposures - 1):-1:1
+    <span class="comment">% Find the saturated pixels for this level</span>
+    lst = (combinedV &gt; maxV);
+    fprintf(<span class="string">'Exposure %d.  Replacing %d pixels\n'</span>,thisExposure,sum(lst(:)));
+    <span class="keyword">if</span> sum(lst(:)) == 0, <span class="keyword">break</span>
+    <span class="keyword">else</span>
+        <span class="comment">% Scaled volts for the shorter duration.</span>
+        sFactor = (maxTime/expTimes(thisExposure));
+        theseV  = volts(:,:,thisExposure)*sFactor;
+        combinedV(lst) = theseV(lst);
+        maxV = maxV*sFactor;
+        thisExp = thisExp + 1;
+    <span class="keyword">end</span>
+<span class="keyword">end</span>
+</pre><pre class="codeoutput">Exposure 1.  Replacing 4458 pixels
+</pre><h2 id="7">Notice that there is less noise in the dark regions</h2><pre class="codeinput">sensor = sensorSet(sensor,<span class="string">'pixel voltage swing'</span>,max(combinedV(:))/0.95);
+sensor = sensorSet(sensor,<span class="string">'volts'</span>,combinedV);
+sensor = sensorSet(sensor,<span class="string">'name'</span>,<span class="string">'combined'</span>);
+sensorWindow(sensor);
+</pre><img vspace="5" hspace="5" src="t_sensorMultipleExposure_05.png" alt=""> <h2 id="8">For comparison with multiple exposure</h2><pre class="codeinput">ip = ipCompute(ip,sensor); ipWindow(ip);
+rgb = hdrRender(ipGet(ip,<span class="string">'srgb'</span>));
+figure(figH);
+subplot(1,2,2); imagescRGB(rgb); title(<span class="string">'Multiple exposure'</span>)
+</pre><img vspace="5" hspace="5" src="t_sensorMultipleExposure_06.png" alt=""> <img vspace="5" hspace="5" src="t_sensorMultipleExposure_07.png" alt=""> <h2 id="9">This is the same computation but using the sensorComputeMEV method</h2><pre class="codeinput">maxTime  = 0.2;   <span class="comment">% seconds</span>
+expTimes = [maxTime/10, maxTime];
+sensor   = sensorSet(sensor,<span class="string">'exp time'</span>,expTimes);
+
+sensorMEV = sensorComputeMEV(sensor,oi);
+sensorMEV = sensorSet(sensorMEV,<span class="string">'name'</span>,<span class="string">'Multiple exposure 2'</span>);
+sensorWindow(sensorMEV);
+</pre><img vspace="5" hspace="5" src="t_sensorMultipleExposure_08.png" alt=""> <h2 id="10">END</h2><p class="footer"><br><a href="https://www.mathworks.com/products/matlab/">Published with MATLAB&reg; R2018b</a><br></p></div><!--
+##### SOURCE BEGIN #####
+%% Multiple exposures
+%
+% Multiple capture (e.g., bracketing) are common.  Here is an example
+% of combining multiple exposures in ISETCam.
+%
+%
+% Wandell, 2019
+%
+% See also
+%  sensorComputeMEV, t_sensorBurst
+
+%%
+ieInit
+
+%% Set up the default scene and the oi
+
+% We will use an HDR scene before long, rather than this default.
+% scene = sceneCreate;
+scene = sceneFromFile('Feng_Office-hdrs.mat','multispectral');
+% sceneWindow(scene); sceneSet(scene,'display mode','hdr');
+oi = oiCreate; oi = oiCompute(oi,scene);
+
+%% Run the sensor simulation
+
+% First in single auto exposure mode
+sensor = sensorCreate; 
+sensor = sensorSet(sensor,'fov',sceneGet(scene,'fov'));
+sensor = sensorCompute(sensor,oi);
+sensor = sensorSet(sensor,'name','Auto exposure');
+sensorWindow(sensor);
+sensorSet(sensor,'gamma',0.3);
+
+%%
+ip = ipCreate; 
+ip = ipCompute(ip,sensor); ipWindow(ip);
+rgb = hdrRender(ipGet(ip,'srgb'));
+figH = ieNewGraphWin([],'wide'); 
+subplot(1,2,1); imagescRGB(rgb); title('Auto exposure')
+
+%%  Now in MEV mode
+% You might find a maximum time this way.
+% expTime   = autoExposure(oi,sensor);
+maxTime = 0.2;   % seconds
+
+% Simple bracketing case.  Increasing order of equally scaled exposure
+% times.
+expTimes  = [maxTime/10, maxTime];
+sensorMEV = sensorSet(sensor,'exp time',expTimes);
+
+% Get the multiple exposures.  This will display in bracketing mode
+sensorMEV = sensorCompute(sensorMEV,oi);
+sensorMEV = sensorSet(sensorMEV,'name','Multiple');
+sensorWindow(sensorMEV);
+
+%% One combination method
+
+% Get the voltages from the multiple exposures
+volts      = sensorGet(sensorMEV,'volts');
+vSwing     = sensorGet(sensorMEV,'pixel voltage swing');
+nExposures = sensorGet(sensorMEV,'n exposures');
+expTimes   = sensorGet(sensorMEV,'exp time');
+maxTime    = max(expTimes(:));
+
+% Start out with the volts from the longest exposure time
+combinedV = volts(:,:,end);
+
+% Find the saturated pixels and replace them with estimates from
+% shorter durations.  These may be saturated, too.  So, we loop down until
+% there are no saturated pixels
+thisExp = 1;
+maxV = vSwing*0.95;
+for thisExposure = (nExposures - 1):-1:1
+    % Find the saturated pixels for this level
+    lst = (combinedV > maxV);
+    fprintf('Exposure %d.  Replacing %d pixels\n',thisExposure,sum(lst(:)));
+    if sum(lst(:)) == 0, break
+    else
+        % Scaled volts for the shorter duration.
+        sFactor = (maxTime/expTimes(thisExposure));
+        theseV  = volts(:,:,thisExposure)*sFactor;
+        combinedV(lst) = theseV(lst);
+        maxV = maxV*sFactor;
+        thisExp = thisExp + 1;
+    end
+end
+
+%% Notice that there is less noise in the dark regions
+
+sensor = sensorSet(sensor,'pixel voltage swing',max(combinedV(:))/0.95);
+sensor = sensorSet(sensor,'volts',combinedV);
+sensor = sensorSet(sensor,'name','combined');
+sensorWindow(sensor);
+
+%% For comparison with multiple exposure
+
+ip = ipCompute(ip,sensor); ipWindow(ip);
+rgb = hdrRender(ipGet(ip,'srgb'));
+figure(figH);
+subplot(1,2,2); imagescRGB(rgb); title('Multiple exposure')
+
+%% This is the same computation but using the sensorComputeMEV method
+
+maxTime  = 0.2;   % seconds
+expTimes = [maxTime/10, maxTime];
+sensor   = sensorSet(sensor,'exp time',expTimes);
+
+sensorMEV = sensorComputeMEV(sensor,oi);
+sensorMEV = sensorSet(sensorMEV,'name','Multiple exposure 2');
+sensorWindow(sensorMEV);
+
+%% END
+
+
+
+
+
+##### SOURCE END #####
+--></body></html>
