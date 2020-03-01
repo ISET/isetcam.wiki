@@ -6,8 +6,7 @@
   * [s_sceneDemo](https://scarlet.stanford.edu/~brian/isetcam/manuals/publish/scene/s_sceneDemo.html) Create and modify scene parameters [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneDemo.pdf)
   * [s_sceneExamples](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneExamples.html) Examples of built-in scenes [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneExamples.pdf)
   * [s_sceneDataExtractionAndPlotting](http://imageval.com/iCAMscripts/scene/s_sceneDataExtractionAndPlotting.html) The scene Window [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneDataExtractionAndPlotting.pdf)
-  * [s_sceneRoi](http://imageval.com/iCAMscripts/scene/s_sceneRoi.html) Extracting region of interest (ROI) scene data
- [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneRoi.pdf)
+  * [s_sceneRoi](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneRoi.html) Extracting region of interest (ROI) scene data [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneRoi.pdf)
 
 ### RGB, multiband and hyperspectral
   * [t_sceneRGB2Radiance](http://imageval.com/iCAMtutorials/scene/t_sceneRGB2Radiance.html) Generate a scene from an RGB image
