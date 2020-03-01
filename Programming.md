@@ -11,7 +11,7 @@
 * **window** functions to bring up a graphical user interface (e.g. sensorWindow)
 
 ## Function browser
-This [link browses through the isetcam functions](https://scarlet.stanford.edu/~brian/isetcam/manuals/index.html)
+This [link browses through the isetcam functions](https://scarlet.stanford.edu/~brian/isetcam/manuals/menu.html)
 
 ## Names and documentation
 
