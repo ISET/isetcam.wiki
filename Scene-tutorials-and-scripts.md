@@ -4,7 +4,7 @@
   * [t_sceneSurfaceModels](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneSurfaceModels.html) Use linear models to approximate surface reflectances [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneSurfaceModels.pdf) 
   * [s_sceneDemo](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneDemo.html) Create and modify scene parameters [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneDemo.pdf)
   * [s_sceneExamples](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneExamples.html) Examples of built-in scenes [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneExamples.pdf)
-  * [s_sceneDataExtractionAndPlotting](http://imageval.com/iCAMscripts/scene/s_sceneDataExtractionAndPlotting.html) The scene Window [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneDataExtractionAndPlotting.pdf)
+  * [s_sceneDataExtractionAndPlotting](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneDataExtractionAndPlotting.html) The scene Window [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneDataExtractionAndPlotting.pdf)
   * [s_sceneRoi](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneRoi.html) Extracting region of interest (ROI) scene data [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneRoi.pdf)
 
 ### RGB, multiband and hyperspectral
@@ -29,11 +29,11 @@
   * [s_sceneChangeIlluminant](http://imageval.com/iCAMscripts/scene/s_sceneChangeIlluminant.html) Change the illuminant spectral power distribution of a scene
   * [s_sceneCCT](http://imageval.com/iCAMscripts/scene/s_sceneCCT.html) Correlated color temperature of a light (spectral power distribution)
   * [s_sceneReflectanceSamples](http://imageval.com/iCAMscripts/scene/s_sceneReflectanceSamples.html) Creating your own reflectance chart
-  * [s_sceneIlluminantMixtures](http://imageval.com/iCAMscripts/scene/s_sceneIlluminantMixtures.html) Combining multiple illuminants in a single scene
-  * [s_sceneIlluminantSpace](http://imageval.com/iCAMscripts/scene/s_sceneIlluminantSpace.html) The spatial-spectral illumination representation
-  * [s_sceneXYZilluminantTransforms](http://imageval.com/iCAMscripts/scene/s_sceneXYZilluminantTransforms.html) Illuminant correction
+  * [s_sceneIlluminantMixtures](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneIlluminantMixtures.html) Combining multiple illuminants in a single scene
+  * [s_sceneIlluminantSpace](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneIlluminantSpace.html) The spatial-spectral illumination representation
+  * [s_sceneXYZilluminantTransforms](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneXYZilluminantTransforms.html) Illuminant correction
 
 ### Reflectances
-  * [s_surfaceMunsell](http://imageval.com/iCAMscripts/scene/s_surfaceMunsell.html) Load the Munsell chip data and create images
-  * [s_sceneReflectanceCharts](http://imageval.com/iCAMscripts/scene/s_sceneReflectanceCharts.html) A scene color chart from specific reflectances.  
-  * [s_sceneReflectanceChartBasisFunctions](http://imageval.com/iCAMscripts/scene/s_sceneReflectanceChartBasisFunctions.html) The Natural-100 reflectance chart
+  * [s_surfaceMunsell](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_surfaceMunsell.html) Load the Munsell chip data and create images
+  * [s_sceneReflectanceCharts](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneReflectanceCharts.html) A scene color chart from specific reflectances.  
+  * [s_sceneReflectanceChartBasisFunctions](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneReflectanceChartBasisFunctions.html) The Natural-100 reflectance chart
