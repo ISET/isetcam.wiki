@@ -30,7 +30,7 @@
   * [s_sceneCCT](http://imageval.com/iCAMscripts/scene/s_sceneCCT.html) Correlated color temperature of a light (spectral power distribution)
   * [s_sceneReflectanceSamples](http://imageval.com/iCAMscripts/scene/s_sceneReflectanceSamples.html) Creating your own reflectance chart
   * [s_sceneIlluminantMixtures](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneIlluminantMixtures.html) Combining multiple illuminants in a single scene
-  * [s_sceneIlluminantSpace](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneIlluminantSpace.html) The spatial-spectral illumination representation
+  * [s_sceneIlluminantSpace](https://scarlet.stanford.edu/~brian/isetcam/manuals/scripts/scene/s_sceneIlluminantSpace.html) The spatial-spectral illumination representation
   * [s_sceneXYZilluminantTransforms](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneXYZilluminantTransforms.html) Illuminant correction
 
 ### Reflectances
