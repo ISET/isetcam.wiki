@@ -3,7 +3,7 @@
 
   * [t_sceneIntroduction](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneIntroduction.html) Describing the scene structure [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneIntroduction.pdf) 
   * [t_sceneSurfaceModels](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneSurfaceModels.html) Use linear models to approximate surface reflectances [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneSurfaceModels.pdf) 
-  * [s_sceneDemo](http://imageval.com/iCAMscripts/scene/s_sceneDemo.html) Create and modify with scene parameters
+  * [s_sceneDemo](https://scarlet.stanford.edu/~brian/isetcam/scene/s_sceneDemo.html) Create and modify with scene parameters [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneDemo.pdf) 
   * [s_sceneExamples](http://imageval.com/iCAMscripts/scene/s_sceneExamples.html) Examples of built-in scenes
   * [s_sceneDataExtractionAndPlotting](http://imageval.com/iCAMscripts/scene/s_sceneDataExtractionAndPlotting.html) The scene Window
   * [s_sceneRoi](http://imageval.com/iCAMscripts/scene/s_sceneRoi.html) Extracting region of interest (ROI) scene data
