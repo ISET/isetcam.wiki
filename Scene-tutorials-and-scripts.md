@@ -19,7 +19,7 @@
   * [s_sceneHarmonics](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneHarmonics.html) Creating scenes with spatial frequency (harmonic) patterns  [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneHarmonics.pdf) 
   * [s_sceneIncreaseSize](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneIncreaseSize.html) Increase the number of scene spatial samples [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneIncreaseSize.pdf)
   * [s_sceneMonochrome](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneMonochrome.html) Read in a monochrome image [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneMonochrome.pdf)
-  * [s_sceneRender](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneRender.html) Rendering a scene [(pdf)] (https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneRender.pdf)
+  * [s_sceneRender](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneRender.html) Rendering a scene [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneRender.pdf)
   * [s_sceneRotate](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneRotate.html) Rotate a scene [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneRotate.pdf)
   * [s_sceneSlantedBar](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneSlantedBar.html) Create the spatial resolution slanted bar target ISO 12233 [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneSlantedBar.pdf)
   
