@@ -9,7 +9,7 @@
 
 ### RGB, multiband and hyperspectral
   * [t_sceneRGB2Radiance](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneRGB2Radiance.html) Convert RGB image to scene spectral radiance [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneRGB2Radiance.pdf) 
-  * [s_sceneWavelength](https://scarlet.stanford.edu/~brian/isetcam/manuals/scripts/scene/s_sceneWavelength.html) Adjust the scene wavelength representation
+  * [s_sceneWavelength](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/scene/s_sceneWavelength.html) Adjust the scene wavelength representation
   * [s_sceneFromRGB](https://scarlet.stanford.edu/~brian/isetcam/manuals/scripts/scene/s_sceneFromRGB.html ) Algorithm that converts RGB image to spectral radiance
   * [s_sceneFromRGBvsMultispectral](http://imageval.com/iCAMscripts/scene/s_sceneFromRGBvsMultispectral.html ) How well does sceneFromRGB perform?
   * [s_sceneFromMultispectral](http://imageval.com/iCAMscripts/scene/s_sceneFromMultispectral.html) Reading multispectral and hyperspectral scenes
