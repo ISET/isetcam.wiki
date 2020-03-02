@@ -11,17 +11,17 @@
   * [t_sceneRGB2Radiance](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneRGB2Radiance.html) Convert RGB image to scene spectral radiance [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneRGB2Radiance.pdf) 
   * [s_sceneWavelength](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneWavelength.html) Adjust the scene wavelength representation
   * [s_sceneFromRGB](https://scarlet.stanford.edu/~brian/isetcam/manuals/scripts/scene/s_sceneFromRGB.html ) Algorithm that converts RGB image to spectral radiance
-  * [s_sceneFromRGBvsMultispectral](http://imageval.com/iCAMscripts/scene/s_sceneFromRGBvsMultispectral.html ) How well does sceneFromRGB perform?
-  * [s_sceneFromMultispectral](http://imageval.com/iCAMscripts/scene/s_sceneFromMultispectral.html) Reading multispectral and hyperspectral scenes
-  * [s_sceneHCCompress](http://imageval.com/iCAMscripts/scene/s_sceneHCCompress.html) Compressing hyperspectral data (hypercube)
+  * [s_sceneFromRGBvsMultispectral](https://scarlet.stanford.edu/~brian/isetcam/publish//scene/s_sceneFromRGBvsMultispectral.html ) How well does sceneFromRGB perform?
+  * [s_sceneFromMultispectral](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneFromMultispectral.html) Reading multispectral and hyperspectral scenes
+  * [s_sceneHCCompress](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneHCCompress.html) Compressing hyperspectral data (hypercube)
 
 ### Spatial properties
-  * [s_sceneHarmonics](http://imageval.com/iCAMscripts/scene/s_sceneHarmonics.html) Creating scenes with spatial frequency (harmonic) patterns
-  * [s_sceneIncreaseSize](http://imageval.com/iCAMscripts/scene/s_sceneIncreaseSize.html) Increase the number of scene spatial samples
-  * [s_sceneMonochrome](http://imageval.com/iCAMscripts/scene/s_sceneMonochrome.html) Read in a monochrome image
-  * [s_sceneRender](http://imageval.com/iCAMscripts/scene/s_sceneRender.html) Rendering a scene
-  * [s_sceneRotate](http://imageval.com/iCAMscripts/scene/s_sceneRotate.html) Rotate a scene
-  * [s_sceneSlantedBar](http://imageval.com/iCAMscripts/scene/s_sceneSlantedBar.html) Create the spatial resolution slanted bar target ISO 12233
+  * [s_sceneHarmonics](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneHarmonics.html) Creating scenes with spatial frequency (harmonic) patterns
+  * [s_sceneIncreaseSize](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneIncreaseSize.html) Increase the number of scene spatial samples
+  * [s_sceneMonochrome](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneMonochrome.html) Read in a monochrome image
+  * [s_sceneRender](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneRender.html) Rendering a scene
+  * [s_sceneRotate](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneRotate.html) Rotate a scene
+  * [s_sceneSlantedBar](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneSlantedBar.html) Create the spatial resolution slanted bar target ISO 12233
   
 ### Color and illumination
   * [s_sceneIlluminant](http://imageval.com/iCAMscripts/scene/s_sceneIlluminant.html) Creating scene illuminant structures
