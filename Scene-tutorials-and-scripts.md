@@ -11,9 +11,9 @@
   * [t_sceneRGB2Radiance](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneRGB2Radiance.html) Convert RGB image to scene spectral radiance [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneRGB2Radiance.pdf) 
   * [s_sceneWavelength](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneWavelength.html) Adjust the scene wavelength representation [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneWavelength.pdf)
   * [s_sceneFromRGB](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneFromRGB.html ) Algorithm that converts RGB image to spectral radiance [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneFromRGB.pdf)
-  * [s_sceneFromRGBvsMultispectral](https://scarlet.stanford.edu/~brian/isetcam/publish//scene/s_sceneFromRGBvsMultispectral.html ) How well does sceneFromRGB perform? [(pdf)] (https://scarlet.stanford.edu/~brian/isetcam/publish//scene/s_sceneFromRGBvsMultispectral.pdf)
+  * [s_sceneFromRGBvsMultispectral](https://scarlet.stanford.edu/~brian/isetcam/publish//scene/s_sceneFromRGBvsMultispectral.html ) How well does sceneFromRGB perform? [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish//scene/s_sceneFromRGBvsMultispectral.pdf)
   * [s_sceneFromMultispectral](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneFromMultispectral.html) Reading multispectral and hyperspectral scenes [(pdf)] (https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneFromMultispectral.pdf)
-  * [s_sceneHCCompress](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneHCCompress.html) Compressing hyperspectral data (hypercube) [(pdf)] (https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneHCCompress.pdf)
+  * [s_sceneHCCompress](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneHCCompress.html) Compressing hyperspectral data (hypercube) [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneHCCompress.pdf)
 
 ### Spatial properties
   * [s_sceneHarmonics](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneHarmonics.html) Creating scenes with spatial frequency (harmonic) patterns  [(pdf)]
