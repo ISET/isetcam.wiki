@@ -35,5 +35,5 @@
 
 ### Reflectances
   * [s_surfaceMunsell](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_surfaceMunsell.html) Load the Munsell chip data and create images [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_surfaceMunsell.pdf)
-  * [s_sceneReflectanceCharts](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneReflectanceCharts.html) A scene color chart from specific reflectances.   [(pdf)(https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneReflectanceCharts.pdf)
+  * [s_sceneReflectanceCharts](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneReflectanceCharts.html) A scene color chart from specific reflectances.   [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneReflectanceCharts.pdf)
   * [s_sceneReflectanceChartBasisFunctions](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneReflectanceChartBasisFunctions.html) The Natural-100 reflectance chart [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneReflectanceChartBasisFunctions.pdf) 
