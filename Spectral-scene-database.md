@@ -10,5 +10,5 @@ Please see this [Stanford digital repository page](http://www.imageval.com/scene
 
 ### Quantitative computer graphics (3D spectral scenes)
 
-The [iset3d toolbox](https://github.com/RenderToolbox/iset3d/wiki) includes means of creating 3D spectral scenes that have depth maps and various other useful features, particularly for machine-learning algorithms. That site also describes how to [download a few pre-computed 3D scenes](https://github.com/RenderToolbox/pbrt2ISET/wiki/Cloud-data) using the [RenderToolbox](https://github.com/isetbio/RemoteDataToolbox/wiki).
+The [iset3d toolbox](https://github.com/RenderToolbox/iset3d/wiki) includes means of creating 3D spectral scenes that have depth maps and various other useful features, particularly for machine-learning algorithms. That site also describes how to [download a few pre-computed 3D scenes](https://github.com/RenderToolbox/iset3d/wiki/Cloud-data) using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki).
 
