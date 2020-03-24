@@ -8,7 +8,7 @@ The multispectral scene data were collected in the visible range (380-700nm).  T
 Please see this [Stanford digital repository page](https://sdr.stanford.edu/collections/druid:vr801mm4929) for more information about how to download the ISETCAM scenes.
 
 <p align="center">
-<img src="https://github.com/iset/isetcam/wiki/images/montage_fruit.jpg" width="576" height="192">
+<img src="https://github.com/iset/isetcam/wiki/images/montage_fruit.jpg" width="384" height="192">
 </p>
 
 ### Quantitative computer graphics (3D spectral scenes)
