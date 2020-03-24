@@ -9,7 +9,9 @@ Please see this [Stanford digital repository page](https://sdr.stanford.edu/coll
 
 <p align="left">
 <img src="https://github.com/iset/isetcam/wiki/images/montage_fruit.jpg" width="384" height="192">
-<img src="https://github.com/iset/isetcam/wiki/images/montage_landscape.jpg" width="576" height="576">
+<img src="https://github.com/iset/isetcam/wiki/images/montage_landscape.jpg" width="288" height="288">
+<img src="https://github.com/iset/isetcam/wiki/images/montage_faces1m.jpg" width="480" height="480">
+
 
 </p>
 
