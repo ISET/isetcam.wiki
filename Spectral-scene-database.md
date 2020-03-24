@@ -5,7 +5,7 @@ We have collected a set of multi- and hyper-spectral data resources that you can
 
 The multispectral scene data were collected in the visible range (380-700nm).  The hyperspectral scene data were measured beyond 900 nm using a special hyperspectral camera from our colleagues in Norway.
 
-Please see this [Stanford digital repository page](http://www.imageval.com/scene-database/) for more information about how to download the ISETCAM scenes.
+Please see this [Stanford digital repository page](https://sdr.stanford.edu/collections/druid:vr801mm4929) for more information about how to download the ISETCAM scenes.
 
 
 ### Quantitative computer graphics (3D spectral scenes)
