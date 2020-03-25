@@ -18,7 +18,7 @@ Specific links to the individual data sets
 *  [ISET scenes with fruits and calibration charts](https://purl.stanford.edu/tb259jf5957)
 *  [ISET hyperspectral scene data for landscapes]( https://purl.stanford.edu/dy318qn9992)
 *  [ISET scenes of faces at 3M](https://purl.stanford.edu/rr512xk8301)
-*  [ISET hyperspectral scenes of human faces at high resolution, 1M distance](https://purl.stanford.edu/jj361kc0271
+*  [ISET hyperspectral scenes of human faces at high resolution, 1M distance](https://purl.stanford.edu/jj361kc0271)
 
 ### Quantitative computer graphics (3D spectral scenes)
 
