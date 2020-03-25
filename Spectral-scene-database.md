@@ -20,7 +20,3 @@ Specific links to the individual data sets
 *  [ISET hyperspectral scenes of faces at 3M (low res)](https://purl.stanford.edu/rr512xk8301)
 *  [ISET hyperspectral scenes of human faces at 1M distance (high res)](https://purl.stanford.edu/jj361kc0271)
 
-### Quantitative computer graphics (3D spectral scenes)
-
-The [iset3d toolbox](https://github.com/RenderToolbox/iset3d/wiki) includes means of creating 3D spectral scenes that have depth maps and various other useful features, particularly for machine-learning algorithms. That site also describes how to [download a few pre-computed 3D scenes](https://github.com/RenderToolbox/iset3d/wiki/Cloud-data) using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki).
-
