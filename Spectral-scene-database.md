@@ -5,7 +5,7 @@ We have collected a set of multi- and hyper-spectral data resources that you can
 
 The multispectral scene data were collected in the visible range (380-700nm).  The hyperspectral scene data were measured from 400-950 nm using a [special hyperspectral camera](https://hyspex.com) from our colleague Torbjorn Skauli in Norway.
 
-Please see this [Stanford digital repository page](https://sdr.stanford.edu/collections/druid:vr801mm4929) for more information about how to download the ISETCAM scenes.
+Please see this [Stanford digital repository page](https://purl.stanford.edu/jj361kc0271) for more information about how to download the ISETCAM scenes.
 
 <p align="left">
 <img src="https://github.com/iset/isetcam/wiki/images/montage_fruit.jpg" width="422" height="210">
