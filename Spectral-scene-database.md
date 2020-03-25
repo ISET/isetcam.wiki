@@ -1,8 +1,8 @@
 ## Hyperspectral scene data
 
-We have collected a set of multi- and hyper-spectral data resources that you can freely download. These are two-dimensional spectral scenes that you might find useful for testing with ISETCAM.  These 2D spectral scenes include images of human faces, fruits, objects, and some outdoor scenes.  
+We have collected a set of hyperspectral data resources that you can freely download. These are two-dimensional spectral scenes that you might find useful for testing with ISETCAM.  These 2D spectral scenes include images of human faces, fruits, objects, and some outdoor scenes.  
 
-The multispectral scene data were collected in the visible range (380-700nm).  The hyperspectral scene data were measured from 400-950 nm using a [special hyperspectral camera](https://hyspex.com) from our colleague Torbjorn Skauli in Norway.
+The hyperspectral scene data were measured from 400-950 nm using a [special hyperspectral camera](https://hyspex.com) from our colleague Torbjorn Skauli in Norway.
 
 Please see this [Stanford digital repository page](https://sdr.stanford.edu/collections/druid:vr801mm4929) for more information about how to download the ISETCAM scenes.
 
@@ -21,5 +21,6 @@ Specific links to the individual data sets
 
 ## Multispectral scene data
 
-We collected estimates of spectral scenes in the visible band using simpler instrumentation compared to the Hyspex instrument.  These data will also be posted on the Stanford Digital Repository site.  At the moment that are on the Remote Data Toolbox site.  The transfer is in process.
+The multispectral scene data were collected in the visible range (380-700nm) using simpler instrumentation.
+These data will be posted on the Stanford Digital Repository site, as well.  At the moment the data are on the Remote Data Toolbox site.  The transfer is in process.
 
