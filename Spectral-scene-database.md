@@ -1,5 +1,4 @@
-
-### Spectral scenes (2D)
+## Hyperspectral scene data
 
 We have collected a set of multi- and hyper-spectral data resources that you can freely download. These are two-dimensional spectral scenes that you might find useful for testing with ISETCAM.  These 2D spectral scenes include images of human faces, fruits, objects, and some outdoor scenes.  
 
@@ -19,4 +18,8 @@ Specific links to the individual data sets
 *  [ISET hyperspectral scene data for landscapes]( https://purl.stanford.edu/dy318qn9992)
 *  [ISET hyperspectral scenes of faces at 3M (low res)](https://purl.stanford.edu/rr512xk8301)
 *  [ISET hyperspectral scenes of human faces at 1M distance (high res)](https://purl.stanford.edu/jj361kc0271)
+
+## Multispectral scene data
+
+We collected estimates of spectral scenes in the visible band using simpler instrumentation compared to the Hyspex instrument.  These data will also be posted on the Stanford Digital Repository site.  At the moment that are on the Remote Data Toolbox site.  The transfer is in process.
 
