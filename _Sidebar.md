@@ -9,7 +9,7 @@
 ***
 * [Tutorials](Tutorials-and-scripts)
 * [Related software](Related-software)
-* [Related work](Related-published-work)
-* [Spectral scenes](Spectral-scene-database)
+* [Publications](Related-published-work)
+* [Scenes databases](Spectral-scene-database)
 * [License explanation](License)
 
