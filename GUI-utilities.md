@@ -2,7 +2,7 @@ To simplify certain types of data analysis, and to help with code debugging, ISE
 
 ## Data in the plot windows
 
-Explain the get(gca,'udata') examples.
+Explain the get(gcf,'udata') examples.  Make those behave in a regular way in scenePlot, oiPlot, sensorPlot, ipPlot.
 
 ## Macbeth color checker (MCC)
 
