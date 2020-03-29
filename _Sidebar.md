@@ -8,7 +8,7 @@
 * [Metrics](Metrics)
 ***
 * [Tutorials](Tutorials-and-scripts)
-* [ISET3D simulations](https://github.com/ISET/iset3d/wiki)
+* [Related software](Related-software)
 * [Related work](Related-published-work)
 * [Spectral scenes](Spectral-scene-database)
 * [License explanation](License)
