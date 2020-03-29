@@ -17,7 +17,7 @@ In the pages below, tutorials a name that in this format: **t_description**  Scr
 
 ### Tutorial pages
 
-We are starting to develop wiki pages with tutorial information
+We are starting to develop wiki pages with tutorial information about software usage
 
 * [GUI utilities](GUI-utilities) - Macbeth color checker (MCC) selection tools, ROIs
 
