@@ -23,12 +23,12 @@ Specific links to the individual data sets
 
 The multispectral scene data were collected in the visible range (380-700nm) using a variety of different instruments.  In some cases we built cameras with multiple LED illuminants.  In other cases we used a variety of color filters in front of a single camera. Have a look at the publications.
 
-* [ISET multispectral scenes]() - - Acquisition methods are described in [this publication](https://web.stanford.edu/~jefarrel/Publications/2000s/2008_Parmar_Imai_Park_Farrell_SPIE2008.pdf)
+* [ISET multispectral scenes in visible]() - - Acquisition methods are described in [this publication](https://web.stanford.edu/~jefarrel/Publications/2000s/2008_Parmar_Imai_Park_Farrell_SPIE2008.pdf)
 <p align="center">
 <img src="https://github.com/iset/isetcam/wiki/images/montageCameraFilters.jpg" width="384" height="384">
 </p>
 
-* [ISET multispectral scenes]() - Acquisition methods are described in [this publication](https://web.stanford.edu/~jefarrel/Publications/2000s/2008_Parmar_Imai_Park_Farrell_SPIE2008.pdf)
+* [ISET multispectral scenes in visible and near infrared]() - Acquisition methods are described in [this publication](https://web.stanford.edu/~jefarrel/Publications/2000s/2008_Parmar_Imai_Park_Farrell_SPIE2008.pdf)
 <p align="center">
 <img src="https://github.com/iset/isetcam/wiki/images/montageCameraFiltersNIR.jpg" width="384" height="256">
 </p>
