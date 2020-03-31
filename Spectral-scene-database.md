@@ -31,7 +31,7 @@ Here are the montages of the different data sets
 
 <p align="left">
 <img src="https://github.com/iset/isetcam/wiki/images/montageCameraFilters.jpg" width="384" height="384">
-<img src="https://github.com/iset/isetcam/wiki/images/montageCameraFiltersNIR.jpg" width="384" height="384">
+<img src="https://github.com/iset/isetcam/wiki/images/montageCameraFiltersNIR.jpg" width="384" height="256">
 <img src="https://github.com/iset/isetcam/wiki/images/montageMultispectralLED.jpg" width="320" height="320">
 </p>
 
