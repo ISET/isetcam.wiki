@@ -30,8 +30,8 @@ The multispectral scene data were collected in the visible range (380-700nm) usi
 Here are the montages of the different data sets
 
 <p align="left">
-<img src="https://github.com/iset/isetcam/wiki/images/montageCameraFilters.jpg" width="512" height="512">
-<img src="https://github.com/iset/isetcam/wiki/images/montageCameraFiltersNIR.jpg" width="210" height="210">
+<img src="https://github.com/iset/isetcam/wiki/images/montageCameraFilters.jpg" width="384" height="384">
+<img src="https://github.com/iset/isetcam/wiki/images/montageCameraFiltersNIR.jpg" width="384" height="384">
 <img src="https://github.com/iset/isetcam/wiki/images/montageMultispectralLED.jpg" width="320" height="320">
 </p>
 
