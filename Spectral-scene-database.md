@@ -4,7 +4,7 @@ We have collected a set of hyperspectral data resources that you can freely down
 
 The hyperspectral scene data were measured from 400-950 nm using a [special hyperspectral camera](https://hyspex.com) from our colleague Torbjorn Skauli in Norway.
 
-Please see this [Stanford digital repository page](https://sdr.stanford.edu/collections/druid:vr801mm4929) for more information about how to download the ISETCAM scenes.
+The data are stored in the Stanford digital repository and can be downloaded from these links:
 
 <p align="left">
 <img src="https://github.com/iset/isetcam/wiki/images/montage_fruit.jpg" width="422" height="210">
