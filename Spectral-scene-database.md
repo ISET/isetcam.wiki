@@ -4,7 +4,7 @@ We have collected a set of hyperspectral data resources that you can freely down
 
 The hyperspectral scene data were measured from 400-950 nm using a [special hyperspectral camera](https://hyspex.com) from our colleague Torbjorn Skauli in Norway.
 
-Please see this [Stanford digital repository page](https://sdr.stanford.edu/collections/druid:vr801mm4929) for more information about how to download the ISETCAM scenes.
+The data are stored in the [Stanford digital repository](https://searchworks.stanford.edu/catalog?utf8=%E2%9C%93&op=AND&search=&search_title=ISET&search_author=farrell&subject_terms=&series_search=&pub_search=&isbn_search=&range%5Bpub_year_tisim%5D%5Bbegin%5D=&range%5Bpub_year_tisim%5D%5Bend%5D=&f_inclusive%5Bformat_main_ssim%5D%5B%5D=Dataset&sort=relevance&search_field=advanced&button=) and can be downloaded from these links:
 
 <p align="left">
 <img src="https://github.com/iset/isetcam/wiki/images/montage_fruit.jpg" width="422" height="210">
@@ -21,6 +21,19 @@ Specific links to the individual data sets
 
 ## Multispectral scene data
 
-The multispectral scene data were collected in the visible range (380-700nm) using simpler instrumentation.
-These data will be posted on the Stanford Digital Repository site, as well.  At the moment the data are on the Remote Data Toolbox site.  The transfer is in process.
+The multispectral scene data were collected in the visible range (380-700nm) using a variety of different instruments.  In some cases we built cameras with multiple LED illuminants.  In other cases we used a variety of color filters in front of a single camera. Have a look at the publications.
+
+* [ISET multispectral scenes measured in 2004]() - Acquired in pre-historic times, prior to lab notebooks.
+* [ISET multispectral scenes measured in 2008]() - Acquisition methods are described in [this publication](https://web.stanford.edu/~jefarrel/Publications/2010s/LED_Multispectral_Imaging.pdf)
+* [ISET multispectral scenes measured in 2009]() - Acquisition methods are described in [this publication](https://web.stanford.edu/~jefarrel/Publications/2000s/2008_Parmar_Imai_Park_Farrell_SPIE2008.pdf)
+
+Here are the montages of the different data sets
+
+<p align="left">
+<img src="https://github.com/iset/isetcam/wiki/images/montage_fruit.jpg" width="422" height="210">
+<img src="https://github.com/iset/isetcam/wiki/images/montage_landscape.jpg" width="210" height="210">
+<img src="https://github.com/iset/isetcam/wiki/images/montage_faces1m.jpg" width="320" height="320">
+</p>
+
+At the moment the data are on the Remote Data Toolbox site.  The transfer is in process.
 

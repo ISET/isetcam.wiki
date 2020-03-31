@@ -7,9 +7,9 @@
 * [Image processing](image-processing)
 * [Metrics](Metrics)
 ***
-* [Tutorials and scripts](Tutorials-and-scripts)
-* [ISET3D simulations](https://github.com/ISET/iset3d/wiki)
-* [Related work](Related-published-work)
-* [Spectral scenes](Spectral-scene-database)
+* [Tutorials](Tutorials-and-scripts)
+* [Related software](Related-software)
+* [Publications](Related-published-work)
+* [Scenes databases](Spectral-scene-database)
 * [License explanation](License)
 
