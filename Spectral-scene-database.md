@@ -38,8 +38,5 @@ The multispectral scene data were collected in the visible range (380-700nm) usi
 <img src="https://github.com/iset/isetcam/wiki/images/montageMultispectralLED.jpg" width="320" height="320">
 </p>
 
-
-Here are the montages of the different data sets
-
-At the moment the data are on the Remote Data Toolbox site.  The transfer is in process.
+(At the moment the data are on the Remote Data Toolbox site.  The transfer is in process.)
 
