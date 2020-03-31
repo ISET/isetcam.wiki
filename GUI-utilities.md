@@ -1,3 +1,5 @@
+This page describes some commonly used and occasionally even helpful utilities that interact with the ISETCam windows.
+
 ## Data in the plot windows
 
 ISETCam includes various plotting and data selection routines.  These simplify certain types of data analysis and help with code debugging.  We describe some of these here.
