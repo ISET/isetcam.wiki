@@ -2,7 +2,11 @@ To simplify certain types of data analysis, and to help with code debugging, ISE
 
 ## Data in the plot windows
 
-Explain the get(gcf,'udata') examples.  Make those behave in a regular way in scenePlot, oiPlot, sensorPlot, ipPlot.
+ISETCam has many utilities to support plots.  Each of the major types of structures has an interface program with multiple options (e.g., scenePlot, oiPlot, sensorPlot, ipPlot).  These options 
+
+Explain the set(gcf,'userdata',udata);
+
+get(gcf,'udata') examples.  Make those behave in a regular way in scenePlot, oiPlot, sensorPlot, ipPlot.
 
 ## Macbeth color checker (MCC)
 
