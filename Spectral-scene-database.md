@@ -21,6 +21,11 @@ Specific links to the individual data sets
 
 ## Multispectral scene data
 
-The multispectral scene data were collected in the visible range (380-700nm) using simpler instrumentation.
-These data will be posted on the Stanford Digital Repository site, as well.  At the moment the data are on the Remote Data Toolbox site.  The transfer is in process.
+The multispectral scene data were collected in the visible range (380-700nm) using simpler instrumentation.  Over the years, the instruments differed.  In some cases we built cameras with multiple LED illuminants.  In other cases we used a variety of color filters in front of a single camera.  
+
+* [ISET multispectral scenes measured in 2004]()
+* [ISET multispectral scenes measured in 2008]() 
+* [ISET multispectral scenes measured in 2009]() 
+
+At the moment the data are on the Remote Data Toolbox site.  The transfer is in process.
 
