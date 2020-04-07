@@ -2,7 +2,7 @@
 
 ***
 
-### Simple scenes
+### Creating 2D scenes
 The isetcam _scene_ structure is a simplified description of the scene spectral radiance. The basic _scene_ describes the spectral radiance at a set of points at different distances, and each point is assumed to emit light uniformly in all of the directions that reach the camera aperture. We can describe such a scene spectral radiance by the spectral power distribution at each visible point, with units of quanta/s/sr/nm/m^2. A simple scene representation is useful for many of calculations, such as a scene with all points at a distance or a scene with mainly a planar surface (e.g., test chart). This approximation suffices for many simple scenes used in image quality metrics and camera evaluation, and many users never need more than this basic structure.
 
 ### Creating 3D scenes
