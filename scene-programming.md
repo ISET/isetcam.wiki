@@ -1,6 +1,12 @@
 ## Scene parameters
 
-set parameters
+### Create
 
-get parameters
+### Set 
+
+### Get 
+
+### Plot
+
+### Window
 
