@@ -40,3 +40,6 @@ The multispectral scene data were collected in the visible range (380-700nm) usi
 
 (At the moment the data are on the Remote Data Toolbox site.  The transfer is in process.)
 
+## High dynamic range data set
+
+[High Dynamic Range Imaging of Natural Scenes](http://scarlet.stanford.edu/~brian/papers/pdc/CIC10_Paper88.pdf). F. Xiao, J. DiCarlo, P. Catrysse and B. Wandell In Tenth Color Imaging Conference: Color Science, Systems, and Applications, 2002. Scottsdale, AZ.
