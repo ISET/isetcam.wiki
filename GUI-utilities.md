@@ -1,12 +1,13 @@
-To simplify certain types of data analysis, and to help with code debugging, ISETCam includes various plotting and data selection routines.  We describe some of these here.
+This page describes some commonly used and occasionally even helpful utilities that interact with the ISETCam windows.
 
 ## Data in the plot windows
 
-ISETCam has many utilities to support plots.  Each of the major types of structures has an interface program with multiple options (e.g., scenePlot, oiPlot, sensorPlot, ipPlot).  These options 
+ISETCam includes various plotting and data selection routines.  These simplify certain types of data analysis and help with code debugging.  We describe some of these here.
 
-Explain the set(gcf,'userdata',udata);
+ISETCam has many utilities to support plots.  Each of the major types of structures has an interface program with multiple options (e.g., scenePlot, oiPlot, sensorPlot, ipPlot).  These are structured in a regular way.
 
-get(gcf,'udata') examples.  Make those behave in a regular way in scenePlot, oiPlot, sensorPlot, ipPlot.
+Explain the return of the UserData ```get(gcf,'UserData').  ``` and then explain how they are set and the functions return UserData and the Figure handle (hdl)
+```get(hdl,'userdata',udata);```
 
 ## Macbeth color checker (MCC)
 

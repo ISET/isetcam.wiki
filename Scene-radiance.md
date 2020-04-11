@@ -1,16 +1,25 @@
-[Scene Scripts and tutorials](Scene-tutorials-and-scripts)
+### Code overview
+We have collected and posted online [tutorials and scripts](Scene-tutorials-and-scripts) that illustrate how to create scenes 
 
 ***
 
-### Simple scenes
-The isetcam _scene_ structure is a simplified description of the scene spectral radiance. The basic _scene_ describes the spectral radiance at a set of points at different distances, and each point is assumed to emit light uniformly in all of the directions that reach the camera aperture. We can describe such a scene spectral radiance by the spectral power distribution at each visible point, with units of quanta/s/sr/nm/m^2. A simple scene representation is useful for many of calculations, such as a scene with all points at a distance or a scene with mainly a planar surface (e.g., test chart). This approximation suffices for many simple scenes used in image quality metrics and camera evaluation, and many users never need more than this basic structure.
+### Creating simple scenes
+
+    scene = sceneCreate;
+    scene = sceneCreate('slanted bar');
+
+The isetcam _scene_ structure is a simplified description of the scene spectral radiance. The _scene_ structure includes all of the parameters necessary to describe the spectral radiance at a set of points in the world.  Each point may be at a different distance.  The model is simplified because each point is assumed to emit light uniformly in all of the directions that reach the camera aperture. 
+
+We store the spectral radiance of each point in the _scene_ structure using units of quanta/sec/sr/nm/m^2 (scene.data.photons). In almost all cases we further store the spectral radiance distribution of the light source. In some cases we store a space-varying representation of the illuminant spectral radiance distribution. In general cases we store the depth map as well - the distance from the observer to each point in the scene (scene.depthMap), or the distance from the observer to the central point in a planar scene (scene.distance).
+
+This level of scene representation is useful for many calculations.  For example, a scene whose points are all far away, or a planar scene of a test chart can be well-represented this way. These approximations suffice for many simple but important scenes used in image quality metrics and camera evaluation. Many users never need more than this basic structure.
 
 ### Creating 3D scenes
-A more complete scene description represents multiple parameters of the rays in every direction every point (light field). To fully account for the scene depth **isetcam** calculations use the related [iset3d toolbox](https://github.com/isetcam/iset3d/wiki). This toolbox uses computer graphics to trace rays through a model of the camera optics. The 3D scene rendering methods in **iset3d** calculate this full set of rays so that the rendered image at the sensor correctly accounts for depth and related optics effects (e.g., depth of field). 
+A more complete and accurate representation of a 3D scene describes all the rays arriving at the camera aperture. At every point in the aperture we represent the intensity and direction of the incident rays (light field). For simulations that account for the light field, **isetcam** uses graphics rendering methods [iset3d toolbox](https://github.com/isetcam/iset3d/wiki). This toolbox traces rays from the scene through a model of the camera optics. The  **iset3d** calculation accounts for multi-element optics and diffraction. The rendering accounts for occlusions and depth of field depth (bokeh) effects.
 
-The [iset3d](https://github.com/isetcam/iset3d/wiki) methods also extend the calculations to non-uniform emissions (bidirectional reflectance distribution functions) from each point and even retroreflective materials. These methods can also be used to simulate light field cameras based on microlens arrays.
+The [iset3d](https://github.com/isetcam/iset3d/wiki) methods are constantly being expanded.  At present they account for various types of bidirectional reflectance distribution functions, transparency and even retroreflective materials. We recently added fluorescence modeling. The **iset3d** package also simulates light field cameras with microlens arrays. When using **iset3d** with a lens model, we return an _optical image_. 
 
-When using **iset3d** it is typical to specify a lens and use the calculation to create an _optical image_. The **iset3d** code returns a _scene_ structure only if the user specifies a pinhole camera.  
+A special case arises when we use **iset3d** with a pinhole model of the camera and diffraction turned off.  In that case the **iset3d** code returns a _scene_ structure.  
 
 ## Basic scene functions
 

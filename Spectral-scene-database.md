@@ -23,17 +23,23 @@ Specific links to the individual data sets
 
 The multispectral scene data were collected in the visible range (380-700nm) using a variety of different instruments.  In some cases we built cameras with multiple LED illuminants.  In other cases we used a variety of color filters in front of a single camera. Have a look at the publications.
 
-* [ISET multispectral scenes measured in 2004]() - Acquired in pre-historic times, prior to lab notebooks.
-* [ISET multispectral scenes measured in 2008]() - Acquisition methods are described in [this publication](https://web.stanford.edu/~jefarrel/Publications/2010s/LED_Multispectral_Imaging.pdf)
-* [ISET multispectral scenes measured in 2009]() - Acquisition methods are described in [this publication](https://web.stanford.edu/~jefarrel/Publications/2000s/2008_Parmar_Imai_Park_Farrell_SPIE2008.pdf)
-
-Here are the montages of the different data sets
-
-<p align="left">
-<img src="https://github.com/iset/isetcam/wiki/images/montage_fruit.jpg" width="422" height="210">
-<img src="https://github.com/iset/isetcam/wiki/images/montage_landscape.jpg" width="210" height="210">
-<img src="https://github.com/iset/isetcam/wiki/images/montage_faces1m.jpg" width="320" height="320">
+* [ISET multispectral scenes in visible]( https://purl.stanford.edu/sx264cp0814) - - Acquisition methods are described in [this publication](https://web.stanford.edu/~jefarrel/Publications/2000s/2008_Parmar_Imai_Park_Farrell_SPIE2008.pdf)
+<p align="center">
+<img src="https://github.com/iset/isetcam/wiki/images/montageCameraFilters.jpg" width="384" height="384">
 </p>
 
-At the moment the data are on the Remote Data Toolbox site.  The transfer is in process.
+* [ISET multispectral scenes in visible and near infrared](https://purl.stanford.edu/vp031yb6470) - Acquisition methods are described in [this publication](https://web.stanford.edu/~jefarrel/Publications/2000s/2008_Parmar_Imai_Park_Farrell_SPIE2008.pdf)
+<p align="center">
+<img src="https://github.com/iset/isetcam/wiki/images/montageCameraFiltersNIR.jpg" width="384" height="256">
+</p>
 
+* [ISET multispectral scenes](https://purl.stanford.edu/mv668yq1424) - Acquisition methods are described in [this publication](https://web.stanford.edu/~jefarrel/Publications/2010s/LED_Multispectral_Imaging.pdf)
+<p align="center">
+<img src="https://github.com/iset/isetcam/wiki/images/montageMultispectralLED.jpg" width="320" height="320">
+</p>
+
+(At the moment the data are on the Remote Data Toolbox site.  The transfer is in process.)
+
+## High dynamic range data set
+
+[High Dynamic Range Imaging of Natural Scenes](http://scarlet.stanford.edu/~brian/papers/pdc/CIC10_Paper88.pdf). F. Xiao, J. DiCarlo, P. Catrysse and B. Wandell In Tenth Color Imaging Conference: Color Science, Systems, and Applications, 2002. Scottsdale, AZ.
