@@ -1,6 +1,6 @@
 The scene database includes three types of data.
 
-* [Hyperspectral data](https://github.com/ISET/isetcam/wiki/Spectral-scene-database#hyperspectral-scene-data) measure from 400 to 900 nm
+* [Hyperspectral data](https://github.com/ISET/isetcam/wiki/Spectral-scene-database#hyperspectral-scene-data) [Hyperspectral data](Spectral-scene-database#hyperspectral-scene-data) measure from 400 to 900 nm
 * Multispectral data measure from 400 to 700 nm
 * HDR data were acquired with multiple exposures of a gray-scale camera
 
