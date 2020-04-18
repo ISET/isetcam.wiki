@@ -48,10 +48,13 @@ The multispectral scene data were collected in the visible range (380-700nm) usi
 
 ## High dynamic range scene data
 
-The HDR image data are stored at [this link](https://purl.stanford.edu/sz929jt3255).
+The HDR image data are stored in ISETCam scene format in [this Stanford Digital repository collection](https://purl.stanford.edu/sz929jt3255).
+
+The paper describing the image acquisition methods is [High Dynamic Range Imaging of Natural Scenes](http://scarlet.stanford.edu/~brian/papers/pdc/CIC10_Paper88.pdf). F. Xiao, J. DiCarlo, P. Catrysse and B. Wandell In Tenth Color Imaging Conference: Color Science, Systems, and Applications, 2002. Scottsdale, AZ.
+
+The montage shows the types of images in the collection.  Most of the images include objects in direct sun and then shadowed regions, sometimes even shadows within shadows.  There are some images that include bright light sources.
 
 <p align="center">
   <img src="https://github.com/iset/isetcam/wiki/images/montage_hdr.jpg" width="512" height="512">
 </p>
 
-[High Dynamic Range Imaging of Natural Scenes](http://scarlet.stanford.edu/~brian/papers/pdc/CIC10_Paper88.pdf). F. Xiao, J. DiCarlo, P. Catrysse and B. Wandell In Tenth Color Imaging Conference: Color Science, Systems, and Applications, 2002. Scottsdale, AZ.
