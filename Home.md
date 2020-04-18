@@ -4,7 +4,7 @@ The Image Systems Engineering Toolbox for Cameras (**ISETCAM**) is a Matlab tool
 * Characterize the sensitivity and noise of sensors, including spatial and spectral sampling of color filter arrays (CFAs)
 * Implement image processing algorithms
 * Calculate a calibrated (radiometric) representation of the rendered image
-* Throughout, ([units matter](https://www.youtube.com/watch?v=KOO5S4vxi0o))
+* Throughout the simulations [real units matter](https://www.youtube.com/watch?v=KOO5S4vxi0o)
 
 <p align="center">
 <img src="https://github.com/iset/isetcam/wiki/images/ISETCAM-1.png" width="576" height="192">
