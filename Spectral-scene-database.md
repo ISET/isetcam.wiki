@@ -6,7 +6,7 @@ The scene database includes three types of data.
 
 ## Hyperspectral scene data
 
-We have collected a set of hyperspectral data resources that you can freely download. These are two-dimensional spectral scenes that you might find useful for testing with ISETCAM.  These 2D spectral scenes include images of human faces, fruits, objects, and some outdoor scenes.  
+These are two-dimensional spectral scenes that you might find useful for testing with ISETCam.  These ISETCam scenes include images of human faces, fruits, objects, and some outdoor scenes (see the montages below).
 
 The hyperspectral scene data were measured from 400-950 nm using a [special hyperspectral camera](https://hyspex.com) from our colleague Torbjorn Skauli in Norway.
 
