@@ -29,27 +29,25 @@ Specific links to the individual data sets
 
 The multispectral scene data were collected in the visible range (380-700nm) using a variety of different instruments.  In some cases we built cameras with multiple LED illuminants.  In other cases we used a variety of color filters in front of a single camera. Have a look at the publications.
 
-* [ISET multispectral scenes in visible]( https://purl.stanford.edu/sx264cp0814) <br>
-[A Database of High Dynamic Range Visible and Near-infrared Multispectral Images](https://web.stanford.edu/~jefarrel/Publications/2000s/2008_Parmar_Imai_Park_Farrell_SPIE2008.pdf)
+* **Data: **[ISET multispectral scenes in visible]( https://purl.stanford.edu/sx264cp0814) <br>
+**Reference:** [A Database of High Dynamic Range Visible and Near-infrared Multispectral Images](https://web.stanford.edu/~jefarrel/Publications/2000s/2008_Parmar_Imai_Park_Farrell_SPIE2008.pdf)
 Manu Parmar, Francisco Imai, Sung Ho Park, and Joyce Farrell
 <p align="center">
 <img src="https://github.com/iset/isetcam/wiki/images/montageCameraFilters.jpg" width="384" height="384">
 </p>
 
-* Data: [ISET multispectral scenes in visible and near infrared](https://purl.stanford.edu/vp031yb6470)<br>
-Reference: [A Database of High Dynamic Range Visible and Near-infrared Multispectral Images](https://web.stanford.edu/~jefarrel/Publications/2000s/2008_Parmar_Imai_Park_Farrell_SPIE2008.pdf)
+* **Data:** [ISET multispectral scenes in visible and near infrared](https://purl.stanford.edu/vp031yb6470)<br>
+**Reference:** [A Database of High Dynamic Range Visible and Near-infrared Multispectral Images](https://web.stanford.edu/~jefarrel/Publications/2000s/2008_Parmar_Imai_Park_Farrell_SPIE2008.pdf)
 Manu Parmar, Francisco Imai, Sung Ho Park, and Joyce Farrell
 <p align="center">
 <img src="https://github.com/iset/isetcam/wiki/images/montageCameraFiltersNIR.jpg" width="384" height="256">
 </p>
 
-* Data: [ISET multispectral scenes](https://purl.stanford.edu/mv668yq1424) <br>
-Reference: [this publication](https://web.stanford.edu/~jefarrel/Publications/2010s/LED_Multispectral_Imaging.pdf)
+* **Data:** [ISET multispectral scenes](https://purl.stanford.edu/mv668yq1424) <br>
+**Reference:** [this publication](https://web.stanford.edu/~jefarrel/Publications/2010s/LED_Multispectral_Imaging.pdf)
 <p align="center">
 <img src="https://github.com/iset/isetcam/wiki/images/montageMultispectralLED.jpg" width="320" height="320">
 </p>
-
-(At the moment the data are on the Remote Data Toolbox site.  The transfer is in process.)
 
 ## High dynamic range scene data
 
@@ -62,4 +60,3 @@ The montage shows the types of images in the collection.  Most of the images inc
 <p align="center">
   <img src="https://github.com/iset/isetcam/wiki/images/montage_hdr.jpg" width="512" height="512">
 </p>
-
