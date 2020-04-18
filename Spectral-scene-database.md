@@ -1,3 +1,9 @@
+The scene database includes three types of data.
+
+* Hyperspectral data measure from 400 to 900 nm
+* Multispectral data measure from 400 to 700 nm
+* HDR data were acquired with multiple exposures of a gray-scale camera
+
 ## Hyperspectral scene data
 
 We have collected a set of hyperspectral data resources that you can freely download. These are two-dimensional spectral scenes that you might find useful for testing with ISETCAM.  These 2D spectral scenes include images of human faces, fruits, objects, and some outdoor scenes.  
