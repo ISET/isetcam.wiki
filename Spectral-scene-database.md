@@ -2,7 +2,7 @@ The scene database includes three types of data.
 
 * [Hyperspectral data](Spectral-scene-database#hyperspectral-scene-data) measure from 400 to 900 nm
 * [Multispectral data](Spectral-scene-database#multispectral-scene-data) measure from 400 to 700 nm
-* [HDR data](High-dynamic-range-scene-data) were acquired with multiple exposures of a gray-scale camera
+* [HDR data](Spectral-scene-database#High-dynamic-range-scene-data) were acquired with multiple exposures of a gray-scale camera
 
 ## Hyperspectral scene data
 
