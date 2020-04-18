@@ -36,13 +36,15 @@ Manu Parmar, Francisco Imai, Sung Ho Park, and Joyce Farrell
 <img src="https://github.com/iset/isetcam/wiki/images/montageCameraFilters.jpg" width="384" height="384">
 </p>
 
-* [ISET multispectral scenes in visible and near infrared](https://purl.stanford.edu/vp031yb6470)<br>
-[A Database of High Dynamic Range Visible and Near-infrared Multispectral Images](https://web.stanford.edu/~jefarrel/Publications/2000s/2008_Parmar_Imai_Park_Farrell_SPIE2008.pdf)
+* Data: [ISET multispectral scenes in visible and near infrared](https://purl.stanford.edu/vp031yb6470)<br>
+Reference: [A Database of High Dynamic Range Visible and Near-infrared Multispectral Images](https://web.stanford.edu/~jefarrel/Publications/2000s/2008_Parmar_Imai_Park_Farrell_SPIE2008.pdf)
 Manu Parmar, Francisco Imai, Sung Ho Park, and Joyce Farrell
 <p align="center">
 <img src="https://github.com/iset/isetcam/wiki/images/montageCameraFiltersNIR.jpg" width="384" height="256">
 </p>
-* [ISET multispectral scenes](https://purl.stanford.edu/mv668yq1424) - Acquisition methods are described in [this publication](https://web.stanford.edu/~jefarrel/Publications/2010s/LED_Multispectral_Imaging.pdf)
+
+* Data: [ISET multispectral scenes](https://purl.stanford.edu/mv668yq1424) <br>
+Reference: [this publication](https://web.stanford.edu/~jefarrel/Publications/2010s/LED_Multispectral_Imaging.pdf)
 <p align="center">
 <img src="https://github.com/iset/isetcam/wiki/images/montageMultispectralLED.jpg" width="320" height="320">
 </p>
