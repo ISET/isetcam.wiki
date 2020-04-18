@@ -48,6 +48,8 @@ The multispectral scene data were collected in the visible range (380-700nm) usi
 
 ## High dynamic range scene data
 
+The HDR image data are stored at [this link](https://purl.stanford.edu/sz929jt3255).
+
 <p align="center">
   <img src="https://github.com/iset/isetcam/wiki/images/montage_hdr.jpg" width="512" height="512">
 </p>
