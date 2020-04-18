@@ -1,9 +1,10 @@
 The Image Systems Engineering Toolbox for Cameras (**ISETCAM**) is a Matlab toolbox that was developed by [ImageVal](https://imageval.com).  The commercial software (ISET) was used by our colleagues in industry as they designed and evaluated imaging systems. ISET was implemented as an integrated suite of Matlab functions and data structures that
-* Represent the radiometric properties of scenes and illuminants
+* Represent quantitative radiometric properties of scenes and illuminants 
 * Model image formation through optical elements such as microlens arrays and camera lenses
 * Characterize the sensitivity and noise of sensors, including spatial and spectral sampling of color filter arrays (CFAs)
 * Implement image processing algorithms
 * Calculate a calibrated (radiometric) representation of the rendered image
+* Throughout, ([units matter](https://www.youtube.com/watch?v=KOO5S4vxi0o))
 
 <p align="center">
 <img src="https://github.com/iset/isetcam/wiki/images/ISETCAM-1.png" width="576" height="192">
