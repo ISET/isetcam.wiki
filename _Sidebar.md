@@ -7,6 +7,7 @@
 * [Image processing](image-processing)
 * [Metrics](Metrics)
 ***
+* [Functions](https://scarlet.stanford.edu/~brian/isetcam/manuals/index.html)
 * [Tutorials](Tutorials-and-scripts)
 * [Related software](Related-software)
 * [Publications](Related-published-work)
