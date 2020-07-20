@@ -9,6 +9,7 @@
 ***
 * [Functions](https://scarlet.stanford.edu/~brian/isetcam/manuals/index.html)
 * [Tutorials](Tutorials-and-scripts)
+* [ISETCam Videos](ISETCam-Videos)
 * [Related software](Related-software)
 * [Publications](Related-published-work)
 * [Scenes databases](Spectral-scene-database)
