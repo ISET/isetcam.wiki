@@ -9,6 +9,7 @@
 
 * [Rolling shutter computations - Brian Wandell](https://youtu.be/Ww0KiuQyL2c) - Many image sensors acquire data sequentially scanning the rows.  The effects of this strategy rolling shutter artifacts.
 * [Computing lens defocus - Brian Wandell](https://youtu.be/VwwR43JMllI) - One way to calculate defocus in ISETCam
+* [Light field camera simulations - Brian Wandell](https://youtu.be/hZCd2m9TVBo) - We used to compute light field cameras this way.  Soon I will put up a new video of how we do it now, with a h/t to Michael Mara.
 
 ## Teaching
 * [Depth of field](https://youtu.be/ti1zXKnwcNw) - Why does depth of field covary with pupil size? 
