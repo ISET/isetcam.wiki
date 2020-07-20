@@ -14,3 +14,4 @@
 ## Teaching
 * [Depth of field](https://youtu.be/ti1zXKnwcNw) - Why does depth of field covary with pupil size? 
 * [Sensor aliasing - Brian Wandell](https://youtu.be/Jz7dVvNLsWY) - Discrete samples can alias.  Here are the ideas
+* [Adaptive optics - Brian Wandell](https://youtu.be/YH9oCXkBJJw)
