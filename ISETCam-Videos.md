@@ -7,9 +7,9 @@
 
 ## Technical videos
 
-* [Rolling shutter computations - Brian Wandell](https://youtu.be/Ww0KiuQyL2c)
-* [Computing lens defocus - Brian Wandell](https://youtu.be/VwwR43JMllI)
-* [Sensor aliasing - Brian Wandell](https://youtu.be/Jz7dVvNLsWY)
+* [Rolling shutter computations - Brian Wandell](https://youtu.be/Ww0KiuQyL2c) - Many image sensors acquire data sequentially scanning the rows.  The effects of this strategy rolling shutter artifacts.
+* [Computing lens defocus - Brian Wandell](https://youtu.be/VwwR43JMllI) - One way to calculate defocus in ISETCam
 
 ## Teaching
-* [Depth of field](https://youtu.be/ti1zXKnwcNw)
+* [Depth of field](https://youtu.be/ti1zXKnwcNw) - Why does depth of field covary with pupil size? 
+* [Sensor aliasing - Brian Wandell](https://youtu.be/Jz7dVvNLsWY) - Discrete samples can alias.  Here are the ideas
