@@ -3,8 +3,8 @@
 * These video tutorials emphasize ISETCam and its applications, including ISET3d.  There are both technical tutorials about ISETCam and teaching videos about general imaging principles.
 * There is also a page of [video tutorials for ISETBio and related repository](https://github.com/isetbio/isetbio/wiki/ISETBio-Videos). 
 
-[Historical description - Joyce Farrell and Brian Wandell](https://youtu.be/3py0LGPpC7s) - Why we built ISET
-<p align="center">
+[Why we built ISET - Joyce Farrell and Brian Wandell](https://youtu.be/3py0LGPpC7s) - 
+<p align="left">
 <img src="https://github.com/iset/isetcam/wiki/images/isetHistory.png" width="576" height="283">
 </p>
 
