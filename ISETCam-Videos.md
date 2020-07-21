@@ -5,7 +5,7 @@
 
 [Historical description - Joyce Farrell and Brian Wandell](https://youtu.be/3py0LGPpC7s) - Why we built ISET
 <p align="center">
-<img src="https://github.com/iset/isetcam/wiki/images/isetHistory.png" width="576" height="192">
+<img src="https://github.com/iset/isetcam/wiki/images/isetHistory.png" width="576" height="283">
 </p>
 
 ## Technical videos
