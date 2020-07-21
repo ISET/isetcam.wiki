@@ -4,6 +4,9 @@
 * There is also a page of [video tutorials for ISETBio and related repository](https://github.com/isetbio/isetbio/wiki/ISETBio-Videos). 
 
 [Historical description - Joyce Farrell and Brian Wandell](https://youtu.be/3py0LGPpC7s) - Why we built ISET
+<p align="center">
+<img src="https://github.com/iset/isetcam/wiki/images/isetHistory.png" width="576" height="192">
+</p>
 
 ## Technical videos
 
