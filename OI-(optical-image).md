@@ -21,7 +21,16 @@ oiWindow(oi);
 
 Typing 'oi<TAB>' into the Matlab command prompt will bring up a large number of functions. You can find a large number of scripts and tutorials that compute, plot and derive metrics from the optical image by looking for matlab scripts with 's_oi*' or 't_oi*'.
 
-Whereas the scene spectral radiance is described in units of photons/sec/sr/nm/m^2, the optical image spectral irradiance is defined in terms of photons/sec/nm/m^2.  The relationship between the radiance and irradiance images is defined by the properties of the optics.  The optics structure is represented as a slot within the optical image structure.  
+Whereas the scene spectral radiance is described in units of photons/sec/sr/nm/m^2, the optical image spectral irradiance is defined in terms of photons/sec/nm/m^2.  
+
+## The OI data are spectral
+<p align="center">
+<img src="https://github.com/iset/isetcam/wiki/images/oiWindowSpectral.png" width="660" height="220">
+</p>
+
+
+## Optics
+The relationship between the radiance and irradiance images is defined by the properties of the optics.  The optics structure is represented as a slot within the optical image structure.  
 
 ```
 oi.optics
