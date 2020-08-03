@@ -12,6 +12,9 @@ oi = oiCreate;
 oi = oiCompute(oi,scene);
 oiWindow(oi);
 ```
+<p align="center">
+<img src="https://github.com/iset/isetcam/wiki/images/oiWindowMCC.png" width="576" height="192">
+</p>
 
 
 Typing oi<TAB> at the Matlab command prompt will bring up a large number of functions. You can find a large number of scripts and tutorials that compute, plot and derive metrics from the optical image by looking for matlab scripts with 's_oi*' or 't_oi*'.
