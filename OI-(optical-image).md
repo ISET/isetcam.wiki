@@ -17,9 +17,36 @@ oiWindow(oi);
 </p>
 
 
-Typing oi<TAB> at the Matlab command prompt will bring up a large number of functions. You can find a large number of scripts and tutorials that compute, plot and derive metrics from the optical image by looking for matlab scripts with 's_oi*' or 't_oi*'.
+Typing 'oi<TAB>' into the Matlab command prompt will bring up a large number of functions. You can find a large number of scripts and tutorials that compute, plot and derive metrics from the optical image by looking for matlab scripts with 's_oi*' or 't_oi*'.
 
-Whereas the scene spectral radiance is described in units of photons/sec/sr/nm/m^2, the optical image spectral irradiance is defined in terms of photons/sec/nm/m^2.  The relationship between the radiance and irradiance images is defined by the properties of the optics.  The optics structure is represented as a slot within the optical image structure.  Thus, to discover a 
+Whereas the scene spectral radiance is described in units of photons/sec/sr/nm/m^2, the optical image spectral irradiance is defined in terms of photons/sec/nm/m^2.  The relationship between the radiance and irradiance images is defined by the properties of the optics.  The optics structure is represented as a slot within the optical image structure.  
 
+```
+oi.optics
 
+ans = 
+
+  struct with fields:
+
+             type: 'optics'
+             name: 'standard (1/4-inch)'
+            model: 'diffractionlimited'
+          fNumber: 4
+      focalLength: 0.0039
+              OTF: [1×1 struct]
+    transmittance: [1×1 struct]
+          offaxis: 'cos4th'
+       vignetting: 0
+           cos4th: [1×1 struct]
+```
+
+To access the parameters of the optics, you can use oiGet('optics PARAM'), such as
+
+```
+>> oiGet(oi,'optics f number')
+
+ans =
+
+     4
+```
 
