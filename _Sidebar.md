@@ -2,7 +2,7 @@
 * [Installation](Installation)
 * [Programming overview](Programming)
 * [Scene radiance](Scene-radiance)
-* [Optical image irradiance](oi-irradiance)
+* [Optical image irradiance](OI-(optical-image))
 * [Sensor](sensor)
 * [Image processing](image-processing)
 * [Metrics](Metrics)
