@@ -1,7 +1,9 @@
 [Scripts for optical image and optics](OI-tutorials-and-scripts)
 
 ***
- ISETCam uses the term **_optical image_** to describe the the light that has passed through the optics and is incident at the sensor surface. This light is also known as the irradiance at the sensor surface. We use the letters 'oi*' to begin the name of many functions that operate on the optical image. 
+## OI fundamentals
+
+ISETCam uses the term **_optical image_** to describe the the light that has passed through the optics and is incident at the sensor surface. This light is also known as the irradiance at the sensor surface. We use the letters 'oi*' to begin the name of many functions that operate on the optical image. 
 This includes the basic functions oiCreate, oiSet/Get, oiCompute, oiWindow, and oiPlot. 
 
 For example, these lines of code create a scene, an optical image, and then compute the irradiance and show it in a window.
@@ -49,4 +51,6 @@ ans =
 
      4
 ```
+The [link at the top of the page and this one](OI-tutorials-and-scripts) take you to a page of scripts and tutorials that show many calculations of the optical image.
 
+## Types of optics
