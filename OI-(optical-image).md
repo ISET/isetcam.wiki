@@ -54,3 +54,23 @@ ans =
 The [link at the top of the page and this one](OI-tutorials-and-scripts) take you to a page of scripts and tutorials that show many calculations of the optical image.
 
 ## Types of optics
+
+The optics are an essential part of the image systems simulation. We provide a quick overview here, and then link out to separate pages for more detailed information.
+
+### Shift-invariant optics
+
+Many systems evaluations use a simple approximation of the scene and optics.  The scene is treated as a two-dimensional plane, and for each wavelength the optics is modeled as shift-invariant linear system.  In this way the calculation from the scene radiance to the optical image is no more than a set of convolutions, one for each wavelength.  The convolution kernel, called the point spread function, varies with wavelength but not with position in the visual field.
+
+Within the shift-invariant optics calculations, there is an important special case: the perfect lens. This is usually called diffraction-limited optics.  The wavelength-dependent point spread function of a diffraction limited lens can be calculated from a formula. There is one critical number for defining the diffraction-limited lens, its f-number.  You as you can see from the code and image above, this is the default optical image when you use oiCreate with no further parameters.
+
+The general shift-invariant lens is specified by creating a different point spread function for each wavelength, but the point spread function itself is the same at different field positions (often called field heights).  People who use adaptive optics to measure the wavefront aberrations (on-axis) of the human eye can convert their wavefront measurements (see 'wvf2oi') into the corresponding point spread functions.  In general, for this application, we suggest using ISETBio rather than ISETCam, but many of the same functions are available here.
+
+### Shift-variant optics
+
+We use the phrase 'ray trace' to describe the more complicated type of lens, whose point spread function varies with both wavelength and position in the visual field.  We often use this optics model ('ray trace') when working with lens designers who use the optics program Zemax.  In that case, the Zemax software runs a macro that produces a large number of point spread functions along with a description of the geometric distortion and the relative illumination of the model lens.  ISETCam imports these data into the optics and uses them for the oiCompute calculation.  We have validated that the ISETCam import of the Zemax data produces a rendered image that matches the one calculated using Zemax directly.
+
+
+### ISET3d
+
+Finally, for most natural images the scene radiance is three-dimensional, not planar.  To model the transformations of the three-dimensional scene radiance into the irradiance at the sensor surface we developed ISET3d.  That software takes 3D graphics models as inputs, allows the user to specify multi-element lenses, and to ray-trace the 3D scene to the spectral irradiance at the sensor surface.  The software even includes methods to place microlenses at the sensor surface to model advanced camera designs, such as dual pixel autofocus.  These calculations are complex and for that reason we separated the code into its own separate repository [ISET3d](https://github.com/ISET/iset3d/wiki).  The ISET3d repository works with both ISETCam and ISETBio.
+
