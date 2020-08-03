@@ -24,10 +24,18 @@ Typing 'oi<TAB>' into the Matlab command prompt will bring up a large number of 
 Whereas the scene spectral radiance is described in units of photons/sec/sr/nm/m^2, the optical image spectral irradiance is defined in terms of photons/sec/nm/m^2.  
 
 ## The OI data are spectral
+
+The image in the oiWindow is, of course, an RGB image.  But the oi data represented in the software is spectral.  For example, when we invoke oiPlot to show the data on the 63 row of optical image, the following images appear on the screen
+
+```
+thisRow = 63; oiPlot(oi,'irradiance hline',[1 thisRow]);
+```
+
 <p align="center">
 <img src="https://github.com/iset/isetcam/wiki/images/oiWindowSpectral.png" width="660" height="220">
 </p>
 
+The white line on the oiWindow shows which line is plotted.  The mesh in the plot window shows the spectral irradiance (quanta/sec/nm/m2) as a function of position on the sensor surface (microns).  This line is plotted through the gray-series in the chart, and for this line the spectral irradiance curves in each of the gray patches are mostly just scaled copies of one another.
 
 ## Optics
 The relationship between the radiance and irradiance images is defined by the properties of the optics.  The optics structure is represented as a slot within the optical image structure.  
