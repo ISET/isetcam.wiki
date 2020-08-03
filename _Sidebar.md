@@ -6,6 +6,7 @@
 * [Sensor](sensor)
 * [Image processing](image-processing)
 * [Metrics](Metrics)
+* [Display](Display)
 ***
 * [Functions](https://scarlet.stanford.edu/~brian/isetcam/manuals/index.html)
 * [Tutorials](Tutorials-and-scripts)
