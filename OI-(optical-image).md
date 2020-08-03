@@ -3,10 +3,9 @@
 ***
 ## OI fundamentals
 
-ISETCam uses the term **_optical image_** to describe the the light that has passed through the optics and is incident at the sensor surface. This light is also known as the irradiance at the sensor surface. We use the letters 'oi*' to begin the name of many functions that operate on the optical image. 
-This includes the basic functions oiCreate, oiSet/Get, oiCompute, oiWindow, and oiPlot. 
+ISETCam uses the term **_optical image_** to describe the the light that has passed through the optics and is incident at the sensor surface. This light is also called the spectral irradiance at the sensor surface. We use the letters 'oi*' to begin the name of many functions that operate on the optical image. This includes the basic functions oiCreate, oiSet/Get, oiCompute, oiWindow, and oiPlot. 
 
-For example, these lines of code create a scene, an optical image, and then compute the irradiance and show it in a window.
+These lines of code create a scene and optical image structures.  They then compute the irradiance and render it in a window.
 
 ```
 scene = sceneCreate;
@@ -36,6 +35,8 @@ thisRow = 63; oiPlot(oi,'irradiance hline',[1 thisRow]);
 </p>
 
 The white line on the oiWindow shows which line is plotted.  The mesh in the plot window shows the spectral irradiance (quanta/sec/nm/m2) as a function of position on the sensor surface (microns).  This line is plotted through the gray-series in the chart, and for this line the spectral irradiance curves in each of the gray patches are mostly just scaled copies of one another.
+
+The rendered RGB image is computed from the spectral irradiance by a standard calculation:  The spectral irradiance are converted to CIE XYZ values.  The RGB values are computed from the XYZ by assuming the user is viewing a standard sRGB display.  To learn more about such displays see the [ISETCam displays](Display) section or read about [sRGB on Wikipedia](https://en.wikipedia.org/wiki/SRGB).
 
 ## Optics
 The relationship between the radiance and irradiance images is defined by the properties of the optics.  The optics structure is represented as a slot within the optical image structure.  
