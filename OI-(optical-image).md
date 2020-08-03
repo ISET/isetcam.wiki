@@ -13,7 +13,7 @@ oi = oiCompute(oi,scene);
 oiWindow(oi);
 ```
 <p align="center">
-<img src="https://github.com/iset/isetcam/wiki/images/oiWindowMCC.png" width="576" height="192">
+<img src="https://github.com/iset/isetcam/wiki/images/oiWindowMCC.png" width="376" height="308">
 </p>
 
 
