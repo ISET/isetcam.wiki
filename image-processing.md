@@ -9,9 +9,12 @@ This image processing (IP) structure is organized like the other important ISETC
 
 The core routines are the same as for the other structures, iPCreate, ipCompute, ipSet/Get and ipPlot.  The concepts of the ip struct are sufficiently different that we only summarize them here and then break out into longer discussions from the sections below.
 
-## IP data representations
+## IP data
 
 ## IP algorithm overview
 
+## Display model
+
 ## IP metrics
+
 
