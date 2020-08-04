@@ -13,8 +13,7 @@ The core routines are the same as for the other structures, iPCreate, ipCompute,
 
 ## IP algorithm overview
 
-## Display model
+## Displays and image quality metrics
 
-## IP metrics
 
 
