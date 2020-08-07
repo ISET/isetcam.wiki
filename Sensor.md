@@ -4,7 +4,7 @@
 
 ## Overview
 
-The center-piece of the ISETCam analysis is the sensor design; the sensor parameters were designed with modern CMOS imagers.  The basic functions (sensorCreate, sensorCompute, sensorSet/Get, sensorPlot) follow the same organization as the other critical objects. A large number of sensor<TAB> functions are implemented for analyzing sensor properties along with [scripts and tutorials](Sensor-tutorials-and-scripts).
+The center-piece of the ISETCam analysis is the sensor design; the sensor parameters were designed with modern CMOS imagers.  The basic functions (sensorCreate, sensorCompute, sensorSet/Get, sensorWindow, sensorPlot) follow the same organization as the other critical objects. A large number of sensor<TAB> functions are implemented for analyzing sensor properties along with [scripts and tutorials](Sensor-tutorials-and-scripts).
 
 ## CMOS sensor
 
