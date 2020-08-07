@@ -9,5 +9,5 @@ We are aware, of course, that not many engineers follow this path.  They start w
 ISETCam includes a set of methods that represent the physical properties of displays and methods for allowing the user to incorporate the display models when evaluating image quality (displayCreate, displaySet/Get, displayWindow, and displayPlot).   These displays are implicit when we render the images in the scene, oi, and ip windows.  The displays are also used to help measure image quality metrics, such as CIELAB and S-CIELAB.  
 
 <p align="center">
-<img src="https://github.com/iset/isetcam/wiki/images/displayMCC.png" width="660" height="272">
+<img src="https://github.com/iset/isetcam/wiki/images/displayMCC.png" width="620" height="260">
 </p>
