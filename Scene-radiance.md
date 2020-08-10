@@ -8,7 +8,7 @@ We have collected and posted online [tutorials and scripts](Scene-tutorials-and-
     scene = sceneCreate;
     scene = sceneCreate('slanted bar');
 
-The isetcam _scene_ structure is a description of the scene spectral radiance. The _scene_ structure includes the parameters necessary to describe the spectral radiance at sample points in the world. Each point is at a different distance.  The model is simplified because each point is assumed to emit light uniformly in all of the directions that reach the camera aperture. (For a discussion of the full scene description, see this page about the [light field](lightfield-notes).)
+The isetcam _scene_ structure is a description of the scene spectral radiance. The _scene_ structure includes the parameters necessary to describe the spectral radiance at sample points in the world. Each point is at a different distance.  The model is simplified because each point is assumed to emit light uniformly in all of the directions that reach the camera aperture. (For a discussion of the full scene description, see this page about the [light field](Lightfield).)
 
 We store the spectral radiance of each point in the _scene_ structure using units of quanta/sec/sr/nm/m^2 (scene.data.photons). In almost all cases we further store the spectral radiance distribution of the light source. In some cases we store a space-varying representation of the illuminant spectral radiance distribution. In general cases we store the depth map as well - the distance from the observer to each point in the scene (scene.depthMap), or the distance from the observer to the central point in a planar scene (scene.distance).
 
