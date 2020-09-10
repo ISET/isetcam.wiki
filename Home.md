@@ -16,7 +16,15 @@ Today ISET has over 500 registered users who are working in more than 80 compani
 
 By creating the ISETCAM repository, which includes the code that pertains to sensor and display models, we hope to support engineering reproducibility, provide educational tools for people entering the field, and speed progress in the exciting field of image systems engineering.
 
+
 Joyce Farrell and Brian Wandell
+
+## Download
+As of September 2020 and the Matlab 2020a release, we are dividing the ISETCam downloads into distinct branches.  The reason for this is largely because recent Mathworks developments required that we re-write the different windows with their 'appdesigner' framework, replacing the deprecated 'guide' framework.  Mathworks has urged us to shift away from 'guide' and we are doing so.  However, the 'appdesigner' windows are not supported in 3-year old Matlab versions.
+
+* The branch labeled 'Stable' is based on the guide code and will not be further developed.  
+* The branch labeled 'Beta' is based on the appdesigner code.  It is computationally the same as 'Stable', and it is based on the 2020a appdesigner implementation.
+* The branch labeled 'Dev' is under regular development beyond the 'Beta' branch.  At various moments the code in this branch is merged into 'Beta'.
 
 ## How to cite this work
 
