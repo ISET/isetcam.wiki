@@ -22,11 +22,10 @@ Joyce Farrell and Brian Wandell
 ## Download
 As of September 2020 and the Matlab 2020a release, we are dividing the ISETCam downloads into distinct branches.  The reason for this is largely because recent Mathworks developments required that we re-write the different windows with their 'appdesigner' framework, replacing the deprecated 'guide' framework.  Mathworks has urged us to shift away from 'guide' and we are doing so.  However, the 'appdesigner' windows are not supported in 3-year old Matlab versions.
 
-* The **'stable'** branch is based on the guide code and will not be further developed.  (Master and stable will be the same, unless we screw up).
-* The **'beta'** branch is based on the appdesigner code.  It is computationally the same as 'Stable', and it is based on the 2020a appdesigner implementation. We have found that the Mathworks appdesigner implementation has many good features but is not as reliable as we would like.
-* The **'dev'** branch is where we do our development. We move the code from this branch is merged into 'Beta', and of course over time 'Beta' will become 'Stable'.  We are particularly hopeful that the Mathworks will improve the performance and stability of their opengl and window management.
+* The **'master'** branch is the current stable release that is tested using v_ISET, ieRunValidateAll, and ieRunScriptsAll.  The GUI in this branch was updated to appdesigner in September, 2020.
+* The **'dev'** branch, and various offshoots of that, is where we do our development.
 
-The core computations are the same in these branches and the differences are mainly confined to the CS framework.
+The core computations are the same in these branches and the differences are mainly confined to the CS framework and new features.
 
 ## How to cite this work
 
