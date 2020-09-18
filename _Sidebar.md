@@ -8,6 +8,7 @@
 * [Metrics](Metrics)
 * [Display](Display)
 * [Camera Design UI](camera-design-window)
+* [Web Image Explorer](web-image-explorer)
 ***
 * [Functions](https://scarlet.stanford.edu/~brian/isetcam/manuals/index.html)
 * [Tutorials](Tutorials-and-scripts)
