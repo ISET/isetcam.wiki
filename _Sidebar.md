@@ -7,7 +7,7 @@
 * [Image processing](image-processing)
 * [Metrics](Metrics)
 * [Display](Display)
-* [Camera Design UI](Camera Designer)
+* [Camera Design UI](Camera Design Window)
 ***
 * [Functions](https://scarlet.stanford.edu/~brian/isetcam/manuals/index.html)
 * [Tutorials](Tutorials-and-scripts)
