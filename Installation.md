@@ -1,5 +1,5 @@
 Download from [the ISETCAM github repository](https://github.com/imageval/isetcam). 
-Add the toolbox to your Matlab path.
+Add the isetcam folder and sub-folders to your Matlab path.
 
 ISETCAM uses methods from the following Matlab toolboxes
 
