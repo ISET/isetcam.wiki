@@ -14,7 +14,7 @@
 ### Spatial properties
   * [t_sensorSpatialResolution](https://scarlet.stanford.edu/~brian/isetcam/publish/t_sensorSpatialResolution.html) Illustration of pixel size (sensor spatial resolution) and aliasing  
   * [s_sensorSizeResolution ](https://scarlet.stanford.edu/~brian/isetcam/publish/s_sensorSizeResolution.html) Count pixels for a particular sensor (quarter-inch, half-inch)
-  * [s_sensorStackedPixels](https://scarlet.stanford.edu/~brian/isetcam/publish/s_sensorStackedPixels.html)  Simulate a sensor with stacked pixels, as in the Foveon sensor
+  * [s_sensorStackedPixels](https://scarlet.stanford.edu/~brian/isetcam/publish/sensor/s_sensorStackedPixels.html)  Simulate a sensor with stacked pixels, as in the Foveon sensor
   * [s_sensorHDR_PixelSize ](https://scarlet.stanford.edu/~brian/isetcam/publish/s_sensorHDR_PixelSize.html) Simulate a sensor that combines data from multiple pixel sizes.
   * [s_sensorExposureCFA](https://scarlet.stanford.edu/~brian/isetcam/publish/s_sensorExposureCFA.html) Experiments setting exposure separately for each color channel
   * [s_sensorMicrolens](https://scarlet.stanford.edu/~brian/isetcam/publish/s_sensorMicrolens.html) Calculations for a microlens array on the sensor
