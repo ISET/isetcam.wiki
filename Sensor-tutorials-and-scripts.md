@@ -7,7 +7,7 @@
   * [s_sensorRollingShutter](https://scarlet.stanford.edu/~brian/isetcam/publish/sensor/s_sensorRollingShutter.html)  Simulate rolling shutter effects
   * [s_sensorAnalyzeDarkVoltage ](https://scarlet.stanford.edu/~brian/isetcam/publish/sensor/s_sensorAnalyzeDarkVoltage.html) Simulating the measurement of sensor dark voltage
   * [s_sensorExternalAnalysis ](https://scarlet.stanford.edu/~brian/isetcam/publish/sensor/s_sensorExternalAnalysis.html) Create a sensor with properties of your device
-  * [s_sensorSNR](https://scarlet.stanford.edu/~brian/isetcam/publish/s_sensorSNR.html) How pixel and sensor parameters influence sensor SNR
+  * [s_sensorSNR](https://scarlet.stanford.edu/~brian/isetcam/publish/sensor/s_sensorSNR.html) How pixel and sensor parameters influence sensor SNR
   * [s_sensorSpatialNoiseDSNU](https://scarlet.stanford.edu/~brian/isetcam/publish/sensor/s_sensorSpatialNoiseDSNU.html) An experimental approach to measuring DSNU
   * [s_sensorSpatialNoisePRNU ](https://scarlet.stanford.edu/~brian/isetcam/publish/sensor/s_sensorSpatialNoisePRNU.html) Problems with the experimental approach of measuring PRNU
 
