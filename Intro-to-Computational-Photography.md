@@ -1,1 +1,1 @@
-Intro tutorial: [t\_cpCameraIntro.html](https://github.com/ISET/isetcam/blob/master/cp/web/t_cpCameraIntro.html)
+Intro tutorial: [t\_cpCameraIntro](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/cp/web/t_cpCameraIntro.html)[.html](https://github.com/ISET/isetcam/blob/master/cp/web/t_cpCameraIntro.html)
