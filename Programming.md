@@ -17,11 +17,11 @@ This [link browses through the ISETcam functions](https://scarlet.stanford.edu/~
 
 * **Function names:** nounVerb, say ```sceneCreate```.  That way scene<TAB> produces all the functions that are relevant to the scene object.  The other way, createScene, would mean we find all the create functions.  Less desirable.
 * **Name space:**  most utilities are prepended by ie<>, which has its roots in image evaluation (imageval). There are some functions that prepend 'vc'; which arises from an even earlier time when the project was called 'virtual camera'.
-* **Documentation:** we are evolving towards the [function documentation standards in isetbio](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting). At present ```doc functionName``` generates useful help.
+* **Documentation:** we are evolving towards the [function documentation standards in ISETbio](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting). At present ```doc functionName``` generates useful help.
 * **Validation:** we aim for a validation function to test each basic feature.  We execute ```ieRunValidateAll``` before a git push.  We are aiming to automate continuous integration.
 
 ## Data management
-We often create multiple versions of a structure, say two types of sensors, so that we can compare them. We maintain a very simple database in the global environment where you can store these objects.  You can add, get, or replace an object in the data base using the ```ieAddObject(), ieGetObject, ieReplaceObject``` functions.
+We often create multiple versions of a structure, say two types of sensors, so that we can compare them. We maintain a very simple database in the global environment where you can store these objects.  You can add, get, or replace an object in the data base using the ```ieAddObject(), ieGetObject(), ieReplaceObject()``` functions.
 
 ## Visualization
 There is a graphical user interface for visualizing the key structures.  We find these GUIs to be particularly helpful for debugging.  A quick look at a structure in the GUI can reveal many important details.
@@ -62,5 +62,5 @@ One axis in the mesh (right) shows the spatial position (mm) and the second axis
 * Validations (v_<mainName>) perform unit and regression tests (```ieRunValidationAll```)
 
 ## Historical note - Matlab classes
-The **isetcam** programming style was set in 2003, before Matlab had a set of tools for building and maintaining classes. Despite being based on structures, the style emulates object-based programming.  The newer code in **isetbio** and **isetlens** and **iset3d** was written later and uses Matlab classes.  Someone may convert the **isetcam** structures into Matlab classes - it wouldn't be hard, but it would take time and testing.
+The **ISETcam** programming style was set in 2003, before Matlab had a set of tools for building and maintaining classes. Despite being based on structures, the style emulates object-based programming.  The newer code in **isetbio**, **isetlens**, **iset3d**, and the Computational Photography toolbox in **ISETCam** was written later and uses Matlab classes.  Someone may convert the **ISETcam** structures into Matlab classes - it wouldn't be hard, but it would take time and testing.
 
