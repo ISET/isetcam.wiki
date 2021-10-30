@@ -64,7 +64,7 @@ ans =
            cos4th: [1×1 struct]
 ```
 
-To access the parameters of the optics, you can use oiGet('optics PARAM'), such as
+To access the parameters of the optics, you can use oiGet('<optics parameter name>'), such as
 
 ```
 >> oiGet(oi,'optics f number')
@@ -81,15 +81,15 @@ The optics are an essential part of the image systems simulation. We provide a q
 
 ### Shift-invariant optics
 
-Many systems evaluations use a simple approximation of the scene and optics.  The scene is treated as a two-dimensional plane, and for each wavelength the optics is modeled as shift-invariant linear system.  In this way the calculation from the scene radiance to the optical image is no more than a set of convolutions, one for each wavelength.  The convolution kernel, called the point spread function, varies with wavelength but not with position in the visual field.
+Many systems' evaluations use a simple approximation of the scene and optics. The scene is treated as a two-dimensional plane, and for each wavelength the optics is modeled as a shift-invariant linear system. In this way the calculation from the scene radiance to the optical image is no more than a set of convolutions, one for each wavelength. The convolution kernel, called the point spread function, varies with wavelength but (in this case) not with position in the visual field.
 
-Within the shift-invariant optics calculations, there is an important special case: the perfect lens. This is usually called diffraction-limited optics [e.g., see this tutorial](https://scarlet.stanford.edu/~brian/isetcam/publish/oi/t_opticsAiryDisk.html).  The wavelength-dependent point spread function of a diffraction limited lens can be calculated from a formula. There is one critical number for defining the diffraction-limited lens, its f-number.  You as you can see from the code and image above, this is the default optical image when you use oiCreate with no further parameters.
+Within the shift-invariant optics calculations, there is an important special case: the perfect lens. These are usually called diffraction-limited optics [e.g., see this tutorial](https://scarlet.stanford.edu/~brian/isetcam/publish/oi/t_opticsAiryDisk.html).  The wavelength-dependent point spread function (PSF) of a diffraction-limited lens can be calculated using a formula. There is one critical number for defining the diffraction-limited lens -- its f-number. As you can see from the code and image above, this is the default optical image when you use oiCreate() with no additional parameters.
 
-The general shift-invariant lens is specified by creating a different point spread function for each wavelength, but the point spread function itself is the same at different field positions (often called field heights).  People who use adaptive optics to measure the wavefront aberrations (on-axis) of the human eye can convert their wavefront measurements (see 'wvf2oi') into the corresponding point spread functions.  In general, for this application, we suggest using ISETBio rather than ISETCam, but many of the same functions are available here.
+The general shift-invariant lens is specified by creating a different PSF for each wavelength, but the PSF itself is the same at different field positions (often called field heights).  People who use adaptive optics to measure the wavefront aberrations (on-axis) of the human eye can convert their wavefront measurements (see 'wvf2oi') into the corresponding PSFs.  In general, for this application, we suggest using ISETbio rather than ISETcam, but many of the same functions are available here.
 
 ### Shift-variant optics
 
-We use the phrase 'ray trace' to describe the more complicated type of lens, whose point spread function varies with both wavelength and position in the visual field.  We often use this optics model ('ray trace') when working with lens designers who use the optics program Zemax.  In that case, the Zemax software runs a macro that produces a large number of point spread functions along with a description of the geometric distortion and the relative illumination of the model lens.  ISETCam imports these data into the optics and uses them for the oiCompute calculation.  We have validated that the ISETCam import of the Zemax data produces a rendered image that matches the one calculated using Zemax directly.
+We use the phrase 'ray trace' to describe a more complicated type of lens, whose point spread function varies with both wavelength and position in the visual field.  We often use this optics model ('ray trace') when working with lens designers who use the optics program Zemax.  In that case, the Zemax software runs a macro that produces a large number of point spread functions along with a description of the geometric distortion and the relative illumination of the model lens.  ISETCam imports these data into the optics and uses them for the oiCompute calculation.  We have validated that the ISETCam import of the Zemax data produces a rendered image that matches the one calculated using Zemax directly.
 
 
 ### ISET3d
