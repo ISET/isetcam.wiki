@@ -8,14 +8,14 @@ We have collected and posted online [tutorials and scripts](Scene-tutorials-and-
     scene = sceneCreate;
     scene = sceneCreate('slanted bar');
 
-The ISETcam _scene_ structure is a description of the scene spectral radiance. The _scene_ structure includes the parameters necessary to describe the spectral radiance at sample points in the world. Each point is at a different distance.  The model is simplified because each point is assumed to emit light uniformly in all of the directions that reach the camera aperture. (For a discussion of the full scene description, see this page about the [light field](Lightfield).)
+The ISETCam _scene_ structure is a description of the scene spectral radiance. The _scene_ structure includes the parameters necessary to describe the spectral radiance at sample points in the world. Each point is at a different distance.  The model is simplified because each point is assumed to emit light uniformly in all of the directions that reach the camera aperture. (For a discussion of the full scene description, see this page about the [light field](Lightfield).)
 
 We store the spectral radiance of each point in the _scene_ structure using units of quanta/sec/sr/nm/m^2 (scene.data.photons). In almost all cases we further store the spectral radiance distribution of the light source. In some cases we store a space-varying representation of the illuminant spectral radiance distribution. In general cases we store the depth map as well - the distance from the observer to each point in the scene (scene.depthMap), or the distance from the observer to the central point in a planar scene (scene.distance).
 
 This level of scene representation is useful for many calculations.  For example, a scene whose points are all far away, or a planar scene of a test chart can be well-represented this way. These approximations suffice for many simple but important scenes used in image quality metrics and camera evaluation. Many users never need more than this basic structure.
 
 ### Creating 3D scenes
-A more complete and accurate representation of a 3D scene describes all the rays arriving at the camera aperture. At every point in the aperture we represent the intensity and direction of the incident rays (light field). For simulations that account for the light field, **ISETcam** uses graphics rendering methods [ISET3d toolbox](https://github.com/isetcam/iset3d/wiki). This toolbox traces rays from the scene through a model of the camera optics. The  **ISET3d** calculations account for multi-element optics and diffraction. The rendering accounts for occlusions and depth of field depth (bokeh) effects.
+A more complete and accurate representation of a 3D scene describes all the rays arriving at the camera aperture. At every point in the aperture we represent the intensity and direction of the incident rays (light field). For simulations that account for the light field, **ISETCam** uses graphics rendering methods [ISET3d toolbox](https://github.com/isetcam/iset3d/wiki). This toolbox traces rays from the scene through a model of the camera optics. The  **ISET3d** calculations account for multi-element optics and diffraction. The rendering accounts for occlusions and depth of field depth (bokeh) effects.
 
 The [ISET3d](https://github.com/isetcam/iset3d/wiki) methods are constantly being expanded.  At present they account for various types of bidirectional reflectance distribution functions, transparency and even retroreflective materials. We recently added fluorescence modeling. The **ISET3d** package also simulates light field cameras with microlens arrays. When using **ISET3d** with a lens model, we return an _optical image_. 
 
@@ -23,7 +23,7 @@ A special case arises when we use **ISET3d** with a pinhole model of the camera 
 
 ## Basic scene functions
 
-Like other ISETcam structures, the _scene_ has these basic methods
+Like other ISETCam structures, the _scene_ has these basic methods
 
 * sceneCreate  - Method that produces many different types of scenes for testing
 * sceneSet     - Set scene parameters (e.g., field of view, or mean luminance)
@@ -34,7 +34,7 @@ Like other ISETcam structures, the _scene_ has these basic methods
 More information about the scene parameters and programming with scenes can be found in the [scene programming](scene-programming) wiki pages, and in the [scene Scripts and tutorials](Scene-tutorials-and-scripts).
 
 ### sceneFromFile
-In addition to the many test functions implemented in **sceneCreate**, the ISETcam function `sceneFromFile` can read an RGB image and return a scene radiance structure. This enables you to test camera features using almost any image as an input to the simulation. 
+In addition to the many test functions implemented in **sceneCreate**, the ISETCam function `sceneFromFile` can read an RGB image and return a scene radiance structure. This enables you to test camera features using almost any image as an input to the simulation. 
 
 The scene returned from an RGB image is not a physically-precise description of the scene; it is just a useful way to produce a rough approximation. The algorithm implemented in `sceneFromFile` creates the scene spectral radiance that one would measure if (a) the RGB data are displayed on a monitor, and (b) the scene illumination is the monitor white point.  Hence, factors that depend on the true scene spectral radiance or on depth will not be properly represented in the scene. 
 Spatial patterns, light levels, and related effects will be represented.
