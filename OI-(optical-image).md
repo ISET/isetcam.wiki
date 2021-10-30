@@ -3,7 +3,7 @@
 ***
 ## Optical Image (oi Prefix) fundamentals
 
-ISETcam uses the term **_optical image_** to describe the the light that has passed through the optics and is incident at the sensor surface. This light is also called the spectral irradiance at the sensor surface. We use the letters 'oi*' to begin the name of many functions that operate on the optical image. This includes the basic functions oiCreate, oiSet/Get, oiCompute, oiWindow, and oiPlot. 
+ISETCam uses the term **_optical image_** to describe the the light that has passed through the optics and is incident at the sensor surface. This light is also called the spectral irradiance at the sensor surface. We use the letters 'oi*' to begin the name of many functions that operate on the optical image. This includes the basic functions oiCreate, oiSet/Get, oiCompute, oiWindow, and oiPlot. 
 
 These lines of code create a scene and optical image structures.  They then compute the irradiance and render it in a window.
 
@@ -40,7 +40,7 @@ The rendered RGB image is computed from the spectral irradiance by using a stand
 * The spectral irradiance are converted to CIE XYZ values.  
 * The RGB values are computed from the XYZ by assuming the user is viewing a standard sRGB display.  
 
-To learn more about such displays see the [ISETcam displays](Display) section or read about [sRGB on Wikipedia](https://en.wikipedia.org/wiki/SRGB).
+To learn more about such displays see the [ISETCam displays](Display) section or read about [sRGB on Wikipedia](https://en.wikipedia.org/wiki/SRGB).
 
 ## Optics
 The relationship between the radiance and irradiance images is defined by the properties of the optics.  The optics structure is represented as a slot within the optical image structure.  
@@ -85,7 +85,7 @@ Many systems' evaluations use a simple approximation of the scene and optics. Th
 
 Within the shift-invariant optics calculations, there is an important special case: the perfect lens. These are usually called diffraction-limited optics [e.g., see this tutorial](https://scarlet.stanford.edu/~brian/isetcam/publish/oi/t_opticsAiryDisk.html).  The wavelength-dependent point spread function (PSF) of a diffraction-limited lens can be calculated using a formula. There is one critical number for defining the diffraction-limited lens -- its f-number. As you can see from the code and image above, this is the default optical image when you use oiCreate() with no additional parameters.
 
-The general shift-invariant lens is specified by creating a different PSF for each wavelength, but the PSF itself is the same at different field positions (often called field heights).  People who use adaptive optics to measure the wavefront aberrations (on-axis) of the human eye can convert their wavefront measurements (see 'wvf2oi') into the corresponding PSFs.  In general, for this application, we suggest using ISETbio rather than ISETcam, but many of the same functions are available here.
+The general shift-invariant lens is specified by creating a different PSF for each wavelength, but the PSF itself is the same at different field positions (often called field heights).  People who use adaptive optics to measure the wavefront aberrations (on-axis) of the human eye can convert their wavefront measurements (see 'wvf2oi') into the corresponding PSFs.  In general, for this application, we suggest using ISETBio rather than ISETCam, but many of the same functions are available here.
 
 ### Shift-variant optics
 
