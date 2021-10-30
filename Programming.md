@@ -1,9 +1,9 @@
-* This page summarizes **ISETcam** programming conventions; these are also followed in the related projects (ISETbio, ISETlens, ISET3d,ISETcloud).  Writing scripts that adhere to these conventions makes the code and analyses much easier to understand.
-* Our work flow treats **ISETcam** as a library (toolbox).  Specific projects rely on **ISETcam** functions.  During the course of these projects we sometimes make changes to **ISETcam** itself.
+* This page summarizes **ISETCam** programming conventions; these are also followed in the related projects (ISETBio, ISETLens, ISET3d,ISETCloud).  Writing scripts that adhere to these conventions makes the code and analyses much easier to understand.
+* Our work flow treats **ISETCam** as a library (toolbox).  Specific projects rely on **ISETCam** functions.  During the course of these projects we sometimes make changes to **ISETCam** itself.
 ***
 
 ## Data and function organization
-**ISETcam** is designed around a few Matlab structures that represent important data within the image acquisition pipeline: the _scene, optical image, sensor, image processor and display_. The **ISETcam** programming style uses
+**ISETCam** is designed around a few Matlab structures that represent important data within the image acquisition pipeline: the _scene, optical image, sensor, image processor and display_. The **ISETCam** programming style uses
 * **create** to initiate the main structures (e.g., sensorCreate)
 * **set/get** to read and edit structure properties (e.g., sensorGet)
 * **compute** to combine the structure with other parts of the pipeline (e.g. sensorCompute)
@@ -11,7 +11,7 @@
 * **window** functions to bring up a graphical user interface (e.g. sensorWindow)
 
 ## Function browser
-This [link browses through the ISETcam functions](https://scarlet.stanford.edu/~brian/isetcam/manuals/index.html)
+This [link browses through the ISETCam functions](https://scarlet.stanford.edu/~brian/isetcam/manuals/index.html)
 
 ## Names and documentation
 
@@ -62,5 +62,5 @@ One axis in the mesh (right) shows the spatial position (mm) and the second axis
 * Validations (v_<mainName>) perform unit and regression tests (```ieRunValidationAll```)
 
 ## Historical note - Matlab classes
-The **ISETcam** programming style was set in 2003, before Matlab had a set of tools for building and maintaining classes. Despite being based on structures, the style emulates object-based programming.  The newer code in **ISETbio**, **ISETlens**, **ISET3d**, and the Computational Photography toolbox in **ISETCam** was written later and uses Matlab classes.  Someone may convert the **ISETcam** structures into Matlab classes - it wouldn't be hard, but it would take time and testing.
+The **ISETCam** programming style was set in 2003, before Matlab had a set of tools for building and maintaining classes. Despite being based on structures, the style emulates object-based programming.  The newer code in **ISETBio**, **ISETLens**, **ISET3d**, and the Computational Photography toolbox in **ISETCam** was written later and uses Matlab classes.  Someone may convert the **ISETCam** structures into Matlab classes - it wouldn't be hard, but it would take time and testing.
 
