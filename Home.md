@@ -1,4 +1,4 @@
-The Image Systems Engineering Toolbox for Cameras (**ISETcam**) is a Matlab toolbox that was developed by [ImageVal](https://web.stanford.edu/group/vista/cgi-bin/wandell/software/), as part of the ISET family of toolboxes.  The commercial software (ISET) was used by our colleagues in industry as they designed and evaluated imaging systems. ISET is implemented as an integrated suite of Matlab scripts, functions, and data structures that:
+The Image Systems Engineering Toolbox for Cameras (**ISETCam**) is a Matlab toolbox that was developed by [ImageVal](https://web.stanford.edu/group/vista/cgi-bin/wandell/software/), as part of the ISET family of toolboxes.  The commercial software (ISET) was used by our colleagues in industry as they designed and evaluated imaging systems. ISET is implemented as an integrated suite of Matlab scripts, functions, and data structures that:
 * Represent quantitative radiometric properties of scenes and illuminants 
 * Model image formation through optical elements such as microlens arrays and camera lenses
 * Characterize the sensitivity and noise of sensors, including spatial and spectral sampling of color filter arrays (CFAs)
@@ -14,7 +14,7 @@ We originally sold ISET through [ImageVal](https://web.stanford.edu/group/vista/
 
 Today ISET has over 500 registered users who are working in more than 80 companies, 9 research institutes, and 65 universities in 24 different countries. As the usage increases, we decided that keeping ISET commercial would slow progress in developing innovative imaging systems for new applications in consumer, medical and industrial imaging.  This perception was reinforced by our experience with the [ISETBIO project](https://github.com/isetbio/isetbio/wiki), an effort that built on ISET to model the biology of the human visual system. Opening ISET to them speed progress.
 
-By creating the ISETCAM repository, which includes the code that pertains to sensor and display models, we hope to support engineering reproducibility, provide educational tools for people entering the field, and speed progress in the exciting field of image systems engineering.
+By creating the ISETCam repository, which includes the code that pertains to sensor and display models, we hope to support engineering reproducibility, provide educational tools for people entering the field, and speed progress in the exciting field of image systems engineering.
 
 
 Joyce Farrell and Brian Wandell
