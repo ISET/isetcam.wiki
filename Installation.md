@@ -1,11 +1,11 @@
 **We implemented the new appdesigner windows (e.g., sceneWindow, oiWindow, etc.) in Matlab 2020a/b, and have also run them with Matlab 2021a/b**
-**Mathworks introduced changes so that Matlab 2019b will not run the latest versions of ISETcam correctly.  Please update if you can. Sorry.**
+**Mathworks introduced changes so that Matlab 2019b will not run the latest versions of ISETCam correctly.  Please update if you can. Sorry.**
 
 ***
 
-Download from [the ISETcam github repository](https://github.com/imageval/isetcam). 
+Download from [the ISETCam github repository](https://github.com/imageval/isetcam). 
 Add the isetcam folder and sub-folders to your Matlab path.
-ISETcam uses methods from the following Matlab toolboxes
+ISETCam uses methods from the following Matlab toolboxes
 
 * [Image Processing Toolbox](http://www.mathworks.com/products/image/)
 * [Signal Processing Toolbox](http://www.mathworks.com/products/signal/)
