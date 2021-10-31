@@ -65,5 +65,5 @@ One axis in the mesh (right) shows the spatial position (mm) and the second axis
 * Validations (v_<mainName>) perform unit and regression tests (```ieRunValidationAll```)
 
 ## Historical note - Matlab classes
-The **ISETCam** programming style was set in 2003, before Matlab had a set of tools for building and maintaining classes. Despite being based on structures, the style emulates object-based programming.  The newer code in **ISETBio**, **ISETLens**, **ISET3d**, and the Computational Photography toolbox in **ISETCam** was written later and uses Matlab classes.  Someone may convert the **ISETCam** structures into Matlab classes - it wouldn't be hard, but it would take time and testing.
+The **ISETCam** programming style was set in 2003, before Matlab had a set of tools for building and maintaining classes. Despite being based on structures, the style emulates object-based programming.  The newer code in **ISETBio**, **ISETLens**, **ISET3d**, and the Computational Photography toolbox in **ISETCam** was written later and uses Matlab classes.  Someone may convert the **ISETCam** structures into Matlab classes - it wouldn't be hard conceptually, but it would take time and testing.
 
