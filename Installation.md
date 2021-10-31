@@ -28,8 +28,8 @@ If you are comfortable with git, and you want to develop extensively, you might 
 
 ## Related toolboxes
 * [ISET3d toolbox](https://github.com/iset/iset3d/wiki).  Used to create 3D scenes.  This toolbox requires that you install [docker](https://github.com/iset/iset3d/wiki/Installation).
-* [ISETlens toolbox](https://github.com/iset/isetlens/wiki).  Think about optics; analyze simple lens, create point spread functions.
-* [ISETL3 toolbox](https://github.com/iset/isetL3/wiki).  An implementation of the L3 methods for learning image processing pipelines. [See patent and licensing information](https://github.com/ISET/isetL3/blob/master/README.md).
-* [ISETbio toolbox](https://github.com/isetbio/isetbio/wiki).  Parallel toolbox designed to model the human eye. Differs in many ways, but shares certain features.
+* [ISETLens toolbox](https://github.com/iset/isetlens/wiki). Simple evaluation of optics including multi-element lenses, point spread functions, black box models.
+* [ISETL3 toolbox](https://github.com/iset/isetL3/wiki).  The L3 methods for learning image processing pipelines. [See patent and licensing information](https://github.com/ISET/isetL3/blob/master/README.md).
+* [ISETbio toolbox](https://github.com/isetbio/isetbio/wiki).  Model the human optics, cone mosaic, ganglion cells. Differs in many ways from ISETCam, but shares certain features.
 * [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki). Used to access validation data stored on our Cloud storage (AWS).
 * [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox/wiki). Needed to run the validation code, which downloads validation data from the Cloud site.
