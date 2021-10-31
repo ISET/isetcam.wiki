@@ -49,7 +49,7 @@ In addition to viewing the image, there are many ways to plot values indicating 
 
 ```
 scene = sceneCreate('macbeth');     % Create a Macbeth color checker scene structure
-ieAddObject(scene);  sceneWindow;   % Visualize the scene in a window
+sceneWindow(scene);                 % Add scene to database and visualize the scene in a window
 rows  = sceneGet(scene,'rows');     % Plot the middle row  
 scenePlot(scene,'hline radiance',[1,round(rows/2)]);   
 ```
