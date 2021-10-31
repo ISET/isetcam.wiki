@@ -32,8 +32,11 @@ scene = sceneCreate('macbeth');    % Create a scene spectral radiance
 scene = sceneSet(scene,'fov',1);   % Give it a small field of view
 oi    = oiCreate('diffraction');   % Create some diffraction limited optics
 oi    = oiCompute(oi,scene);       % Compute the spectral irradiance
-ieAddObject(scene); sceneWindow;   % Add the scene and oi to the data management system
-ieAddObject(oi); oiWindow;         % and visualize
+sceneWindow(scene);                % Add the scene or oi to the data management system
+oiWindow(oi);                      % and visualize
+ieAddObject(scene); sceneWindow;   % Explicitly add and show; ieReplaceObject() 
+ieAddObject(oi); oiWindow;         % is another option.  Just calling sceneWindow or oiWindow
+                                   % shows the currently selected object.
 ```
 In this case the scene is very small (1 deg fov), so the sharp scene spectral radiance (left) is blurred by the lens into an optical image spectral irradiance (right).
 
