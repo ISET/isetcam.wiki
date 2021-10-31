@@ -8,7 +8,7 @@
 * [Metrics](Metrics)
 * [Display](Display)
 * [Camera Design UI](camera-design-window)
-* [Web Image Explorer](web-image-explorer)
+* [Web Image Browser](web-image-browser)
 * [Computational Photography Toolbox](cp-toolbox)
   * [Introduction](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/cp/t_cpCameraIntro.html)
   * [Focus Stacking Tutorial](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/cp/t_cpFocusStacking.html)
