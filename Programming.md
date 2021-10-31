@@ -1,4 +1,4 @@
-* This page summarizes **ISETCam** programming conventions; these are also followed in the related projects (ISETBio, ISETLens, ISET3d,ISETCloud).  Writing scripts that adhere to these conventions makes the code and analyses much easier to understand.
+* This page summarizes **ISETCam** programming conventions; these are also followed in the related projects (ISETBio, ISETLens, ISET3d).  Writing scripts that adhere to these conventions makes the code and analyses much easier to understand.
 * Our work flow treats **ISETCam** as a library (toolbox).  Specific projects rely on **ISETCam** functions.  During the course of these projects we sometimes make changes to **ISETCam** itself.
 ***
 
