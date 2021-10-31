@@ -2,4 +2,4 @@ While ISETCam has always been useful for AI/ML projects, it hasn't always made t
 
 Here is a walkthrough of how to get started quickly in selecting images, designing a camera, and evaluating its success at image recognition:
 
-This video is a walkthrough of the Transfer Learning Tutorial in ISETCam:
+This video is a [walkthrough of the Transfer Learning Tutorial in ISETCam](https://youtu.be/7XwYDt5kJCs).
