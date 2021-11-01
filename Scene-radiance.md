@@ -15,11 +15,11 @@ We store the spectral radiance of each point in the _scene_ structure using unit
 This level of scene representation is useful for many calculations.  For example, a scene whose points are all far away, or a planar scene of a test chart can be well-represented this way. These approximations suffice for many simple but important scenes used in image quality metrics and camera evaluation. Many users never need more than this basic structure.
 
 ### Creating 3D scenes
-A more complete and accurate representation of a 3D scene describes all the rays arriving at the camera aperture. At every point in the aperture we represent the intensity and direction of the incident rays (light field). For simulations that account for the light field, **ISETCam** uses graphics rendering methods [ISET3d toolbox](https://github.com/isetcam/iset3d/wiki). This toolbox traces rays from the scene through a model of the camera optics. The  **ISET3d** calculations account for multi-element optics and diffraction. The rendering accounts for occlusions and depth of field depth (bokeh) effects.
+A more complete and accurate representation of a 3D scene describes all the rays arriving at the camera aperture. At every point in the aperture we represent the intensity, wavelength and direction of the incident rays (light field). For simulations that account for the light field, we use graphics rendering methods [ISET3d toolbox](https://github.com/isetcam/iset3d/wiki). This toolbox traces rays from the scene through a model of the camera optics. The  **ISET3d** calculations account for multi-element optics and diffraction. The rendering accounts for occlusions and depth of field depth (bokeh) effects.
 
-The [ISET3d](https://github.com/isetcam/iset3d/wiki) methods are constantly being expanded.  At present they account for various types of bidirectional reflectance distribution functions, transparency and even retroreflective materials. We recently added fluorescence modeling. The **ISET3d** package also simulates light field cameras with microlens arrays. When using **ISET3d** with a lens model, we return an _optical image_. 
+The [ISET3d](https://github.com/isetcam/iset3d/wiki) methods are constantly being expanded.  At present they account for various types of bidirectional reflectance distribution functions, transparency, fluorescence, and retroreflective materials. The **ISET3d** package also simulates light field cameras with microlens arrays. When using **ISET3d** with a lens model, we return an _optical image_ that can be used by **ISETCam**.
 
-A special case arises when we use **ISET3d** with a pinhole model of the camera and diffraction turned off.  In that case the **iset3d** code returns a _scene_ structure.  
+A special case arises when we use **ISET3d** with a pinhole model of the camera and diffraction turned off.  In that case the **iset3d** code returns an **ISETCam** _scene_ structure.  
 
 ## Basic scene functions
 
@@ -34,10 +34,11 @@ Like other ISETCam structures, the _scene_ has these basic methods
 More information about the scene parameters and programming with scenes can be found in the [scene programming](scene-programming) wiki pages, and in the [scene Scripts and tutorials](Scene-tutorials-and-scripts).
 
 ### sceneFromFile
-In addition to the many test functions implemented in **sceneCreate**, the ISETCam function `sceneFromFile` can read an RGB image and return a scene radiance structure. This enables you to test camera features using almost any image as an input to the simulation. 
+In addition to creating many simple images using **sceneCreate**, the ISETCam function `sceneFromFile` can read an RGB image and return a scene radiance structure. This enables you to test camera features using almost any image as an input to the simulation.
 
-The scene returned from an RGB image is not a physically-precise description of the scene; it is just a useful way to produce a rough approximation. The algorithm implemented in `sceneFromFile` creates the scene spectral radiance that one would measure if (a) the RGB data are displayed on a monitor, and (b) the scene illumination is the monitor white point.  Hence, factors that depend on the true scene spectral radiance or on depth will not be properly represented in the scene. 
-Spatial patterns, light levels, and related effects will be represented.
+There are significant limits because the scene returned from an RGB image is not a physically-precise description of the scene; it is just a useful way to produce an approximation. Scenes created this way have no depth or illuminant information.
+
+The algorithm implemented in `sceneFromFile` creates the scene spectral radiance that one would measure if (a) the RGB data are displayed on a monitor, and (b) the scene illumination is the monitor white point. It is possible to choose a monitor so that the implicit surface reflectance functions are within the first three principal components of natural surface reflectances.  Spatial patterns, light levels, and related effects will be represented.
 
 Here is the `sceneFromFile` code in action.
 
@@ -66,6 +67,7 @@ rgb2 = sceneGet(scene,'rgb'); imshow(rgb2);
 <img src="https://github.com/iset/isetcam/wiki/images/sceneFromFile-CRTDell.png" width=256>
 </p>
 
+We have created a special theoretical display (_reflectance_display.mat_) that is created so that the RGB data are rendered assuming a D65 illuminant and the radiances are all products of that illuminant and weighted sums of the first three principla components of the naturally occurring spectral reflectance functions.
 
 
 
