@@ -38,9 +38,9 @@ In addition to creating many simple images using **sceneCreate**, the ISETCam fu
 
 There are significant limits because the scene returned from an RGB image is not a physically-precise description of the scene; it is just a useful way to produce an approximation. Scenes created this way have no depth or illuminant information.
 
-The algorithm implemented in `sceneFromFile` creates the scene spectral radiance that one would measure if (a) the RGB data are displayed on a monitor, and (b) the scene illumination is the monitor white point. It is possible to choose a monitor so that the implicit surface reflectance functions are within the first three principal components of natural surface reflectances.  Spatial patterns, light levels, and related effects will be represented.
+The algorithm implemented in `sceneFromFile` creates the scene spectral radiance that one would measure if (a) the RGB data are displayed on a monitor, and (b) the scene illumination is the monitor white point. By default we assume a special theoretical display (_reflectance_display.mat_) such that RGB data are rendered assuming a D65 illuminant and the radiances are all products of that illuminant and weighted sums of the first three principla components of the naturally occurring spectral reflectance functions.  The script **s_displaySurfaceReflectance.m** explains how we did this.
 
-Here is the `sceneFromFile` code in action.
+Here is the `sceneFromFile` code in action using other display models.
 
 ```
 d = displayCreate('LCD-Apple');
@@ -67,7 +67,6 @@ rgb2 = sceneGet(scene,'rgb'); imshow(rgb2);
 <img src="https://github.com/iset/isetcam/wiki/images/sceneFromFile-CRTDell.png" width=256>
 </p>
 
-We have created a special theoretical display (_reflectance_display.mat_) that is created so that the RGB data are rendered assuming a D65 illuminant and the radiances are all products of that illuminant and weighted sums of the first three principla components of the naturally occurring spectral reflectance functions.
 
 
 
