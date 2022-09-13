@@ -1,6 +1,6 @@
 
 ### Tutorials and scene basics
-  * [t_sceneIntroduction](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneIntroduction.html) Describing the scene structure [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneIntroduction.pdf)
+  * [t_sceneIntroduction](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneIntroduction.html) Describing the scene structure [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneIntroduction.pdf)
   * [t_sceneSurfaceModels](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneSurfaceModels.html) Use linear models to approximate surface reflectances [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneSurfaceModels.pdf) 
   * [s_sceneDemo](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneDemo.html) Create and modify scene parameters [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneDemo.pdf)
   * [s_sceneExamples](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneExamples.html) Examples of built-in scenes [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneExamples.pdf)
