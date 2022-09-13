@@ -13,7 +13,7 @@
   * [s_sceneFromRGB](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromRGB.html ) Algorithm that converts RGB image to spectral radiance [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromRGB.pdf)
   * [s_sceneFromRGBvsMultispectral](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromRGBvsMultispectral.html) How well does sceneFromRGB perform? [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromRGBvsMultispectral.pdf)
   * [s_sceneFromMultispectral](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromMultispectral.html) Reading multispectral and hyperspectral scenes [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromMultispectral.pdf)
-  * [s_sceneHCCompress](https://stanford.edu/~brian/isetcam/scene/s_sceneHCCompress.html) Compressing hyperspectral data (hypercube) [(pdf)](https://stanford.edu/~brian/isetcam/scene/s_sceneHCCompress.pdf)
+  * [s_sceneHCCompress](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneHCCompress.html) Compressing hyperspectral data (hypercube) [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneHCCompress.pdf)
 
 ### Spatial properties
   * [s_sceneHarmonics](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneHarmonics.html) Creating scenes with spatial frequency (harmonic) patterns  [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneHarmonics.pdf) 
