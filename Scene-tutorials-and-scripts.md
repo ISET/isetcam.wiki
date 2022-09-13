@@ -16,7 +16,7 @@
   * [s_sceneHCCompress](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneHCCompress.html) Compressing hyperspectral data (hypercube) [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneHCCompress.pdf)
 
 ### Spatial properties
-  * [s_sceneHarmonics](https://stanford.edu/wandell/data/isetcam/scene/s_sceneHarmonics.html) Creating scenes with spatial frequency (harmonic) patterns  [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneHarmonics.pdf) 
+  * [s_sceneHarmonics](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneHarmonics.html) Creating scenes with spatial frequency (harmonic) patterns  [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneHarmonics.pdf) 
   * [s_sceneIncreaseSize](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIncreaseSize.html) Increase the number of scene spatial samples [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIncreaseSize.pdf)
   * [s_sceneMonochrome](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneMonochrome.html) Read in a monochrome image [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneMonochrome.pdf)
   * [s_sceneRender](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneRender.html) Rendering a scene [(pdf)](https://stanford.edu/~wandell/data/isetcam/publish/scene/s_sceneRender.pdf)
