@@ -24,14 +24,14 @@
   * [s_sceneSlantedBar](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneSlantedBar.html) Create the spatial resolution slanted bar target ISO 12233 [(pdf)](https://scarlet.stanford.edu/~wandell/data/isetcam/scene/s_sceneSlantedBar.pdf)
   
 ### Color and illumination
-  * [s_sceneIlluminant](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneIlluminant.html) Creating scene illuminant structures [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneIlluminant.pdf)
-  * ( [s_sceneDaylight](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneDaylight.html) Create daylight illuminants - Bug) [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneDaylight.pdf)
-  * [s_sceneChangeIlluminant](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneChangeIlluminant.html) Change the illuminant spectral power distribution of a scene [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneChangeIlluminant.pdf) 
-  * [s_sceneCCT](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneCCT.html) Correlated color temperature of a light (spectral power distribution) [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneCCT.pdf)
-  * [s_sceneReflectanceSamples](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneReflectanceSamples.html) Creating your own reflectance chart [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneReflectanceSamples.pdf) 
-  * [s_sceneIlluminantMixtures](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneIlluminantMixtures.html) Combining multiple illuminants in a single scene [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneIlluminantMixtures.pdf) 
-  * [s_sceneIlluminantSpace](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneIlluminantSpace.html) The spatial-spectral illumination representation [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneIlluminantSpace.pdf)
-  * [s_sceneXYZilluminantTransforms](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneXYZilluminantTransforms.html) Illuminant correction [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneXYZilluminantTransforms.pdf)
+  * [s_sceneIlluminant](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIlluminant.html) Creating scene illuminant structures [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIlluminant.pdf)
+  * ( [s_sceneDaylight](https://scarlet.stanford.edu/~wandell/data/isetcam/scene/s_sceneDaylight.html) Create daylight illuminants - Bug) [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDaylight.pdf)
+  * [s_sceneChangeIlluminant](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneChangeIlluminant.html) Change the illuminant spectral power distribution of a scene [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneChangeIlluminant.pdf) 
+  * [s_sceneCCT](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneCCT.html) Correlated color temperature of a light (spectral power distribution) [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneCCT.pdf)
+  * [s_sceneReflectanceSamples](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneReflectanceSamples.html) Creating your own reflectance chart [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneReflectanceSamples.pdf) 
+  * [s_sceneIlluminantMixtures](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIlluminantMixtures.html) Combining multiple illuminants in a single scene [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIlluminantMixtures.pdf) 
+  * [s_sceneIlluminantSpace](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIlluminantSpace.html) The spatial-spectral illumination representation [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIlluminantSpace.pdf)
+  * [s_sceneXYZilluminantTransforms](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneXYZilluminantTransforms.html) Illuminant correction [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneXYZilluminantTransforms.pdf)
 
 ### Reflectances
   * [s_surfaceMunsell](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_surfaceMunsell.html) Load the Munsell chip data and create images [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_surfaceMunsell.pdf)
