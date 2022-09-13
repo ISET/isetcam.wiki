@@ -24,4 +24,4 @@
 * [License explanation](License)
 
 ***
-* [Deprecated Functions](https://scarlet.stanford.edu/~brian/isetcam/manuals/index.html)
+* [Deprecated Functions page](https://scarlet.stanford.edu/~brian/isetcam/manuals/index.html)
