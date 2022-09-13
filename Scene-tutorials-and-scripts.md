@@ -2,18 +2,18 @@
 ### Tutorials and scene basics
   * [t_sceneIntroduction](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneIntroduction.html) Describing the scene structure [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneIntroduction.pdf)
   * [t_sceneSurfaceModels](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneSurfaceModels.html) Use linear models to approximate surface reflectances [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneSurfaceModels.pdf) 
-  * [s_sceneDemo](https://scarlet.stanford.edu/~wandell/data/isetcam/scene/s_sceneDemo.html) Create and modify scene parameters [(pdf)](https://scarlet.stanford.edu/~wandell/data/isetcam/scene/s_sceneDemo.pdf)
-  * [s_sceneExamples](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneExamples.html) Examples of built-in scenes [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneExamples.pdf)
-  * [s_sceneDataExtractionAndPlotting](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneDataExtractionAndPlotting.html) The scene Window [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneDataExtractionAndPlotting.pdf)
-  * [s_sceneRoi](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneRoi.html) Extracting region of interest (ROI) scene data [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneRoi.pdf)
+  * [s_sceneDemo](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDemo.html) Create and modify scene parameters [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDemo.pdf)
+  * [s_sceneExamples](https://stanford.edu/~brian/isetcam/publish/scene/s_sceneExamples.html) Examples of built-in scenes [(pdf)](https://stanford.edu/~brian/isetcam/publish/scene/s_sceneExamples.pdf)
+  * [s_sceneDataExtractionAndPlotting](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDataExtractionAndPlotting.html) The scene Window [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDataExtractionAndPlotting.pdf)
+  * [s_sceneRoi](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneRoi.html) Extracting region of interest (ROI) scene data [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneRoi.pdf)
 
 ### RGB, multiband and hyperspectral
-  * [t_sceneRGB2Radiance](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneRGB2Radiance.html) Convert RGB image to scene spectral radiance [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/t_sceneRGB2Radiance.pdf) 
-  * [s_sceneWavelength](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneWavelength.html) Adjust the scene wavelength representation [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneWavelength.pdf)
-  * [s_sceneFromRGB](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneFromRGB.html ) Algorithm that converts RGB image to spectral radiance [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneFromRGB.pdf)
-  * [s_sceneFromRGBvsMultispectral](https://scarlet.stanford.edu/~brian/isetcam/publish//scene/s_sceneFromRGBvsMultispectral.html) How well does sceneFromRGB perform? [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish//scene/s_sceneFromRGBvsMultispectral.pdf)
-  * [s_sceneFromMultispectral](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneFromMultispectral.html) Reading multispectral and hyperspectral scenes [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneFromMultispectral.pdf)
-  * [s_sceneHCCompress](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneHCCompress.html) Compressing hyperspectral data (hypercube) [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneHCCompress.pdf)
+  * [t_sceneRGB2Radiance](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneRGB2Radiance.html) Convert RGB image to scene spectral radiance [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneRGB2Radiance.pdf) 
+  * [s_sceneWavelength](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneWavelength.html) Adjust the scene wavelength representation [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneWavelength.pdf)
+  * [s_sceneFromRGB](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromRGB.html ) Algorithm that converts RGB image to spectral radiance [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromRGB.pdf)
+  * [s_sceneFromRGBvsMultispectral](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromRGBvsMultispectral.html) How well does sceneFromRGB perform? [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromRGBvsMultispectral.pdf)
+  * [s_sceneFromMultispectral](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromMultispectral.html) Reading multispectral and hyperspectral scenes [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromMultispectral.pdf)
+  * [s_sceneHCCompress](https://stanford.edu/~brian/isetcam/scene/s_sceneHCCompress.html) Compressing hyperspectral data (hypercube) [(pdf)](https://stanford.edu/~brian/isetcam/scene/s_sceneHCCompress.pdf)
 
 ### Spatial properties
   * [s_sceneHarmonics](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneHarmonics.html) Creating scenes with spatial frequency (harmonic) patterns  [(pdf)](https://scarlet.stanford.edu/~brian/isetcam/publish/scene/s_sceneHarmonics.pdf) 
