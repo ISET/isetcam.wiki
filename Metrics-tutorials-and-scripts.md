@@ -11,5 +11,5 @@
   * [s_metricsMacbethDeltaE](https://stanford.edu/~wandell/data/isetcam/metrics/s_metricsMacbethDeltaE.html) Demonstrate ISET analyses for evaluating CIELAB color error
 
 ### Noise metrics
-  * [s_metricsSNRPixelSizeLuxsec](https://scarlet.stanford.edu/~brian/isetcam/publish/metrics/s_metricsSNRPixelSizeLuxsec.html)  Pixel properties influence signal-to-noise ratio (SNR)
-  * [s_metricsVSNR ](https://scarlet.stanford.edu/~brian/isetcam/publish/metrics/s_metricsVSNR.html)  Visible SNR metric calculation
+  * [s_metricsSNRPixelSizeLuxsec](https://stanford.edu/~wandell/data/isetcam/metrics/s_metricsSNRPixelSizeLuxsec.html)  Pixel properties influence signal-to-noise ratio (SNR)
+  * [s_metricsVSNR ](https://stanford.edu/~wandell/data/isetcam/metrics/s_metricsVSNR.html)  Visible SNR metric calculation
