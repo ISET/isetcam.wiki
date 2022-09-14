@@ -5,8 +5,6 @@ This is a gateway page to help you find tutorials and scripts on different topic
 
 In the pages below, tutorials a name that in this format: **t_description**  Scripts have this format: **s_description**.
 
-**Temporarily not linked.  Working on it**
-
 ### Tutorials and scripts
 
 * [Scene](Scene-tutorials-and-scripts) - Introduction, spatial resolution, color and illumination, depth
