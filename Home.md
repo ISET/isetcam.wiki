@@ -1,4 +1,5 @@
-The Image Systems Engineering Toolbox for Cameras (**ISETCam**) is a Matlab toolbox that was originally developed by **ImageVal Consulting**, as part of the ISET family of toolboxes.  The commercial software (ISET) was used by our colleagues in industry as they designed and evaluated imaging systems. ISET is implemented as an integrated suite of Matlab scripts, functions, and data structures that:
+The Image Systems Engineering Toolbox for Cameras (**ISETCam**) is a Matlab toolbox used to design and evaluate imaging systems. ISETCam is implemented as an integrated suite of Matlab scripts, functions, and data structures that focus on modeling scene spectral radiance, optics, and image sensors.  The software is designed to:
+
 * Represent quantitative radiometric properties of scenes and illuminants 
 * Model image formation through optical elements such as microlens arrays and camera lenses
 * Characterize the sensitivity and noise of sensors, including spatial and spectral sampling of color filter arrays (CFAs)
