@@ -14,7 +14,7 @@
   * [Introduction](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/cp/t_cpCameraIntro.html)
   * [Focus Stacking Tutorial](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/cp/t_cpFocusStacking.html)
   * [HDR versus Burst Comparison](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/cp/t_cpHDRvBurst.html)
-
+  * [Zemax interopratbility](Zemax-and-ISETCam)
 ***
 * [Tutorials](Tutorials-and-scripts)
 * [ISETCam Videos](ISETCam-Videos)
