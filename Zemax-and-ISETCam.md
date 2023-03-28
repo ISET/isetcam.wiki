@@ -1,3 +1,7 @@
+Prepared by Xin-Yi Pan
+***
+
+
 How we convert lenses from Zemax (Optic Studio) into ISETCam/ISET3d format.
 
 ISETCam:  Making the geometric distortion and PSF functions 
