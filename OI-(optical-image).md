@@ -85,7 +85,9 @@ Many systems' evaluations use a simple approximation of the scene and optics. Th
 
 Within the shift-invariant optics calculations, there is an important special case: the perfect lens. These are usually called diffraction-limited optics [e.g., see this tutorial](https://scarlet.stanford.edu/~brian/isetcam/publish/oi/t_opticsAiryDisk.html).  The wavelength-dependent point spread function (PSF) of a diffraction-limited lens can be calculated using a formula. There is one critical number for defining the diffraction-limited lens -- its f-number. As you can see from the code and image above, this is the default optical image when you use oiCreate() with no additional parameters.
 
-The general shift-invariant lens is specified by creating a different PSF for each wavelength, but the PSF itself is the same at different field positions (often called field heights).  People who use adaptive optics to measure the wavefront aberrations (on-axis) of the human eye can convert their wavefront measurements (see 'wvf2oi') into the corresponding PSFs.  In general, for this application, we suggest using ISETBio rather than ISETCam, but many of the same functions are available here.
+The general shift-invariant lens is specified by creating a different PSF for each wavelength, but the PSF itself is the same at different field positions (often called field heights).  People who use adaptive optics to measure the wavefront aberrations (on-axis) of the human eye can convert their wavefront measurements (see 'wvf2oi') into the corresponding PSFs.
+
+There are now a large number of scripts that integrate the wavefront representations (wvf<functions>) with the optical image functions. In the dev branch, these include scripts that test and convert between the two formats: s_wvfOI and v_opticsWVF and s_wvfDiffraction.
 
 ### Shift-variant optics
 
