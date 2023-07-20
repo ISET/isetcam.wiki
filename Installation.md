@@ -27,9 +27,11 @@ Downloading a zipped copy of the distribution (see Download ZIP button on gitHub
 If you are comfortable with git, and you want to develop extensively, you might fork the repository.  You can still pull from our repository to stay in sync with our developing code, and when you have suggestions about changes you can submit pull requests.
 
 ## Related toolboxes
-* [ISET3d toolbox](https://github.com/iset/iset3d/wiki).  Used to create 3D scenes.  This toolbox requires that you install [docker](https://github.com/iset/iset3d/wiki/Installation).
-* [ISETLens toolbox](https://github.com/iset/isetlens/wiki). Simple evaluation of optics including multi-element lenses, point spread functions, black box models.
-* [ISETL3 toolbox](https://github.com/iset/isetL3/wiki).  The L3 methods for learning image processing pipelines. [See patent and licensing information](https://github.com/ISET/isetL3/blob/master/README.md).
-* [ISETbio toolbox](https://github.com/isetbio/isetbio/wiki).  Model the human optics, cone mosaic, ganglion cells. Differs in many ways from ISETCam, but shares certain features.
-* [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki). Used to access validation data stored on our Cloud storage (AWS).
-* [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox/wiki). Needed to run the validation code, which downloads validation data from the Cloud site.
+* [ISET3d toolbox](https://github.com/iset/iset3d/wiki).  Used to create and manipulate 3D spectral scenes.  This toolbox requires that you install [docker](https://github.com/iset/iset3d/wiki/Installation).
+* [ISETLens toolbox](https://github.com/iset/isetlens/wiki). Evaluation of optics including multi-element lenses, point spread functions, black box models - much of this is in ISETCam, but ISETLens does more.
+* [ISETBio toolbox](https://github.com/isetbio/isetbio/wiki).  Model the human optics, cone mosaic, ganglion cells. Differs in many ways from ISETCam, but shares certain features.
+
+For those interested in the quantitative validation of the software, we have two related toolboxes
+
+* [ISETValidate](https://github.com/iset/isetvalidate). This includes many scripts and utilities that are system and unit tests of the code; we make sure code changes have not introduced unexpected side effects.
+* [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox/wiki). Used to run the validation code.
