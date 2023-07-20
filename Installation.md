@@ -29,7 +29,7 @@ If you are comfortable with git, and you want to develop extensively, you might 
 ## Related toolboxes
 * [ISET3d toolbox](https://github.com/iset/iset3d/wiki).  Used to create and manipulate 3D spectral scenes.  This toolbox requires that you install [docker](https://github.com/iset/iset3d/wiki/Installation).
 * [ISETLens toolbox](https://github.com/iset/isetlens/wiki). Evaluation of optics including multi-element lenses, point spread functions, black box models - much of this is in ISETCam, but ISETLens does more.
-* [ISETBio toolbox](https://github.com/isetbio/isetbio/wiki).  Model the human optics, cone mosaic, ganglion cells. Differs in many ways from ISETCam, but shares certain features.
+* [ISETBio toolbox](https://github.com/isetbio/isetbio/wiki).  Model the human optics, cone mosaic, ganglion cells. As of July 2023, we are fully integrating ISETBio with ISETCam, so that scene, optical image, color and many other calculations use ISETCam and uniquely human biology features (the cone mosaic, RGCs models, human lens, inert pigments) are in the ISETBio repository.
 
 For those interested in the quantitative validation of the software, we have two related toolboxes
 
