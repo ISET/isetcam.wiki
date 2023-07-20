@@ -20,8 +20,11 @@ By creating this open ISETCam repository, which includes the code that pertains 
 
 Joyce Farrell and Brian Wandell
 
-## Download
-As of September 2020 and the Matlab 2020a release, we are dividing the ISETCam downloads into distinct branches.  The reason for this is largely because recent Mathworks developments required that we re-write the different windows with their 'appdesigner' framework, replacing the deprecated 'guide' framework.  Mathworks has urged us to shift away from 'guide' and we are doing so.  However, the 'appdesigner' windows are not supported in 3-year old Matlab versions.
+## Download notes
+
+* In July 2023, we started to put scripts for quantitative validation of ISETCam into a separate repository (isetvalidate).  There are many such validations, and we consider them very important. Updates to the validations, however, should not interfere with the core ISETCam library itself.  Also, moving the validation into a separate repository allows us to develop additional validation tools that can apply to related repositories (e.g., ISETBio, ISET3D, ISETLens ...).  There will be a short time where the world is a bit shaky, but by September we expect that anyone wanting the validation scripts for ISETCam (or ISETBio) will need to download ISETValidate.
+
+* As of September 2020 and the Matlab 2020a release, we are dividing the ISETCam downloads into distinct branches.  The reason for this is largely because recent Mathworks developments required that we re-write the different windows with their 'appdesigner' framework, replacing the deprecated 'guide' framework.  Mathworks has urged us to shift away from 'guide' and we are doing so.  However, the 'appdesigner' windows are not supported in 3-year old Matlab versions.
 
 * The **'master'** branch is the current stable release that is tested using v_ISET, ieRunValidateAll, and ieRunScriptsAll.  The GUI in this branch was updated to appdesigner in September, 2020.
 * The **'dev'** branch, and various offshoots of that, is where we do our development.
