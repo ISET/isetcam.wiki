@@ -22,6 +22,3 @@
 * [Publications](Related-published-work)
 * [Scenes databases](Spectral-scene-database)
 * [License explanation](License)
-
-***
-* [Deprecated Functions page](https://scarlet.stanford.edu/~brian/isetcam/manuals/index.html)
