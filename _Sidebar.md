@@ -18,7 +18,7 @@
 * [Tutorials](Tutorials-and-scripts)
 * [ISETCam Videos](ISETCam-Videos)
 * [Related software](Related-software)
-* [Zemax interopratbility](Zemax-and-ISETCam)
+* [Zemax interoperratbility](Zemax-and-ISETCam)
 * [Publications](Related-published-work)
 * [Scenes databases](Spectral-scene-database)
 * [License explanation](License)
