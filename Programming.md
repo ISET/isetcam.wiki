@@ -15,15 +15,14 @@
 These are some principles for variable and function names.
 
 * **Function names:** nounVerb, say ```sceneCreate```.  That way scene\<TAB\> produces all the functions that are relevant to the scene object.  The other way, createScene, would mean we find all the create functions.  Less desirable.
-* **Name space:**  most utilities are prepended by ie<>, which has its roots in image evaluation (imageval). There are some functions that prepend 'vc'; which arises from an even earlier time when the project was called 'virtual camera'.
+* **Name space:**  most utilities are prepended by ie<>, which has its roots in image evaluation (imageval). (There are some functions that prepend 'vc'; which arises from an even earlier time when the project was called 'virtual camera'.)
 * **Documentation:** we are evolving towards the [function documentation standards in ISETbio](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting). At present ```doc functionName``` generates useful help.
-* **Validation:** we aim for a validation function to test each basic feature.  We execute ```ieRunValidateAll``` before a git push.  We are aiming to automate continuous integration.
 
 ## Data management
-We often create multiple versions of a structure, say two types of sensors, so that we can compare them. We maintain a very simple database in the global environment where you can store these objects.  You can add, get, or replace an object in the data base using the ```ieAddObject(), ieGetObject(), ieReplaceObject()``` functions.
+We often create multiple versions of a structure, say two types of sensors, so that we can compare them. We maintain a very simple database in the global environment where we store these objects.  You can add, get, or replace an object in the data base using the ```ieAddObject(), ieGetObject(), ieReplaceObject()``` functions.
 
 ## Visualization
-There is a graphical user interface for visualizing the key structures.  We find these GUIs to be particularly helpful for debugging.  A quick look at a structure in the GUI can reveal many important details.
+There is a graphical user interface for visualizing the key structures.  We find these GUIs to be particularly helpful for debugging.  A quick look at a structure and the parameters as shown in the GUI can reveal many important details.
 
 This simple example illustrates how the code feels
 ```
