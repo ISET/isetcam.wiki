@@ -3,8 +3,9 @@
 
 ***
 
-Download from [the ISETCam github repository](https://github.com/imageval/isetcam). 
-Add the isetcam folder and sub-folders to your Matlab path.
+* Download the [ISETCam github repository](https://github.com/imageval/isetcam). 
+* Add the isetcam folder and sub-folders to your Matlab path.
+
 ISETCam uses methods from the following Matlab toolboxes
 
 * [Image Processing Toolbox](http://www.mathworks.com/products/image/)
