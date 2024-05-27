@@ -27,11 +27,11 @@ Downloading a zipped copy of the distribution (see Download ZIP button on gitHub
 If you are comfortable with git, and you want to develop extensively, you might fork the repository.  You can still pull from our repository to stay in sync with our developing code, and when you have suggestions about changes you can submit pull requests.
 
 ## Related toolboxes
-* [ISET3d toolbox](https://github.com/iset/iset3d/wiki).  Used to create and manipulate 3D spectral scenes.  This toolbox requires that you install [docker](https://github.com/iset/iset3d/wiki/Installation).
+* [ISET3d toolbox](https://github.com/iset/iset3d/wiki).  Used to create and manipulate 3D spectral scenes.  This toolbox requires that you install [docker](https://github.com/iset/iset3d/wiki/Installation).  In April 2024, we implemented a new version of ISET3d (ISET3d-tiny) that ultimately will replace the older toolbox, which has become unwieldy (IMHO).
 * [ISETLens toolbox](https://github.com/iset/isetlens/wiki). Evaluation of optics including multi-element lenses, point spread functions, black box models - much of this is in ISETCam, but ISETLens does more.
-* [ISETBio toolbox](https://github.com/isetbio/isetbio/wiki).  Model the human optics, cone mosaic, ganglion cells. As of July 2023, we are fully integrating ISETBio with ISETCam, so that scene, optical image, color and many other calculations use ISETCam and uniquely human biology features (the cone mosaic, RGCs models, human lens, inert pigments) are in the ISETBio repository.
+* [ISETBio toolbox](https://github.com/isetbio/isetbio/wiki).  Model the human optics, cone mosaic, ganglion cells. The scene, optical image, color and many other calculations use ISETCam; uniquely human biology features (the cone mosaic, RGCs models, human lens, inert pigments) are in the ISETBio repository.
 
 For those interested in the quantitative validation of the software, we have two related toolboxes
 
-* [ISETValidate](https://github.com/iset/isetvalidate). This includes many scripts and utilities that are system and unit tests of the code; we make sure code changes have not introduced unexpected side effects.
+* [ISETValidate](https://github.com/iset/isetvalidate). This toolbox includes many scripts and utilities that perform system and unit tests of the ISETCam and ISETBio; we use ISETValidate to make sure code changes have not introduced unwanted side effects.
 * [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox/wiki). Used to run the validation code.
