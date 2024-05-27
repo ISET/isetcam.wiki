@@ -20,11 +20,11 @@ oiWindow(oi);
 
 Typing 'oi<TAB>' into the Matlab command prompt will bring up a large number of functions. You can find a large number of scripts and tutorials that compute, plot and derive metrics from the optical image by looking for Matlab scripts with 's_oi*' or 't_oi*'.
 
-While the scene spectral radiance is described in units of photons/sec/sr/nm/m^2, the optical image spectral irradiance is defined in terms of photons/sec/nm/m^2.  
+The scene spectral **radiance** is described in units of photons/sec/sr/nm/m^2. The optical image spectral **irradiance** is defined in terms of photons/sec/nm/m^2.  
 
 ## Optical Image (oi) data are spectral
 
-The image shown in an oiWindow is, of course, an RGB image.  But the oi data represented in the software is spectral.  For example, when we invoke oiPlot to show the data on the 63rd row of an optical image, the following images appear on the screen:
+The image shown in an oiWindow is, of course, an RGB image.  But the oi data represented in the software are spectral.  For example, when we invoke oiPlot to show the data on the 63rd row of an optical image, the following images appear on the screen:
 
 ```
 thisRow = 63; oiPlot(oi,'irradiance hline',[1 thisRow]);
@@ -36,11 +36,13 @@ thisRow = 63; oiPlot(oi,'irradiance hline',[1 thisRow]);
 
 The white line in the oiWindow shows which line is plotted.  The mesh in the plot window shows the spectral irradiance (quanta/sec/nm/m2) as a function of position on the sensor surface (microns).  This line is plotted through the gray-series in the chart, and for this line the spectral irradiance curves in each of the gray patches are mostly just scaled copies of one another.
 
-The rendered RGB image is computed from the spectral irradiance by using a standard calculation:  
-* The spectral irradiance are converted to CIE XYZ values.  
-* The RGB values are computed from the XYZ by assuming the user is viewing a standard sRGB display.  
+## Optical Image (oi) rendering
 
-To learn more about such displays see the [ISETCam displays](Display) section or read about [sRGB on Wikipedia](https://en.wikipedia.org/wiki/SRGB).
+The rendered RGB image is computed from the spectral irradiance by using a standard calculation:  
+* The spectral irradiance are converted to CIE XYZ values (see ieXYZFromPhotons).  
+* The display values in the window are computed from the XYZ by assuming the user is viewing a standard sRGB display (xyz2srgb).  
+
+To learn more about how we represent displays see the [ISETCam displays](Display) section. Read about the [sRGB standard on Wikipedia](https://en.wikipedia.org/wiki/SRGB).
 
 ## Optics
 The relationship between the radiance and irradiance images is defined by the properties of the optics.  The optics structure is represented as a slot within the optical image structure.  
@@ -83,11 +85,13 @@ The optics are an essential part of the image systems simulation. We provide a q
 
 Many systems' evaluations use a simple approximation of the scene and optics. The scene is treated as a two-dimensional plane, and for each wavelength the optics is modeled as a shift-invariant linear system. In this way the calculation from the scene radiance to the optical image is no more than a set of convolutions, one for each wavelength. The convolution kernel, called the point spread function, varies with wavelength but (in this case) not with position in the visual field.
 
-Within the shift-invariant optics calculations, there is an important special case: the perfect lens. These are usually called diffraction-limited optics. [See this Airy Disk tutorial](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_opticsAiryDisk.html).  The wavelength-dependent point spread function (PSF) of a diffraction-limited lens can be calculated using a formula. There is one critical number for defining the diffraction-limited lens -- its f-number. As you can see from the code and image above, this is the default optical image when you use oiCreate() with no additional parameters.
+There is an important special case of shift-invariant optics calculations: the perfect lens. These are usually called diffraction-limited optics. [See this Airy Disk tutorial](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_opticsAiryDisk.html).  The wavelength-dependent point spread function (PSF) of a diffraction-limited lens can be calculated using a formula. There is only one critical number for defining the diffraction-limited lens -- its f-number. As you can see from the code and image above, this is the default optical image when you use oiCreate() with no additional parameters.
 
-The general shift-invariant lens is specified by creating a different PSF for each wavelength, but the PSF itself is the same at different field positions (often called field heights).  People who use adaptive optics to measure the wavefront aberrations (on-axis) of the human eye can convert their wavefront measurements (see 'wvf2oi') into the corresponding PSFs.
+The general shift-invariant lens is specified by creating a wavelength-dependent PSF; the PSF remains the same at different field positions (often called field heights). Even systems that are not shift-invariant, are typically shift-invariant over some region of the visual field (a planoptic region).
 
-There are now a large number of scripts that integrate the wavefront representations (wvf<functions>) with the optical image functions. In the dev branch, these include scripts that test and convert between the two formats: s_wvfOI and v_opticsWVF and s_wvfDiffraction.
+Deviations from ideal are typically described by the system's wavefront aberrations. ISETCam describes general shift-invariant optics in terms of these wavefront aberrations. There are a large number of scripts that integrate the wavefront representations (wvf<functions>) with the optical image functions. These functions are at the heart of the optical image code for all shift-invariant calculations.  The wavefront aberrations are described using the international standard Zernike polynomial representations.  This includes aberrations such as defocus, coma, and different types of astigmatism.
+
+For spectral irradiance calculations, the wavefront aberrations are converted into a point spread function, which is then convolved with the spectral radiance.  There are many tutorials and examples of these calculations in the ISETCam toolbox.  Wavefront aberrations are also convenient when modeling the human eye because many investigators use adaptive optics to measure these aberrations (see the [ISETBio toolbox](https://github.com/isetbio/isetbio/wiki)).
 
 ### Shift-variant optics
 
