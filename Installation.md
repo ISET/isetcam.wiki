@@ -3,6 +3,8 @@
 
 ***
 
+To install
+
 * Download the [ISETCam github repository](https://github.com/imageval/isetcam). 
 * Add the isetcam folder and sub-folders to your Matlab path.
 
