@@ -34,4 +34,4 @@ If you are comfortable with git, and you want to develop extensively, you might 
 For those interested in the quantitative validation of the software, we have two related toolboxes
 
 * [ISETValidate](https://github.com/iset/isetvalidate). This toolbox includes many scripts and utilities that perform system and unit tests of the ISETCam and ISETBio; we use ISETValidate to make sure code changes have not introduced unwanted side effects.
-* [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox/wiki). Used to run the validation code.
+* [Unit Test Toolbox](https://github.com/isetbio/UnitTestToolbox/wiki). Utilities we rely on to run the validation code and report out the test results.
