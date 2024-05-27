@@ -14,7 +14,7 @@
 
 These are some principles for variable and function names.
 
-* **Function names:** nounVerb, say ```sceneCreate```.  That way scene<TAB> produces all the functions that are relevant to the scene object.  The other way, createScene, would mean we find all the create functions.  Less desirable.
+* **Function names:** nounVerb, say ```sceneCreate```.  That way scene\<TAB\> produces all the functions that are relevant to the scene object.  The other way, createScene, would mean we find all the create functions.  Less desirable.
 * **Name space:**  most utilities are prepended by ie<>, which has its roots in image evaluation (imageval). There are some functions that prepend 'vc'; which arises from an even earlier time when the project was called 'virtual camera'.
 * **Documentation:** we are evolving towards the [function documentation standards in ISETbio](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting). At present ```doc functionName``` generates useful help.
 * **Validation:** we aim for a validation function to test each basic feature.  We execute ```ieRunValidateAll``` before a git push.  We are aiming to automate continuous integration.
