@@ -10,10 +10,9 @@
 * **plot** to visualize parameters (e.g., sensorPlot)
 * **window** functions to bring up a graphical user interface (e.g. sensorWindow)
 
-## Function browser
-This [link browses through the ISETCam functions](https://scarlet.stanford.edu/~brian/isetcam/manuals/index.html).  This is a dated overview.  We cannot always keep these pages up-to-date and the authoritative documentation is the open-source code itself.
-
 ## Names and documentation
+
+These are some principles for variable and function names.
 
 * **Function names:** nounVerb, say ```sceneCreate```.  That way scene<TAB> produces all the functions that are relevant to the scene object.  The other way, createScene, would mean we find all the create functions.  Less desirable.
 * **Name space:**  most utilities are prepended by ie<>, which has its roots in image evaluation (imageval). There are some functions that prepend 'vc'; which arises from an even earlier time when the project was called 'virtual camera'.
