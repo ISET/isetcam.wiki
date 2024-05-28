@@ -8,6 +8,8 @@
 * Download the [ISETCam github repository](https://github.com/imageval/isetcam). 
 * Add the isetcam folder and sub-folders to your Matlab path.
 
+
+
 Some ISETCam functions use methods from the following Matlab toolboxes
 
 * [Image Processing Toolbox](http://www.mathworks.com/products/image/)
@@ -16,6 +18,8 @@ Some ISETCam functions use methods from the following Matlab toolboxes
 * [Deep Learning Toolbox](https://www.mathworks.com/products/deep-learning.html)
 
 The image processing toolbox and signal processing toolbox are both used often; the statistics toolbox less often.
+
+You can check that the installation succeeded by trying, for example, [t_oiIntroduction](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/oi/t_oiIntroduction.html).
 
 ## GitHub repository
 
