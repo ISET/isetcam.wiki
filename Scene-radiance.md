@@ -14,7 +14,7 @@ In general the _scene_ structure includes a depth map - the distance from the ob
 
 We also store the spectral radiance distribution of the light source. The light can be represented either as a uniform light by a single spectral vector, or as a space-varying representation of the illuminant spectral radiance distribution. 
 
-The scene representation is useful for many calculations.  For example, many simple but important scenes are used in image quality metrics and camera evaluation. The [**sceneCreate**] function can be called to create a large variety of scenes.
+The scene representation is useful for many calculations.  For example, many simple but important scenes are used in image quality metrics and camera evaluation. The [**sceneCreate**](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/scene/sceneCreate.m) function can be called to create a large variety of scenes.
 
 ### Creating 3D scenes
 A more complete and accurate representation of a 3D scene describes all the rays arriving at the camera aperture. At every point in the aperture we represent the intensity, wavelength and direction of the incident rays (light field). For simulations that account for the light field, we use graphics rendering methods [ISET3d toolbox](https://github.com/isetcam/iset3d/wiki). This toolbox traces rays from the scene through a model of the camera optics. The  **ISET3d** calculations account for multi-element optics and diffraction. The rendering accounts for occlusions and depth of field depth (bokeh) effects.
