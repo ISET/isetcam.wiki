@@ -1,9 +1,11 @@
-* This page summarizes **ISETCam** programming conventions; these are also followed in the related projects (ISETBio, ISETLens, ISET3d).  Writing scripts that adhere to these conventions makes the code and analyses much easier to understand.
-* Our work flow treats **ISETCam** as a library (toolbox).  Specific projects rely on **ISETCam** functions.  During the course of these projects we sometimes make changes to **ISETCam** itself.
+* **ISETCam** serves as the main toolbox that others use. 
+* This page summarizes **ISETCam** programming conventions that are generally followed here and inin related toolboxes (ISETBio, ISETLens, ISET3d).  
+
 ***
 
 ## Data and function organization
-**ISETCam** is designed around a few Matlab structures that represent important data within the image acquisition pipeline: the _scene, optical image, sensor, image processor and display_. The **ISETCam** programming style uses
+**ISETCam** is implemented using key Matlab structures that represent critical image systems components: the _scene, optical image, sensor, image processor and display_. The **ISETCam** programming style uses
+
 * **create** to initiate the main structures (e.g., sensorCreate)
 * **set/get** to read and edit structure properties (e.g., sensorGet)
 * **compute** to combine the structure with other parts of the pipeline (e.g. sensorCompute)
@@ -12,17 +14,19 @@
 
 ## Names and documentation
 
-These are some principles for variable and function names.
+We use these principles for variable and function names.
 
 * **Function names:** nounVerb, say ```sceneCreate```.  That way scene\<TAB\> produces all the functions that are relevant to the scene object.  The other way, createScene, would mean we find all the create functions.  Less desirable.
-* **Name space:**  most utilities are prepended by ie<>, which has its roots in image evaluation (imageval). (There are some functions that prepend 'vc'; which arises from an even earlier time when the project was called 'virtual camera'.)
-* **Documentation:** we are evolving towards the [function documentation standards in ISETbio](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting). At present ```doc functionName``` generates useful help.
+* **Name space:**  most utilities are prepended by ie\<function\>, which has its roots in image evaluation (imageval). A few functions prepend 'vc'; which arises from an even earlier time when the project was called 'virtual camera'.
+* **Documentation:** we are working towards the [function documentation standards in ISETbio](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting). 
+* Invoking ```doc functionName``` generates useful help
+* Many functions have examples inserted as block comments near the top of the file.  If you have **ISETValidate** toolbox and the **ExamplesTestToolbox**, you can print and run these examples using _ieExamplePrint(theFunction)_ or _ieExamplesOne(theFunction)_
 
 ## Data management
 We often create multiple versions of a structure, say two types of sensors, so that we can compare them. We maintain a very simple database in the global environment where we store these objects.  You can add, get, or replace an object in the data base using the ```ieAddObject(), ieGetObject(), ieReplaceObject()``` functions.
 
 ## Visualization
-There is a graphical user interface for visualizing the key structures.  We find these GUIs to be particularly helpful for debugging.  A quick look at a structure and the parameters as shown in the GUI can reveal many important details.
+There is a graphical user interface (GUI) for visualizing many of the key structures.  We find these GUIs to be particularly helpful for debugging.  A quick look at a structure and the parameters as shown in the GUI can reveal many important details.
 
 This simple example illustrates how the code feels
 ```
@@ -57,10 +61,9 @@ scenePlot(scene,'hline radiance',[1,round(rows/2)]);
 </p>
 One axis in the mesh (right) shows the spatial position (mm) and the second axis shows the wavelength (nm).  The height of the mesh shows the radiance (q/s/sr/nm/m^2).
 
-### Scripts, Tutorials, and Validation functions
+### Scripts and Tutorials
 * Tutorials (t_<mainName>) teach about the code (```ieRunTutorialsAll```)
 * Scripts (s_<mainName>) illustrate basic operations (```ieRunScriptsAll```)
-* Validations (v_<mainName>) perform unit and regression tests (```ieRunValidationAll```)
 
 ## Historical note - Matlab classes
 The **ISETCam** programming style was set in 2003, before Matlab had a set of tools for building and maintaining classes. Despite being based on structures, the style emulates object-based programming.  The newer code in **ISETBio**, **ISETLens**, **ISET3d**, and the Computational Photography toolbox in **ISETCam** was written later and uses Matlab classes.  Someone may convert the **ISETCam** structures into Matlab classes - it wouldn't be hard conceptually, but it would take time and testing.
