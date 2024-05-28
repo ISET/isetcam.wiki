@@ -19,7 +19,7 @@ Some ISETCam functions use methods from the following Matlab toolboxes
 
 The image processing toolbox and signal processing toolbox are both used often; the statistics toolbox less often.
 
-You can check that the installation succeeded by trying, for example, [t_oiIntroduction](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_oiIntroduction.html).
+You can check that the installation succeeded by trying, for example, [t_oiIntroduction.mlx](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_oiIntroduction.html).
 
 ## GitHub repository
 
