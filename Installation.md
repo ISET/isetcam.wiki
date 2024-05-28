@@ -17,7 +17,9 @@ Some ISETCam functions use methods from the following Matlab toolboxes
 
 The image processing and signal processing toolboxes are used often; the statistics and deep learning toolboxes less often.
 
-Check that the installation succeeded by running, for example, [t_sceneIntroduction]() [t_oiIntroduction.mlx](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/oi/t_oiIntroduction.html).
+Check that the installation succeeded by running, for example, 
+* [t_sceneIntroduction](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneIntroduction.html), or
+* [t_oiIntroduction.mlx](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/oi/t_oiIntroduction.html).
 
 ## GitHub repository
 
