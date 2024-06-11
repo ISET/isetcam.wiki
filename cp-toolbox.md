@@ -1,4 +1,4 @@
-** This will move to a separate ISET repository, probably isetcomputationalphotography (or something shorter), this summer**
+**This will move to a separate ISET repository, probably isetcomputationalphotography (or something shorter), this summer**
 
 # Computational Photography toolbox for ISETCam
 
