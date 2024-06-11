@@ -1,5 +1,11 @@
 This page will be an introduction to some of the other ISET repositories on the ISETCam side.  Maybe we will add in some ISETBio material, too.
 
+ISET3d
+
+ISETFluorescence
+
+ISET Mumble
+
 * [Camera Design UI](camera-design-window)
 
 * [Web Image Browser](web-image-browser)
