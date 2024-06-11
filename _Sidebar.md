@@ -7,9 +7,9 @@
 * [Image processing](image-processing)
 * [Metrics](Metrics)
 * [Display](Display)
-***
 * [Tutorials](Tutorials-and-scripts)
 * [ISETCam Videos](ISETCam-Videos)
+***
 * [Related software](Related-software)
 * [Zemax interoperratbility](Zemax-and-ISETCam)
 * [Publications](Related-published-work)
