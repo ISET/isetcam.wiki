@@ -4,6 +4,13 @@ You might consider
 
 ## ISETCam
 ```
+[Accurate smartphone camera simulation using 3D scenes (2022)](https://stanford.edu/~wandell/data/papers//2022-CornellBoxValidation-Lyu.pdf)
+Zheng Lyu, Thomas Goossens, Brian Wandell, Joyce Farrell
+IEEE Sensors, VOL. 22, NO. 20, 15 OCTOBER 2022
+[GitHub Repository for figure reproducibility](https://github.com/ISET/isetcornellbox);
+Associated [Dataset](https://purl.stanford.edu/jz021qy7454)
+[Original arXiv (v2)](https://arxiv.org/abs/2201.07411)
+
 [Soft Prototyping Camera Designs for Car Detection Based on a Convolutional Neural Network](http://openaccess.thecvf.com/content_ICCVW_2019/papers/ADW/Liu_Soft_Prototyping_Camera_Designs_for_Car_Detection_Based_on_a_ICCVW_2019_paper.pdf) (2019)
 Zhenyi Liu, Trisha Lian, Joyce Farrell, and Brian Wandell
 ICCV Workshop on Autonomous Vehicles
