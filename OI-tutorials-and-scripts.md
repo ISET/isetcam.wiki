@@ -32,7 +32,7 @@
   * [s_opticsMicrolens ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsMicrolens.html) The microlens object and window
  * [s_opticsDefocusWVF](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusWVF.html) Calculating the defocused image
   * [s_opticsDefocusScene ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusScene.html) Calculating the defocused image (spectral irradiance) of a scene
-  * [s_opticsDLPsf](https://stanford.edu/~brian/isetcam/optics/s_opticsDLPsf.html)  Diffraction limited point spread function calculations
+  * [s_opticsDLPsf](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDLPsf.html)  Diffraction limited point spread function calculations
   * [s_opticsSIExamples](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsSIExamples.html) Shift-invariant optics examples
   * [s_opticsGaussianPSF ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsGaussianPSF.html) The shift-invariant optics model for spatial blurring
   * [s_opticsSIIdeal](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsSIIdeal.html) Create shift-invariant optics model with no blurring (ideal) and compare to diffraction
