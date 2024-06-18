@@ -13,10 +13,12 @@ oi = oiCreate('wvf');
 oi = oiCompute(oi,scene);
 oiWindow(oi);
 ```
+
 <p align="center">
 <img width="512" alt="oiWindowMCC" src="https://github.com/ISET/isetcam/assets/1837145/16a44a41-ff5e-45b2-8f70-29a36013e859">
 ive metrics from the optical image by looking for Matlab scripts with 's_oi*' or 't_oi*'.
 </p>
+
 Typing 'oi<TAB>' into the Matlab command prompt will bring up a large number of functions. You can find a large number of scripts and tutorials that compute, plot and der
 
 The scene spectral **radiance** is described in units of photons/sec/sr/nm/m^2. The optical image spectral **irradiance** is defined in terms of photons/sec/nm/m^2.  
