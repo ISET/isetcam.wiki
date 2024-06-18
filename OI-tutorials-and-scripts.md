@@ -29,8 +29,8 @@
 
 ### Blur
   * [s_opticsCoC](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsCoC.html) The circle of confusion
-  * [s_opticsDefocusDisplacement](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusDisplacement.html) 
-  * [s_opticsDepthDefocus ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDepthDefocus.html) Defocus and depth of field 
+  * [s_opticsDefocusDisplacement](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusDisplacement.html) Displacement of the image plane to produce defocus
+  * [s_opticsDepthDefocus ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDepthDefocus.html) Depth of field and defocus
   * [s_opticsMicrolens ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsMicrolens.html) The microlens object and window
   * [s_opticsDefocusWVF](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusWVF.html) Wavefront defocus calculations
   * [s_opticsDefocusScene ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusScene.html) Defocusing a scene
