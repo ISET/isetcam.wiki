@@ -1,6 +1,6 @@
 ### Basic introductions
   * [t_oiIntroduction](https://stanford.edu/~wandell/data/isetcam/oi/t_oiIntroduction.html) Introduction to the optical image object
-  * [t_opticsImageFormation](https://stanford.edu/~wandell/data/isetcam/oi/t_opticsImageFormation.html) Class tutorial on optics and image formation (Psych 221)
+  * [t_opticsImageFormation](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsImageFormation.html) Class tutorial on optics and image formation (Psych 221)
   * [t_opticsDiffraction](https://stanford.edu/~wandell/data/isetcam/oi/t_opticsDiffraction.html) Examples of diffraction limited optics calculations.
   * [t_oiCompute](https://stanford.edu/~wandell/data/isetcam/oi/t_oiCompute.html) Using the oiCompute function
   * [s_opticsCoC](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsCoC.html) The circle of confusion
