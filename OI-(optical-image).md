@@ -45,6 +45,7 @@ The RGB image shown in the oiWindow is computed from the spectral irradiance by 
 
 To learn more about how we represent displays see the [ISETCam displays](Display) section. Read about the [sRGB standard on Wikipedia](https://en.wikipedia.org/wiki/SRGB).
 
+To learn more about the optical calculations, continue to [the Optics Models page](Optics-Models).
 ## Optics
 The relationship between the radiance and irradiance images is defined by the properties of the optics.  The optics structure is a slot within the optical image structure.  
 
