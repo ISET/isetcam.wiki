@@ -1,32 +1,32 @@
-### Basic introductions
+# Tutorials
+
+### Basic optical image and optics
   * [t_oiCompute](https://stanford.edu/~wandell/data/isetcam/oi/t_oiCompute.html) Using the oiCompute function
   * [t_opticsImageFormation](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsImageFormation.html) Psych 221 introduction to image formation
   
-### Wavefront
+### Wavefront aberrations and Zernike Polynomial
+  * [t_wvfZernike](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_wvfZernike.html) Wavefront calculations
+  * [t_wvfPlot](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfPlot.html)  Using the wvfPlot function
+  * [t_wvfZernikeSet](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfZernikeSet.html) Wavefront aberrations and the Zernike polynomial
+  * [t_wvfAstigmatism](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfAstigmatism.html) Wavefront calculations of astigmatism
+  * [t_wvfPupilSize](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfPupilSize.html)  The effect of human pupil size on defocus
   * [t_opticsDefocus](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDefocus.html) Set defocus
+
+### Ray trace
 
 ### Diffraction limited
   * [t_opticsDiffraction](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDiffraction.html) Illustrate diffraction calculations
   * [t_opticsPSFPlot](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsPSFPlot.html) Point spread function (PSF) plots
  
-## Examples
+## Tutorial example calculations
   * [t_opticsAiryDisk](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_opticsAiryDisk.html) Diffraction limited blur of a circular aperture (Airy)
-
-### Wavefront aberrations and Zernike Polynomial
-  * [t_wvfZernike](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_wvfZernike.html) Wavefront calculations
-  * [t_wvfAstigmatism](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfAstigmatism.html) 
-  * [t_wvfPlot](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfPlot.html)  Using the wvfPlot function
-  * [t_wvfAstigmatism](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfAstigmatism.html) Wavefront calculations of astigmatism
-  * [t_wvfPupilSize](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfPupilSize.html)  The effect of human pupil size on defocus
-  * [t_wvfZernikeSet](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfZernikeSet.html) Wavefront aberrations and the Zernike polynomial
-
-### Ray trace
-  * [t_oiRTCompute ](https://stanford.edu/~wandell/data/isetcam/optics/t_oiRTCompute.html) Setting up and running the ray trace calculation
-
-### Distortion
   * [t_opticsBarrelDistortion](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsBarrelDistortion.html) The Blasinski implementation of barrel distortion removal (web page needs to be movied from Imageval site).
-  
-### Scratch to re-arrange, update, fix ....
+  * [t_opticsBarrelDistortion](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsBarrelDistortion.html) The Blasinski implementation of barrel distortion removal (web page needs to be movied from Imageval site).
+
+# Scripts
+
+## Scratch to re-arrange, update, fix ....
+  * [t_oiRTCompute ](https://stanford.edu/~wandell/data/isetcam/optics/t_oiRTCompute.html) Setting up and running the ray trace calculation  
   * [s_opticsDepthDefocus ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDepthDefocus.html) Calculating defocus and depth of field
   * [t_oiIntroduction](https://stanford.edu/~wandell/data/isetcam/oi/t_oiIntroduction.html) Introduction to the optical image object
   * [t_opticsImageFormation](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsImageFormation.html) Class tutorial on optics and image formation (Psych 221)
