@@ -2,7 +2,7 @@
   * [t_oiCompute](https://stanford.edu/~wandell/data/isetcam/oi/t_oiCompute.html) Using the oiCompute function
 
 ### Diffraction limited
-  * * [**t_opticsAiryDisk.mlx**](https://htmlpreview.github.io/?https://github.com/ISET/iset3d/blob/master/tutorials/optics/t_opticsAiryDisk.html)
+  * [**t_opticsAiryDisk**](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_opticsAiryDisk.html)
   * [t_opticsPSFPlot](https://stanford.edu/~wandell/data/isetcam/oi/t_opticsPSFPlot.html) Point spread function (PSF) calculation (diffraction limited)
   * [s_opticsDefocus](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDefocus.html) Calculating the defocused image
   * [s_opticsDefocusScene ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDefocusScene.html) Calculating the defocused image (spectral irradiance) of a scene
