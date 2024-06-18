@@ -7,7 +7,7 @@
   * [s_opticsMicrolens ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsMicrolens.html) The microlens object and window
 
 ### Diffraction limited
-  * [t_opticsAiryDisk](https://stanford.edu/~wandell/data/isetcam/oi/t_opticsAiryDisk.html) The Airy Disk of a diffraction limited system   
+  * [t_opticsAiryDisk](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsAiryDisk.html) The Airy Disk of a diffraction limited system   
   * [t_opticsPSFPlot](https://stanford.edu/~wandell/data/isetcam/oi/t_opticsPSFPlot.html) Point spread function (PSF) calculation (diffraction limited)
   * [s_opticsDefocus](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDefocus.html) Calculating the defocused image
   * [s_opticsDefocusScene ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDefocusScene.html) Calculating the defocused image (spectral irradiance) of a scene
