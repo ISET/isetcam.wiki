@@ -14,10 +14,9 @@
 
 ### Wavefront aberrations and Zernike Polynomial
   * [t_wvfZernike](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_wvfZernike.html) Wavefront calculations
-  * [t_opticsWVF ](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsWVF.html) Wavefront calculations
-  * [t_opticsWVFZernike](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsWVFZernike.html) Wavefront calculations with the Zernike polynomials
-  * [t_wvfAstigmatism](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfAstigmatism.html) Wavefront calculations of astigmatism
+  * [t_wvfAstigmatism](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfAstigmatism.html) 
   * [t_wvfPlot](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfPlot.html)  Using the wvfPlot function
+  * [t_wvfAstigmatism](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfAstigmatism.html) Wavefront calculations of astigmatism
   * [t_wvfPupilSize](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfPupilSize.html)  The effect of human pupil size on defocus
   * [t_wvfZernikeSet](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfZernikeSet.html) Wavefront aberrations and the Zernike polynomial
 
