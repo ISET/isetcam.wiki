@@ -26,16 +26,24 @@
   * [t_opticsBarrelDistortion](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsBarrelDistortion.html) The Blasinski implementation of barrel distortion removal (web page needs to be movied from Imageval site).
 
 # Scripts
+
+### Blur
   * [s_opticsCoC](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsCoC.html) The circle of confusion
-  * [s_opticsDefocusDisplacement](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusDisplacement.html) The circle of confusion
-  * [s_opticsDepthDefocus ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDepthDefocus.html) Calculating defocus and depth of field 
+  * [s_opticsDefocusDisplacement](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusDisplacement.html) 
+  * [s_opticsDepthDefocus ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDepthDefocus.html) Defocus and depth of field 
   * [s_opticsMicrolens ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsMicrolens.html) The microlens object and window
- * [s_opticsDefocusWVF](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusWVF.html) Calculating the defocused image
-  * [s_opticsDefocusScene ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusScene.html) Calculating the defocused image (spectral irradiance) of a scene
+  * [s_opticsDefocusWVF](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusWVF.html) Wavefront defocus calculations
+  * [s_opticsDefocusScene ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusScene.html) Defocusing a scene
+
+### Diffraction
   * [s_opticsDLPsf](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDLPsf.html)  Diffraction limited point spread function calculations
+  * [s_opticsSIIdeal](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsSIIdeal.html) Create shift-invariant optics model with no blurring (ideal) and compare to diffraction
+
+### Shift invariant
   * [s_opticsSIExamples](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsSIExamples.html) Shift-invariant optics examples
   * [s_opticsGaussianPSF ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsGaussianPSF.html) The shift-invariant optics model for spatial blurring
-  * [s_opticsSIIdeal](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsSIIdeal.html) Create shift-invariant optics model with no blurring (ideal) and compare to diffraction
+
+## Ray Trace
   * [s_opticsRTGridLines](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsRTGridLines.html) The ray trace optical model illustrated
   * [s_opticsRTPSF](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsRTPSF.html) The ray trace point spread function (PSF)
   * [s_opticsRTPSFView](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsRTPSFView.html) Calculating with the ray trace model (synthetic) 
