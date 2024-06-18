@@ -1,6 +1,7 @@
 # Tutorials
 
 ### Basic optical image and optics
+  * [t_oiIntroduction](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/oi/t_oiIntroduction.html) Introduction to the optical image object
   * [t_oiCompute](https://stanford.edu/~wandell/data/isetcam/oi/t_oiCompute.html) Using the oiCompute function
   * [t_opticsImageFormation](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsImageFormation.html) Psych 221 introduction to image formation
   
@@ -28,7 +29,7 @@
 ## Scratch to re-arrange, update, fix ....
   * [t_oiRTCompute ](https://stanford.edu/~wandell/data/isetcam/optics/t_oiRTCompute.html) Setting up and running the ray trace calculation  
   * [s_opticsDepthDefocus ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDepthDefocus.html) Calculating defocus and depth of field
-  * [t_oiIntroduction](https://stanford.edu/~wandell/data/isetcam/oi/t_oiIntroduction.html) Introduction to the optical image object
+
   * [t_opticsImageFormation](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsImageFormation.html) Class tutorial on optics and image formation (Psych 221)
   * [t_opticsDiffraction](https://stanford.edu/~wandell/data/isetcam/oi/t_opticsDiffraction.html) Examples of diffraction limited optics calculations.  * [s_opticsCoC](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsCoC.html) The circle of confusion
   * [s_opticsMicrolens ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsMicrolens.html) The microlens object and window
