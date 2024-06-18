@@ -14,5 +14,8 @@ Like other fundamental ISETCam concepts, the sensor has basic functions (sensorC
 ## Sensor model
 To dive deeper into the sensor structure and its computations, visit the [Sensor model](Sensor-Model) page.
 
-## Human models
-For some years, we integrated human visual encoding by the retina into ISETCam.  But about 10 years ago, we (Dave Brainard, Joyce Farrell, and I) decided that the many specializations of the human encoding needed their own implementation.  In 2023-2024 we reorganized the code so that the right way to calculate for the human specializations is by using [ISETBio](https://github.com/ISETBIO/isetbio/wiki). The fundamental imaging computations remain in ISETCam. To experiment with the human visual system encoding, one must put both ISETCam and ISETBio on the Matlab path.  
+## Human visual system
+
+For many years, we also modeled human visual encoding using portions and specialization in ISETCam.  Around 2015, Dave Brainard, Joyce Farrell, and Brian Wandell decided that the many specializations of the human encoding needed their own implementation. Until about 2023, we maintained parallel repositories for ISETCam and ISETBio.
+
+In 2023-2024 we refactored the code in the two repositories, making ISETCam the base and ISETBio a specialization that built on ISETCam. These days the way we calculate for the human specializations is by using [ISETBio](https://github.com/ISETBIO/isetbio/wiki) and including both ISETCam and ISETBio on the Matlab path.
