@@ -14,23 +14,22 @@
 
 ### Wavefront aberrations and Zernike Polynomial
   * [t_wvfZernike](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_wvfZernike.html) Wavefront calculations
-
-  * [t_opticsWVF ](https://stanford.edu/~wandell/data/isetcam/oi/t_opticsWVF.html) Wavefront calculations
-  * [t_opticsWVFZernike](https://stanford.edu/~wandell/data/isetcam/oi/t_opticsWVFZernike.html) Wavefront calculations with the Zernike polynomials
-  * [t_wvfAstigmatism](https://stanford.edu/~wandell/data/isetcam/oi/t_wvfAstigmatism.html) Wavefront calculations of astigmatism
-  * [t_wvfPlot](https://stanford.edu/~wandell/data/isetcam/oi/t_wvfPlot.html)  Using the wvfPlot function
-  * [t_wvfPupilSize](https://stanford.edu/~wandell/data/isetcam/oi/t_wvfPupilSize.html)  The effect of human pupil size on defocus
-  * [t_wvfZernikeSet](https://stanford.edu/~wandell/data/isetcam/oi/t_wvfZernikeSet.html) Wavefront aberrations and the Zernike polynomial
+  * [t_opticsWVF ](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsWVF.html) Wavefront calculations
+  * [t_opticsWVFZernike](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsWVFZernike.html) Wavefront calculations with the Zernike polynomials
+  * [t_wvfAstigmatism](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfAstigmatism.html) Wavefront calculations of astigmatism
+  * [t_wvfPlot](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfPlot.html)  Using the wvfPlot function
+  * [t_wvfPupilSize](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfPupilSize.html)  The effect of human pupil size on defocus
+  * [t_wvfZernikeSet](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfZernikeSet.html) Wavefront aberrations and the Zernike polynomial
 
 ### Ray trace
-  * [t_oiRTCompute ](https://stanford.edu/~wandell/data/isetcam/oi/t_oiRTCompute.html) Setting up and running the ray trace calculation
-  * [s_opticsRTGridLines](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsRTGridLines.html) The ray trace optical model illustrated
-  * [s_opticsRTPSF](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsRTPSF.html) The ray trace point spread function (PSF)
-  * [s_opticsRTPSFView](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsRTPSFView.html) Calculating with the ray trace model (synthetic) 
-  * [s_opticsRTSynthetic](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsRTSynthetic.html) Ray trace optics model based on synthetic PSFs
+  * [t_oiRTCompute ](https://stanford.edu/~wandell/data/isetcam/optics/t_oiRTCompute.html) Setting up and running the ray trace calculation
+  * [s_opticsRTGridLines](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsRTGridLines.html) The ray trace optical model illustrated
+  * [s_opticsRTPSF](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsRTPSF.html) The ray trace point spread function (PSF)
+  * [s_opticsRTPSFView](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsRTPSFView.html) Calculating with the ray trace model (synthetic) 
+  * [s_opticsRTSynthetic](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsRTSynthetic.html) Ray trace optics model based on synthetic PSFs
 
 ### Distortion
-  * [t_opticsBarrelDistortion](https://stanford.edu/~wandell/data/isetcam/oi/t_opticsBarrelDistortion.html) The Blasinski implementation of barrel distortion removal (web page needs to be movied from Imageval site).
+  * [t_opticsBarrelDistortion](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsBarrelDistortion.html) The Blasinski implementation of barrel distortion removal (web page needs to be movied from Imageval site).
   
 ### Depth and defocus
   * [s_opticsDepthDefocus ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDepthDefocus.html) Calculating defocus and depth of field
