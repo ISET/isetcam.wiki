@@ -30,7 +30,7 @@
   * [s_opticsDefocusDisplacement](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusDisplacement.html) The circle of confusion
   * [s_opticsDepthDefocus ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDepthDefocus.html) Calculating defocus and depth of field 
   * [s_opticsMicrolens ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsMicrolens.html) The microlens object and window
- * [s_opticsDefocus](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocus.html) Calculating the defocused image
+ * [s_opticsDefocusWVF](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusWVF.html) Calculating the defocused image
   * [s_opticsDefocusScene ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusScene.html) Calculating the defocused image (spectral irradiance) of a scene
   * [s_opticsDLPsf](https://stanford.edu/~brian/isetcam/optics/s_opticsDLPsf.html)  Diffraction limited point spread function calculations
   * [s_opticsSIExamples](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsSIExamples.html) Shift-invariant optics examples
