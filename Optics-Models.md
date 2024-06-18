@@ -33,7 +33,7 @@ ans =
 
      4
 ```
-The [link at the top of the page and this one](OI-tutorials-and-scripts) take you to a page of scripts and tutorials that show many calculations of the optical image.
+The [this link](OI-tutorials-and-scripts) takes you to a page of scripts and tutorials that illustrate optical image calculations.
 
 ## Types of optics
 
