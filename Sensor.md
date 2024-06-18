@@ -9,20 +9,10 @@ This is the third stage in the ISETCam system, in which we connect to the encodi
 
 Like other fundamental ISETCam concepts, the sensor has basic functions (sensorCreate, sensorCompute, sensorSet/Get, sensorWindow, sensorPlot). A large number of sensor\<TAB\> functions are implemented for analyzing sensor properties along with [tutorials and scripts](Sensor-tutorials-and-scripts).
 
-## CMOS sensor
+## Sensor overview
 
-
-## Critical sensor parameters
-
-## Sensors with microlenses and ISET3d
-
-
-
-## CCD sensor
-
-## Camera
-
-The camera object is a software convenience.  Do we break out a page here?
+## Sensor model
+To dive deeper into the sensor structure and its computations, visit the [Sensor model](Sensor-Model) page.
 
 ## Human models
 For some years, we integrated human visual encoding by the retina into ISETCam.  But about 10 years ago, we (Dave Brainard, Joyce Farrell, and I) decided that the many specializations of the human encoding needed their own implementation.  In 2023-2024 we reorganized the code so that the right way to calculate for the human specializations is by using [ISETBio](https://github.com/ISETBIO/isetbio/wiki). The fundamental imaging computations remain in ISETCam. To experiment with the human visual system encoding, one must put both ISETCam and ISETBio on the Matlab path.  
