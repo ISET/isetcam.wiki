@@ -1,5 +1,9 @@
+The base ISETCam repository includes three types of optical models.  These are designed to work with planar surfaces, or objects at a distance. For more complex optics, including depth of field and multi-element lenses, we use [ISET3d](https://github.com/ISET/iset3d/wiki). For many applications, the optical models in ISETCam are sufficient.
+
+The most commonly used optical model (wvf) approximates the lens as shift-invariant, and the point spread function is defined by a wavefront aberration function.  A second model (ray trace) incorporates shift-varying point spread functions and geometric distortion.  For backwards compatibility, we retain a diffraction limited model.  That optics model is a subset of the general wavefront model.  It is faster, but less accurate.
+
 ## Optics
-The relationship between the radiance and irradiance images is defined by the properties of the optics.  The optics structure is a slot within the optical image structure.  
+The relationship between the radiance and irradiance images is defined by the properties of the optics.  The optics structure is a slot within the optical image structure.  The optics slot has slightly different properties depending on the optics model.  Here is the slot for the diffraction limited model.
 
 ```
 oi.optics
@@ -35,11 +39,7 @@ The [link at the top of the page and this one](OI-tutorials-and-scripts) take yo
 
 The optics are an essential part of the image systems simulation. We provide a quick overview here, and then link out to separate pages for more detailed information.
 
-### Shift-invariant optics - diffraction
 
-Many evaluations use a simple approximation of the scene and optics. The scene is modeled as a two-dimensional plane, and for each wavelength the optics is modeled as a shift-invariant linear system. In this way the calculation from the scene radiance to the optical image is no more than a set of convolutions, one for each wavelength. The convolution kernel, called the **point spread function (PSF)**, varies with wavelength but (in this case) not with position in the visual field. Even systems that are not completely shift-invariant, are approximately shift-invariant over some region (isoplanatic).
-
-There is an important special case of shift-invariant optics: the perfect lens. These are called diffraction-limited optics. [See this Airy Disk tutorial](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_opticsAiryDisk.html).  The wavelength-dependent point spread function (PSF) of a diffraction-limited lens can be calculated directly using a formula. The f-number (ratio of focal length to aperture diameter) is the only critical number for defining the diffraction-limited lens properties. As you can see from the code and image above, by default when you use oiCreate() you are returned a diffraction limited optics with an f-number of 4.
 
 ### Shift-invariant optics - wavefront aberrations
 
@@ -52,3 +52,9 @@ Wavefront aberrations are particularly helpful when modeling the properties of t
 ### Shift-variant optics - Ray tracing
 
 For many optical systems, the point spread function varies significantly with both wavelength and position in the visual field.  We have a computational method ('ray trace') that works for these lenses when we have a lens description.  Typically, these can be obtaine from lens designer programs, such as Code V or Zemax.  For example, we have a Zemax macro that produces a large number of point spread functions along with a description of the geometric distortion and the relative illumination of the model lens.  ISETCam (rtImagePSFFieldHeight) imports these data into the optics and uses them for the oiCompute calculation.  We have validated that the ISETCam import of the Zemax data produces a rendered image that matches the one calculated using Zemax directly.  And recently, we have built a similar macro for Code V.
+
+### Shift-invariant optics - diffraction
+
+Many evaluations use a simple approximation of the scene and optics. The scene is modeled as a two-dimensional plane, and for each wavelength the optics is modeled as a shift-invariant linear system. In this way the calculation from the scene radiance to the optical image is no more than a set of convolutions, one for each wavelength. The convolution kernel, called the **point spread function (PSF)**, varies with wavelength but (in this case) not with position in the visual field. Even systems that are not completely shift-invariant, are approximately shift-invariant over some region (isoplanatic).
+
+There is an important special case of shift-invariant optics: the perfect lens. These are called diffraction-limited optics. [See this Airy Disk tutorial](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_opticsAiryDisk.html).  The wavelength-dependent point spread function (PSF) of a diffraction-limited lens can be calculated directly using a formula. The f-number (ratio of focal length to aperture diameter) is the only critical number for defining the diffraction-limited lens properties. As you can see from the code and image above, by default when you use oiCreate() you are returned a diffraction limited optics with an f-number of 4.
