@@ -3,7 +3,7 @@
   * [t_opticsImageFormation](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsImageFormation.html) Psych 221 introduction to image formation
   
 ### Diffraction limited
-  * [t_opticsDiffraction](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDiffraction.html) Set defocus
+  * [t_opticsDiffraction](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDiffraction.html) Illustrate diffraction calculations
   * [t_opticsAiryDisk](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_opticsAiryDisk.html) Diffraction limited blur of a circular aperture (Airy)
   * [t_opticsDefocus](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDefocus.html) Set defocus
   * [t_opticsPSFPlot](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsPSFPlot.html) Point spread function (PSF) plots
