@@ -9,7 +9,7 @@ These lines of code create a scene and optical image structures.  They then comp
 
 ```
 scene = sceneCreate;
-oi = oiCreate;
+oi = oiCreate('wvf');
 oi = oiCompute(oi,scene);
 oiWindow(oi);
 ```
