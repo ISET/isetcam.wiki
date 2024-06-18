@@ -15,10 +15,6 @@ oiWindow(oi);
 ```
 
 <p align="center">
-<img src="https://github.com/iset/isetcam/wiki/images/oiWindowSpectral.png" width="660" height="220">
-</p>
-
-<p align="center">
 <img width="512" alt="oiWindowMCC" src="https://github.com/ISET/isetcam/assets/1837145/16a44a41-ff5e-45b2-8f70-29a36013e859">
 </p>
 
