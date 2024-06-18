@@ -1,17 +1,15 @@
 ### Basic introductions
   * [t_oiCompute](https://stanford.edu/~wandell/data/isetcam/oi/t_oiCompute.html) Using the oiCompute function
-
+  * [t_opticsImageFormation](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsImageFormation.html) 
+  
 ### Diffraction limited
+  * [t_opticsDiffraction](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDiffraction.html) Set defocus
   * [t_opticsAiryDisk](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_opticsAiryDisk.html) Diffraction limited blur of a circular aperture (Airy)
-  * [t_opticsPSFPlot](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsPSFPlot.html) Point spread function (PSF) calculation (diffraction limited)
-  * [s_opticsDefocus](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDefocus.html) Calculating the defocused image
-  * [s_opticsDefocusScene ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDefocusScene.html) Calculating the defocused image (spectral irradiance) of a scene
-  * [s_opticsDLPsf](https://stanford.edu/~brian/isetcam/oi/s_opticsDLPsf.html)  Diffraction limited point spread function calculations
+  * [t_opticsDefocus](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDefocus.html) Set defocus
+  * [t_opticsPSFPlot](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsPSFPlot.html) Point spread function (PSF) plots
+ 
 
 ### Shift-invariant
-  * [s_opticsSIExamples](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsSIExamples.html) Shift-invariant optics examples
-  * [s_opticsGaussianPSF ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsGaussianPSF.html) The shift-invariant optics model for spatial blurring
-  * [s_opticsSIIdeal](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsSIIdeal.html) Create shift-invariant optics model with no blurring (ideal) and compare to diffraction
 
 ### Wavefront aberrations and Zernike Polynomial
   * [t_wvfZernike](https://stanford.edu/~wandell/data/isetcam/oi/t_wvfZernike.html) Tutorial on Zernike polynomial calculations (Psych 221)
@@ -40,3 +38,9 @@
   * [t_opticsImageFormation](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsImageFormation.html) Class tutorial on optics and image formation (Psych 221)
   * [t_opticsDiffraction](https://stanford.edu/~wandell/data/isetcam/oi/t_opticsDiffraction.html) Examples of diffraction limited optics calculations.  * [s_opticsCoC](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsCoC.html) The circle of confusion
   * [s_opticsMicrolens ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsMicrolens.html) The microlens object and window
+ * [s_opticsDefocus](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocus.html) Calculating the defocused image
+  * [s_opticsDefocusScene ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDefocusScene.html) Calculating the defocused image (spectral irradiance) of a scene
+  * [s_opticsDLPsf](https://stanford.edu/~brian/isetcam/oi/s_opticsDLPsf.html)  Diffraction limited point spread function calculations
+  * [s_opticsSIExamples](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsSIExamples.html) Shift-invariant optics examples
+  * [s_opticsGaussianPSF ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsGaussianPSF.html) The shift-invariant optics model for spatial blurring
+  * [s_opticsSIIdeal](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsSIIdeal.html) Create shift-invariant optics model with no blurring (ideal) and compare to diffraction
