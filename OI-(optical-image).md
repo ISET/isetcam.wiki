@@ -46,60 +46,6 @@ The RGB image shown in the oiWindow is computed from the spectral irradiance by 
 To learn more about how we represent displays see the [ISETCam displays](Display) section. Read about the [sRGB standard on Wikipedia](https://en.wikipedia.org/wiki/SRGB).
 
 To learn more about the optical calculations, continue to [the Optics Models page](Optics-Models).
-## Optics
-The relationship between the radiance and irradiance images is defined by the properties of the optics.  The optics structure is a slot within the optical image structure.  
-
-```
-oi.optics
-
-ans = 
-
-  struct with fields:
-
-             type: 'optics'
-             name: 'standard (1/4-inch)'
-            model: 'diffractionlimited'
-          fNumber: 4
-      focalLength: 0.0039
-              OTF: [1×1 struct]
-    transmittance: [1×1 struct]
-          offaxis: 'cos4th'
-       vignetting: 0
-           cos4th: [1×1 struct]
-```
-
-To access the parameters of the optics, you can use oiGet('<optics parameter name>'), such as
-
-```
->> oiGet(oi,'optics f number')
-
-ans =
-
-     4
-```
-The [link at the top of the page and this one](OI-tutorials-and-scripts) take you to a page of scripts and tutorials that show many calculations of the optical image.
-
-## Types of optics
-
-The optics are an essential part of the image systems simulation. We provide a quick overview here, and then link out to separate pages for more detailed information.
-
-### Shift-invariant optics - diffraction
-
-Many evaluations use a simple approximation of the scene and optics. The scene is modeled as a two-dimensional plane, and for each wavelength the optics is modeled as a shift-invariant linear system. In this way the calculation from the scene radiance to the optical image is no more than a set of convolutions, one for each wavelength. The convolution kernel, called the **point spread function (PSF)**, varies with wavelength but (in this case) not with position in the visual field. Even systems that are not completely shift-invariant, are approximately shift-invariant over some region (isoplanatic).
-
-There is an important special case of shift-invariant optics: the perfect lens. These are called diffraction-limited optics. [See this Airy Disk tutorial](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_opticsAiryDisk.html).  The wavelength-dependent point spread function (PSF) of a diffraction-limited lens can be calculated directly using a formula. The f-number (ratio of focal length to aperture diameter) is the only critical number for defining the diffraction-limited lens properties. As you can see from the code and image above, by default when you use oiCreate() you are returned a diffraction limited optics with an f-number of 4.
-
-### Shift-invariant optics - wavefront aberrations
-
-Deviations from ideal are typically described by the optics' wavefront aberrations, and ISETCam implements shift-invariant optics using wavefront aberrations. There are a large number of functions to create, set, get, and plot the wavefront representations (wvf<functions>), and these are at the heart of the shift-invariant optical calculations. The wavefront aberrations are described using the international standard Zernike polynomial representations, which includes aberrations with specific labels such as defocus, coma, and different types of astigmatism.
-
-In the spectral irradiance calculations, wavefront aberrations are converted into a point spread function. The PSF is convolved with the spectral radiance. The implementation requires paying attention to the details of the sampling rate for the scene spectral radiance. There are many tutorials and examples of these calculations in the ISETCam toolbox.  
-
-Wavefront aberrations are particularly helpful when modeling the properties of the human eye, on axis. Many investigators use adaptive optics to measure these aberrations, and we take advantage of these data in the [ISETBio toolbox](https://github.com/isetbio/isetbio/wiki)).
-
-### Shift-variant optics - Ray tracing
-
-For many optical systems, the point spread function varies significantly with both wavelength and position in the visual field.  We have a computational method ('ray trace') that works for these lenses when we have a lens description.  Typically, these can be obtaine from lens designer programs, such as Code V or Zemax.  For example, we have a Zemax macro that produces a large number of point spread functions along with a description of the geometric distortion and the relative illumination of the model lens.  ISETCam (rtImagePSFFieldHeight) imports these data into the optics and uses them for the oiCompute calculation.  We have validated that the ISETCam import of the Zemax data produces a rendered image that matches the one calculated using Zemax directly.  And recently, we have built a similar macro for Code V.
 
 ### ISET3d
 
