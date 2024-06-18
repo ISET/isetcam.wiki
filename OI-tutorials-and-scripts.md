@@ -26,11 +26,9 @@
   * [t_opticsBarrelDistortion](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsBarrelDistortion.html) The Blasinski implementation of barrel distortion removal (web page needs to be movied from Imageval site).
 
 # Scripts
-
-## Scratch to re-arrange, update, fix ....
-
+  * [s_opticsCoC](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsCoC.html) The circle of confusion
+  * [s_opticsDefocusDisplacement](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusDisplacement.html) The circle of confusion
   * [s_opticsDepthDefocus ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDepthDefocus.html) Calculating defocus and depth of field 
-  * [s_opticsCoC](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsCoC.html) The circle of confusion
   * [s_opticsMicrolens ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsMicrolens.html) The microlens object and window
  * [s_opticsDefocus](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocus.html) Calculating the defocused image
   * [s_opticsDefocusScene ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDefocusScene.html) Calculating the defocused image (spectral irradiance) of a scene
