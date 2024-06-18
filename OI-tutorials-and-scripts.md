@@ -2,17 +2,19 @@
   * [t_oiCompute](https://stanford.edu/~wandell/data/isetcam/oi/t_oiCompute.html) Using the oiCompute function
   * [t_opticsImageFormation](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsImageFormation.html) Psych 221 introduction to image formation
   
+### Wavefront
+  * [t_opticsDefocus](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDefocus.html) Set defocus
+
 ### Diffraction limited
   * [t_opticsDiffraction](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDiffraction.html) Illustrate diffraction calculations
-  * [t_opticsAiryDisk](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_opticsAiryDisk.html) Diffraction limited blur of a circular aperture (Airy)
-  * [t_opticsDefocus](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDefocus.html) Set defocus
   * [t_opticsPSFPlot](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsPSFPlot.html) Point spread function (PSF) plots
  
-
-### Shift-invariant
+## Examples
+  * [t_opticsAiryDisk](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_opticsAiryDisk.html) Diffraction limited blur of a circular aperture (Airy)
 
 ### Wavefront aberrations and Zernike Polynomial
-  * [t_wvfZernike](https://stanford.edu/~wandell/data/isetcam/oi/t_wvfZernike.html) Tutorial on Zernike polynomial calculations (Psych 221)
+  * [t_wvfZernike](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_wvfZernike.html) Wavefront calculations
+
   * [t_opticsWVF ](https://stanford.edu/~wandell/data/isetcam/oi/t_opticsWVF.html) Wavefront calculations
   * [t_opticsWVFZernike](https://stanford.edu/~wandell/data/isetcam/oi/t_opticsWVFZernike.html) Wavefront calculations with the Zernike polynomials
   * [t_wvfAstigmatism](https://stanford.edu/~wandell/data/isetcam/oi/t_wvfAstigmatism.html) Wavefront calculations of astigmatism
