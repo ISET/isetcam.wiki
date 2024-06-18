@@ -28,14 +28,14 @@
 # Scripts
   * [s_opticsCoC](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsCoC.html) The circle of confusion
   * [s_opticsDefocusDisplacement](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusDisplacement.html) The circle of confusion
-  * [s_opticsDepthDefocus ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDepthDefocus.html) Calculating defocus and depth of field 
-  * [s_opticsMicrolens ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsMicrolens.html) The microlens object and window
+  * [s_opticsDepthDefocus ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDepthDefocus.html) Calculating defocus and depth of field 
+  * [s_opticsMicrolens ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsMicrolens.html) The microlens object and window
  * [s_opticsDefocus](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocus.html) Calculating the defocused image
-  * [s_opticsDefocusScene ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDefocusScene.html) Calculating the defocused image (spectral irradiance) of a scene
-  * [s_opticsDLPsf](https://stanford.edu/~brian/isetcam/oi/s_opticsDLPsf.html)  Diffraction limited point spread function calculations
-  * [s_opticsSIExamples](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsSIExamples.html) Shift-invariant optics examples
-  * [s_opticsGaussianPSF ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsGaussianPSF.html) The shift-invariant optics model for spatial blurring
-  * [s_opticsSIIdeal](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsSIIdeal.html) Create shift-invariant optics model with no blurring (ideal) and compare to diffraction
+  * [s_opticsDefocusScene ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusScene.html) Calculating the defocused image (spectral irradiance) of a scene
+  * [s_opticsDLPsf](https://stanford.edu/~brian/isetcam/optics/s_opticsDLPsf.html)  Diffraction limited point spread function calculations
+  * [s_opticsSIExamples](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsSIExamples.html) Shift-invariant optics examples
+  * [s_opticsGaussianPSF ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsGaussianPSF.html) The shift-invariant optics model for spatial blurring
+  * [s_opticsSIIdeal](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsSIIdeal.html) Create shift-invariant optics model with no blurring (ideal) and compare to diffraction
   * [s_opticsRTGridLines](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsRTGridLines.html) The ray trace optical model illustrated
   * [s_opticsRTPSF](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsRTPSF.html) The ray trace point spread function (PSF)
   * [s_opticsRTPSFView](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsRTPSFView.html) Calculating with the ray trace model (synthetic) 
