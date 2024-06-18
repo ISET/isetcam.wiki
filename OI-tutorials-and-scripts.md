@@ -14,6 +14,7 @@
   * [t_opticsDefocus](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDefocus.html) Set defocus
 
 ### Ray trace
+  * [t_oiRTCompute](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/oi/t_oiRTCompute.html)
 
 ### Diffraction limited
   * [t_opticsDiffraction](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDiffraction.html) Illustrate diffraction calculations
@@ -27,11 +28,9 @@
 # Scripts
 
 ## Scratch to re-arrange, update, fix ....
-  * [t_oiRTCompute ](https://stanford.edu/~wandell/data/isetcam/optics/t_oiRTCompute.html) Setting up and running the ray trace calculation  
-  * [s_opticsDepthDefocus ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDepthDefocus.html) Calculating defocus and depth of field
 
-  * [t_opticsImageFormation](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsImageFormation.html) Class tutorial on optics and image formation (Psych 221)
-  * [t_opticsDiffraction](https://stanford.edu/~wandell/data/isetcam/oi/t_opticsDiffraction.html) Examples of diffraction limited optics calculations.  * [s_opticsCoC](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsCoC.html) The circle of confusion
+  * [s_opticsDepthDefocus ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDepthDefocus.html) Calculating defocus and depth of field 
+  * [s_opticsCoC](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsCoC.html) The circle of confusion
   * [s_opticsMicrolens ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsMicrolens.html) The microlens object and window
  * [s_opticsDefocus](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocus.html) Calculating the defocused image
   * [s_opticsDefocusScene ](https://stanford.edu/~wandell/data/isetcam/oi/s_opticsDefocusScene.html) Calculating the defocused image (spectral irradiance) of a scene
