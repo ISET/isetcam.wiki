@@ -16,9 +16,7 @@ Like other fundamental ISETCam concepts, the sensor has basic functions (sensorC
 
 ## Sensors with microlenses and ISET3d
 
-## Human sensors
 
-Refer to ISETBio
 
 ## CCD sensor
 
@@ -26,4 +24,5 @@ Refer to ISETBio
 
 The camera object is a software convenience.  Do we break out a page here?
 
-
+## Human models
+For some years, we integrated human visual encoding by the retina into ISETCam.  But about 10 years ago, we (Dave Brainard, Joyce Farrell, and I) decided that the many specializations of the human encoding needed their own implementation.  In 2023-2024 we reorganized the code so that the right way to calculate for the human specializations is by using [ISETBio](github.com/ISETBIO/isetbio), while many fundamental computations remain in ISETCam.  To learn about the human visual system
