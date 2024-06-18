@@ -3,9 +3,11 @@
 ***
 
 ## Overview
-The first portion of ISETCam connects to computer graphics and modeling scene radiance. The second part connects to optics and modeling of the transformation of scene radiance to sensor irradiance.  
+The first part of ISETCam uses computer graphics to model scene radiance. The second part uses optics and modeling of the transformation of scene radiance to sensor irradiance.
 
-This is the third stage in the ISETCam system, in which we connect to the encoding of light by the image sensor. A sensor is comprised of multiple components, usually including some filters (e.g., IR filters), microlenses in front of the pixels, color filters in front of the photodetectors, and one or more photodetectors underneath the microlenses and filters. The ISETCam model groups the microlenses in the optics calculation. The IR filter, color filters, and photodetector parameters are part of the sensor model. The sensor model accounts for both the geometric and electrical properties of the sensor.
+In this third stage of ISETCam, we simulate the encoding of light by an image sensor. Since the 1990s, image sensors have become increasingly sophisticated. They now comprise multiple components and a variety of architectures.  For example, nearly all sensors include an initial filter that regulates the general waveband (e.g., IR filters). Sensors, which are arrays of pixels, incorporate microlenses in front of the pixels.  They also incorporate color filters in front of the photodetectors. There may be just one or multiple photodetectors underneath the microlenses and filters.  The multiple photodetectors can be used for autofocus or for high dynamic range.
+
+The IR filter, color filters, and photodetector parameters as part of the sensor model. The sensor model accounts for both the geometric and electrical properties of the sensor. Sophisticated calculations with the microlens, however, are grouped with the advanced optics calculations in [ISET3d](https://github.com/ISET/iset3d/wiki). 
 
 Like other fundamental ISETCam concepts, the sensor has basic functions (sensorCreate, sensorCompute, sensorSet/Get, sensorWindow, sensorPlot). A large number of sensor\<TAB\> functions are implemented for analyzing sensor properties along with [tutorials and scripts](Sensor-tutorials-and-scripts).
 
