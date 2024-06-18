@@ -1,3 +1,5 @@
+These tutorials and scripts are part of the standard ISETCam distribution.  We routinely check them with ieValidate.  Over time, we hope to simplify the tutorials, make them look nicer as HTML files, and integrate these examples with online books: Foundations of Image Systems Engineering and/or Foundations of Vision.
+
 # Tutorials
 
 ### Basic optical image and optics
