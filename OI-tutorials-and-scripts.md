@@ -1,6 +1,6 @@
 ### Basic introductions
   * [t_oiCompute](https://stanford.edu/~wandell/data/isetcam/oi/t_oiCompute.html) Using the oiCompute function
-  * [t_opticsImageFormation](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsImageFormation.html) 
+  * [t_opticsImageFormation](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsImageFormation.html) Psych 221 introduction to image formation
   
 ### Diffraction limited
   * [t_opticsDiffraction](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDiffraction.html) Set defocus
