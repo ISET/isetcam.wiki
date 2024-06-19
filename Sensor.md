@@ -36,42 +36,9 @@ The left side of the window shows the properties of the pixel, including its siz
 
 ## The sensor structure
 
-There are many different sensor parameters stored in the sensor structure, as you can see below.  The pixel characteristics are stored within sensor.pixel.  The data created by the sensorCompute() command calculates the voltage at each pixel.  Those values are stored inside the sensor.data slot.
+There are many different sensor parameters stored in the sensor structure. For example, the pixel characteristics are stored within a slot, sensor.pixel.  The sensorCompute() command calculates the voltage at each pixel, which is stored in the sensor.data.volts slot.  
 
-```
->> sensor
-
-sensor = 
-
-  struct with fields:
-
-               name: 'imx363'
-               type: 'sensor'
-              pixel: [1×1 struct]
-               rows: 362
-               cols: 484
-           spectrum: [1×1 struct]
-               data: [1×1 struct]
-       sigmaGainFPN: 0.7000
-       gainFPNimage: []
-     sigmaOffsetFPN: 0
-     offsetFPNimage: []
-         analogGain: 0.2037
-       analogOffset: 0.0059
-       quantization: [1×1 struct]
-                cfa: [1×1 struct]
-              color: [1×1 struct]
-    integrationTime: 0.0134
-                 AE: 1
-                CDS: 0
-             chartP: []
-          noiseFlag: 2
-            etendue: [362×484 double]
-          noiseSeed: [1×1 struct]
-           metadata: [1×1 struct]
-```
-
-To set or get the different sensor parameters we use sensorGet and sensorSet.  For example,
+We programmatically interact with the sensor structure using sensorSet and sensorGet commands. For example, to get information about the pixel size we can use
 
 ```
 >> sensorGet(sensor,'pixel size','um')
@@ -80,7 +47,7 @@ ans =
 
     1.4000    1.4000
 ```
-Or,
+Or, to ask how many electrons are encoded at each of the pixels in the sensor array, we can use
 ```
 >> e = sensorGet(sensor,'electrons');
 >> size(e)
@@ -89,9 +56,11 @@ ans =
 
    362   484 
 ```
-To sensorSet and then confirm with a sensorGet we can operate like this.
+We can control the sensor properties using sensorSet.  For example, to set the exposure time in seconds, we can type
 ```
 >> sensor = sensorSet(sensor,'exp time',0.050);
+```
+We can confirm the new exposure time with a sensorGet.  (Notice this time I specified the time unit).
 >> sensorGet(sensor,'exp time','ms')
 
 ans =
@@ -100,6 +69,7 @@ ans =
 
 >> 
 ```
+
 ## Sensor model
 There are many different parameters that we can get from the sensor.  There are many, but fewer, parameters that can be set.  For a deeper dive into the sensor structure and its computations, visit the [Sensor model](Sensor-Model) page.  You can also see the many example scripts and tutorials which can be found on the [Sensor Scripts and Tutorials Page](Sensor-tutorials-and-scripts) or by typing either t_sensor\<TAB\> or s_sensor\<TAB\> at the Matlab prompt.
 
