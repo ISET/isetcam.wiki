@@ -27,8 +27,7 @@ sensor = sensorCreate('imx363');
 sensor = sensorSet(sensor,'fov',10,oi);
 sensor = sensorCompute(sensor,oi);
 ```
-
-We can
+We can visualize the sensor data this way
 ```
 sensorWindow(sensor);
 ```
