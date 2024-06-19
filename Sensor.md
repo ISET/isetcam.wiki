@@ -5,11 +5,11 @@
 ## Overview
 * The first part of ISETCam uses computer graphics to model scene radiance. 
 * The second part of ISETCam uses optics to model the transformation of scene radiance to sensor irradiance.
-* The third stage of ISETCam simulates the encoding of sensor irradiance by the image sensor. 
+* The third stage of ISETCam uses device physics to model how irradiance creates the sensor response. 
 
-Since the development of CMOS image sensors in the 1990s, the sensors structures and electronics have become increasingly sophisticated. Modern sensors comprise multiple components with a range of geometric and electronic properties. To simulate the response requires accounting for these factors.
+With the development of CMOS image sensors in the 1990s, sensor structures and electronics have become increasingly sophisticated. Modern sensors comprise multiple components with a wide range of geometric and electronic properties. Simulation requires accounting for these properties.
 
-For example, many sensors include a filter that limits the waveband of light that will be recorded (e.g., IR filters). Sensors, which are an array of pixels, have microlenses in front of the pixels. They also have color filters in front of each pixel. The pixel itself may contain one or multiple photodetectors. The photodetector signals may be processed in various ways, including for autofocus, for high dynamic range imaging, or for increasing low light sensitivty.
+Sensors are an array of photodetectors which convert the photons into electrons. The photodetectors, which spatially sample the irradiance, are usually behind a microlenses and a color filter. The pixel itself may contain one or multiple photodetectors. The photodetector signals may be processed in various ways, including for autofocus, for high dynamic range imaging, or for increasing low light sensitivty.
 
 ISETCam groups the IR filter, color filters, and photodetector parameters as part of the sensor model. The parameters accounts for both geometric and electrical properties of the sensor. Sophisticated microlens properties, however, are part of the optics calculations in [ISET3d](https://github.com/ISET/iset3d/wiki). See the section on Lightfields.
 
