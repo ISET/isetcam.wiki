@@ -101,7 +101,7 @@ ans =
 >> 
 ```
 ## Sensor model
-There are many different dive deeper into the sensor structure and its computations, visit the [Sensor model](Sensor-Model) page.
+There are many different parameters that we can get from the sensor.  There are a few key parameters we can set.  For a deeper dive into the sensor structure and its computations, visit the [Sensor model](Sensor-Model) page.  You can also see the many example scripts and tutorials which can be found on the [Sensor Scripts and Tutorials Page](Sensor-tutorials-and-scripts) or by typing either t_sensor\<TAB\> or s_sensor\<TAB\> at the Matlab prompt.
 
 ## Human visual system
 
