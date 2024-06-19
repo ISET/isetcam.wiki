@@ -65,6 +65,7 @@ We can control the sensor properties using sensorSet.  For example, to set the e
 Notice that when we call sensorSet, we need the output to be the sensor structure.  
 
 In this case, we can confirm the new exposure time with a sensorGet.  (Notice this time I specified the time unit).
+```
 >> sensorGet(sensor,'exp time','ms')
 
 ans =
