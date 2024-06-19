@@ -32,10 +32,7 @@ We can
 ```
 sensorWindow(sensor);
 ```
-
-<p align='center'>
-![image](https://github.com/ISET/isetcam/assets/1837145/17bb3973-0cfc-4604-9f05-c13a95d06737)
-</p>
+![image](https://github.com/ISET/isetcam/assets/1837145/2ac56e5b-ab3a-4066-ab5d-2a1baf38394f)
 
 ## Sensor model
 To dive deeper into the sensor structure and its computations, visit the [Sensor model](Sensor-Model) page.
