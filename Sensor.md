@@ -87,16 +87,21 @@ Or,
 
 ans =
 
-   362   484
->> sensorGet(sensor,'size')
+   362   484 
+```
+To sensorSet and then confirm with a sensorGet we can operate like this.
+```
+>> sensor = sensorSet(sensor,'exp time',0.050);
+>> sensorGet(sensor,'exp time','ms')
 
 ans =
 
-   362   484
+    50
+
 >> 
 ```
 ## Sensor model
-To dive deeper into the sensor structure and its computations, visit the [Sensor model](Sensor-Model) page.
+There are many different dive deeper into the sensor structure and its computations, visit the [Sensor model](Sensor-Model) page.
 
 ## Human visual system
 
