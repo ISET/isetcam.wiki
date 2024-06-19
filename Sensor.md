@@ -58,7 +58,9 @@ ans =
 ```
 We can control the sensor properties using sensorSet.  For example, to set the exposure time in seconds, we can type
 ```
+
 >> sensor = sensorSet(sensor,'exp time',0.050);
+
 ```
 Notice that when we call sensorSet, we need the output to be the sensor structure.  
 
