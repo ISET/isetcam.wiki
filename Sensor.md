@@ -26,11 +26,12 @@ sensor = sensorCompute(sensor,oi);
 ```
 We can visualize the sensor data this way
 
-<img src="https://github.com/ISET/isetcam/assets/1837145/2ac56e5b-ab3a-4066-ab5d-2a1baf38394f" alt="sensor window">
-
 ```
 sensorWindow(sensor);
 ```
+
+<img src="https://github.com/ISET/isetcam/assets/1837145/2ac56e5b-ab3a-4066-ab5d-2a1baf38394f" alt="sensor window">
+
 There are many different sensor parameters stored in the sensor structure.  The data, meaning the voltage at each pixel, is stored inside the sensor.data slot.
 
 ```
