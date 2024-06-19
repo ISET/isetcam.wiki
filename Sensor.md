@@ -74,7 +74,9 @@ ans =
 ```
 
 ## Sensor model
-There are many different parameters that we can get from a sensor.  There are many, but fewer, parameters that can be set. For a deeper dive into the sensor structure and sensor computations, visit the [Sensor model](Sensor-Model) page.  You can also read many example scripts and tutorials on the [Sensor Scripts and Tutorials Page](Sensor-tutorials-and-scripts).  To see the sensor scripts and tutorials from the Matlab prompt, type either t_sensor\<TAB\> or s_sensor\<TAB\>.
+For all of the ISETCam structures, there are many different parameters that we can get. There are also many, but fewer, parameters that can be set. We choose a minimum set that we can set so they do not conflict with one another.  The larger number we can get includes parameters that are derived from the ones that are set.
+
+A deeper dive into the sensor structure and sensor computations, is on the [Sensor model](Sensor-Model) page.  There are many example scripts and tutorials on the [Sensor Scripts and Tutorials Page](Sensor-tutorials-and-scripts).  The full range of sensor scripts and tutorials can be found from the Matlab prompt, type either t_sensor\<TAB\> or s_sensor\<TAB\>.
 
 ## Human visual system
 
