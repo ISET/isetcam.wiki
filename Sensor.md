@@ -4,16 +4,36 @@
 
 ## Overview
 * The first part of ISETCam uses computer graphics to model scene radiance. 
-* The second part uses optics and modeling of the transformation of scene radiance to sensor irradiance.
-* The third stage of ISETCam simulates the encoding of light by an image sensor. 
+* The second part of ISETCam uses optics to model the transformation of scene radiance to sensor irradiance.
+* The third stage of ISETCam simulates the encoding of sensor irradiance by the image sensor. 
 
-Since the 1990s, image sensors have become increasingly sophisticated. They now comprise multiple components and a variety of architectures.  For example, nearly all sensors include an initial filter that regulates the general waveband (e.g., IR filters). Sensors, which are arrays of pixels, incorporate microlenses in front of the pixels.  They also incorporate color filters in front of the photodetectors. There may be just one or multiple photodetectors underneath the microlenses and filters.  The multiple photodetectors can be used for autofocus or for high dynamic range.
+Since the development of CMOS image sensors in the 1990s, the sensors structures and electronics have become increasingly sophisticated. Modern sensors comprise multiple components with a range of geometric and electronic properties. To simulate the response requires accounting for these factors.
 
-The IR filter, color filters, and photodetector parameters as part of the sensor model. The sensor model accounts for both the geometric and electrical properties of the sensor. Sophisticated calculations with the microlens, however, are grouped with the advanced optics calculations in [ISET3d](https://github.com/ISET/iset3d/wiki). 
+For example, many sensors include a filter that limits the waveband of light that will be recorded (e.g., IR filters). Sensors, which are an array of pixels, have microlenses in front of the pixels. They also have color filters in front of each pixel. The pixel itself may contain one or multiple photodetectors. The photodetector signals may be processed in various ways, including for autofocus, for high dynamic range imaging, or for increasing low light sensitivty.
 
-Like other fundamental ISETCam concepts, the sensor has basic functions (sensorCreate, sensorCompute, sensorSet/Get, sensorWindow, sensorPlot). A large number of sensor\<TAB\> functions are implemented for analyzing sensor properties along with [tutorials and scripts](Sensor-tutorials-and-scripts).
+ISETCam groups the IR filter, color filters, and photodetector parameters as part of the sensor model. The parameters accounts for both geometric and electrical properties of the sensor. Sophisticated microlens properties, however, are part of the optics calculations in [ISET3d](https://github.com/ISET/iset3d/wiki). See the section on Lightfields.
+
+Like other fundamental ISETCam structures, the sensor is managed using several functions (sensorCreate, sensorCompute, sensorSet/Get, sensorWindow, sensorPlot). A large number of sensor\<TAB\> functions are implemented for analyzing sensor properties.  There are multiple [sensor tutorials and scripts](Sensor-tutorials-and-scripts) that illustrate various simulations.
 
 ## Sensor overview
+This code creates a simple scene and renders it through wavefront optics into a Sony IMX363 sensor model.
+
+```
+scene = sceneCreate; 
+scene = sceneSet(scene,'fov',10);
+oi = oiCreate('wvf'); 
+oi = oiCompute(oi,scene,'crop',true);
+sensor = sensorCreate('imx363'); 
+sensor = sensorSet(sensor,'fov',10,oi);
+sensor = sensorCompute(sensor,oi);
+```
+
+We can
+sensorWindow(sensor);
+```
+<p align='center'>
+![image](https://github.com/ISET/isetcam/assets/1837145/17bb3973-0cfc-4604-9f05-c13a95d06737)
+</p>
 
 ## Sensor model
 To dive deeper into the sensor structure and its computations, visit the [Sensor model](Sensor-Model) page.
