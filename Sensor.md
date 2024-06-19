@@ -3,9 +3,11 @@
 ***
 
 ## Overview
-The first part of ISETCam uses computer graphics to model scene radiance. The second part uses optics and modeling of the transformation of scene radiance to sensor irradiance.
+* The first part of ISETCam uses computer graphics to model scene radiance. 
+* The second part uses optics and modeling of the transformation of scene radiance to sensor irradiance.
+* The third stage of ISETCam simulates the encoding of light by an image sensor. 
 
-In this third stage of ISETCam, we simulate the encoding of light by an image sensor. Since the 1990s, image sensors have become increasingly sophisticated. They now comprise multiple components and a variety of architectures.  For example, nearly all sensors include an initial filter that regulates the general waveband (e.g., IR filters). Sensors, which are arrays of pixels, incorporate microlenses in front of the pixels.  They also incorporate color filters in front of the photodetectors. There may be just one or multiple photodetectors underneath the microlenses and filters.  The multiple photodetectors can be used for autofocus or for high dynamic range.
+Since the 1990s, image sensors have become increasingly sophisticated. They now comprise multiple components and a variety of architectures.  For example, nearly all sensors include an initial filter that regulates the general waveband (e.g., IR filters). Sensors, which are arrays of pixels, incorporate microlenses in front of the pixels.  They also incorporate color filters in front of the photodetectors. There may be just one or multiple photodetectors underneath the microlenses and filters.  The multiple photodetectors can be used for autofocus or for high dynamic range.
 
 The IR filter, color filters, and photodetector parameters as part of the sensor model. The sensor model accounts for both the geometric and electrical properties of the sensor. Sophisticated calculations with the microlens, however, are grouped with the advanced optics calculations in [ISET3d](https://github.com/ISET/iset3d/wiki). 
 
