@@ -29,8 +29,10 @@ sensor = sensorCompute(sensor,oi);
 ```
 
 We can
+```
 sensorWindow(sensor);
 ```
+
 <p align='center'>
 ![image](https://github.com/ISET/isetcam/assets/1837145/17bb3973-0cfc-4604-9f05-c13a95d06737)
 </p>
