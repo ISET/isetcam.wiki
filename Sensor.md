@@ -33,6 +33,8 @@ sensorWindow(sensor);
 ```
 ![image](https://github.com/ISET/isetcam/assets/1837145/2ac56e5b-ab3a-4066-ab5d-2a1baf38394f)
 
+The left side of the window shows the properties of the pixel, including its size, fill factor, electrical noise, and so forth.  The right side summarizes the properties of the sensor as a whole, including the number of pixels, color filter pattern, dark signal nonuniformity (DSNU), photoresponse nonuniformity (PRNU), and so forth.
+
 ## Sensor model
 To dive deeper into the sensor structure and its computations, visit the [Sensor model](Sensor-Model) page.
 
