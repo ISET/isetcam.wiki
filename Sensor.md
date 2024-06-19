@@ -71,8 +71,6 @@ In this case, we can confirm the new exposure time with a sensorGet.  (Notice th
 ans =
 
     50
-
->> 
 ```
 
 ## Sensor model
