@@ -60,7 +60,9 @@ We can control the sensor properties using sensorSet.  For example, to set the e
 ```
 >> sensor = sensorSet(sensor,'exp time',0.050);
 ```
-We can confirm the new exposure time with a sensorGet.  (Notice this time I specified the time unit).
+Notice that when we call sensorSet, we need the output to be the sensor structure.  
+
+In this case, we can confirm the new exposure time with a sensorGet.  (Notice this time I specified the time unit).
 >> sensorGet(sensor,'exp time','ms')
 
 ans =
@@ -71,7 +73,7 @@ ans =
 ```
 
 ## Sensor model
-There are many different parameters that we can get from the sensor.  There are many, but fewer, parameters that can be set.  For a deeper dive into the sensor structure and its computations, visit the [Sensor model](Sensor-Model) page.  You can also see the many example scripts and tutorials which can be found on the [Sensor Scripts and Tutorials Page](Sensor-tutorials-and-scripts) or by typing either t_sensor\<TAB\> or s_sensor\<TAB\> at the Matlab prompt.
+There are many different parameters that we can get from a sensor.  There are many, but fewer, parameters that can be set. For a deeper dive into the sensor structure and sensor computations, visit the [Sensor model](Sensor-Model) page.  You can also read many example scripts and tutorials on the [Sensor Scripts and Tutorials Page](Sensor-tutorials-and-scripts).  To see the sensor scripts and tutorials from the Matlab prompt, type either t_sensor\<TAB\> or s_sensor\<TAB\>.
 
 ## Human visual system
 
