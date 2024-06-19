@@ -16,21 +16,53 @@ ISETCam groups the IR filter, color filters, and photodetector parameters as par
 Like other fundamental ISETCam structures, the sensor is managed using several functions (sensorCreate, sensorCompute, sensorSet/Get, sensorWindow, sensorPlot). A large number of sensor\<TAB\> functions are implemented for analyzing sensor properties.  There are multiple [sensor tutorials and scripts](Sensor-tutorials-and-scripts) that illustrate various simulations.
 
 ## Sensor overview
-This code creates a simple scene and renders it through wavefront optics into a Sony IMX363 sensor model.
+This code creates a simple scene, renders it through wavefront optics, and then captures it using a Sony IMX363 sensor model.
 
 ```
-scene = sceneCreate; 
-scene = sceneSet(scene,'fov',10);
-oi = oiCreate('wvf'); 
-oi = oiCompute(oi,scene,'crop',true);
-sensor = sensorCreate('imx363'); 
-sensor = sensorSet(sensor,'fov',10,oi);
+scene = sceneCreate;    scene = sceneSet(scene,'fov',10);
+oi = oiCreate('wvf');   oi = oiCompute(oi,scene,'crop',true);
+sensor = sensorCreate('imx363');  sensor = sensorSet(sensor,'fov',10,oi);
 sensor = sensorCompute(sensor,oi);
 ```
 We can visualize the sensor data this way
 ```
 sensorWindow(sensor);
 ```
+There are many different sensor parameters stored in the sensor structure.  The data, meaning the voltage at each pixel, is stored inside the sensor.data slot.
+
+```
+>> sensor
+
+sensor = 
+
+  struct with fields:
+
+               name: 'imx363'
+               type: 'sensor'
+              pixel: [1×1 struct]
+               rows: 362
+               cols: 484
+           spectrum: [1×1 struct]
+               data: [1×1 struct]
+       sigmaGainFPN: 0.7000
+       gainFPNimage: []
+     sigmaOffsetFPN: 0
+     offsetFPNimage: []
+         analogGain: 0.2037
+       analogOffset: 0.0059
+       quantization: [1×1 struct]
+                cfa: [1×1 struct]
+              color: [1×1 struct]
+    integrationTime: 0.0134
+                 AE: 1
+                CDS: 0
+             chartP: []
+          noiseFlag: 2
+            etendue: [362×484 double]
+          noiseSeed: [1×1 struct]
+           metadata: [1×1 struct]
+```
+
 
 <img src="https://github.com/ISET/isetcam/assets/1837145/2ac56e5b-ab3a-4066-ab5d-2a1baf38394f" alt="sensor window">
 
