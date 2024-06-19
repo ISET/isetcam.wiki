@@ -71,8 +71,30 @@ sensor =
            metadata: [1×1 struct]
 ```
 
+To set or get the different sensor parameters we use sensorGet and sensorSet.  For example,
 
+```
+>> sensorGet(sensor,'pixel size','um')
 
+ans =
+
+    1.4000    1.4000
+```
+Or,
+```
+>> e = sensorGet(sensor,'electrons');
+>> size(e)
+
+ans =
+
+   362   484
+>> sensorGet(sensor,'size')
+
+ans =
+
+   362   484
+>> 
+```
 ## Sensor model
 To dive deeper into the sensor structure and its computations, visit the [Sensor model](Sensor-Model) page.
 
