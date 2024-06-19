@@ -25,6 +25,9 @@ sensor = sensorCreate('imx363');  sensor = sensorSet(sensor,'fov',10,oi);
 sensor = sensorCompute(sensor,oi);
 ```
 We can visualize the sensor data this way
+
+<img src="https://github.com/ISET/isetcam/assets/1837145/2ac56e5b-ab3a-4066-ab5d-2a1baf38394f" alt="sensor window">
+
 ```
 sensorWindow(sensor);
 ```
@@ -63,8 +66,6 @@ sensor =
            metadata: [1×1 struct]
 ```
 
-
-<img src="https://github.com/ISET/isetcam/assets/1837145/2ac56e5b-ab3a-4066-ab5d-2a1baf38394f" alt="sensor window">
 
 The left side of the window shows the properties of the pixel, including its size, fill factor, electrical noise, and so forth.  The right side summarizes the properties of the sensor as a whole, including the number of pixels, color filter pattern, dark signal nonuniformity (DSNU), photoresponse nonuniformity (PRNU), and so forth.
 
