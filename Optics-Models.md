@@ -2,7 +2,7 @@
 
 ***
 
-The ISETCam repository includes three types of optical models.  These are designed to work with planar surfaces, or equivalently objects at a relatively far distance. For more complex optical computations, that include depth of field and complex multi-element lenses, we use [ISET3d](https://github.com/ISET/iset3d/wiki). For many applications and experiments, the optical models in ISETCam are sufficient.  They are also almost always useful approximations.
+The ISETCam repository includes three types of optical models.  These are designed to work with planar surfaces, or equivalently objects at a relatively far distance. For more complex optical computations, that include depth of field and complex multi-element lenses, we use [ISET3d](https://github.com/ISET/iset3d/wiki). For many applications and experiments, the optical models in ISETCam are sufficient and almost always useful approximations.
 
 The most commonly used optical model (wvf) approximates the lens as shift-invariant, and the point spread function is defined by a wavefront aberration function.  A second model (ray trace) incorporates shift-varying point spread functions and geometric distortion.  We also include diffraction limited model (diffraction limited).  The diffraction limited model is shift invariant and corresponds to the case of an aberration free wavefront model. We retain this model because it is fast, but it is (slightly) less accurate.  The difference matters for high dynamic range scenes (e.g., nighttime driving).
 
