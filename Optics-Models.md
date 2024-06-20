@@ -1,4 +1,4 @@
-[OI scripts and tutorials](OI-tutorials-and-scripts)
+* [OI scripts and tutorials](OI-tutorials-and-scripts)
 
 ***
 
