@@ -6,10 +6,10 @@ The ip methods in ISETCam are mainly useful as a way to organize and carefully l
 
 The key ip routines are the same as for the other structures, ipCreate, ipCompute, ipSet/Get, ipWindow, and ipPlot.  We summarize the key concepts of the ip pipeline and the structure here.  
 
-For more, see the
+For more, see
 
-* [Image Processing Methods page](Image-Processing-Methods)
-* [Page of tutorials and scripts for image processing](Image-processing-tutorials-and-scripts).
+* [Image Processing Methods](Image-Processing-Methods)
+* [Tutorials and scripts for image processing](Image-processing-tutorials-and-scripts).
 
 ## IP Basics
 The simulation from a scene spectral radiance, through the optics, to a sensor, and then the image processing pipeline yields a rendered sRGB.  The code looks like this:
