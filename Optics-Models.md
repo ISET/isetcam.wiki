@@ -1,4 +1,4 @@
-Here is [a page of scripts and tutorials](OI-tutorials-and-scripts) about the optical image and optics.
+[OI scripts and tutorials](OI-tutorials-and-scripts)
 
 ***
 
