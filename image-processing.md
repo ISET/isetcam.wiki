@@ -25,6 +25,8 @@ We see the result in the ipWindow
 ipWindow(ip);
 ```
 
+<img src="https://github.com/ISET/isetcam/assets/1837145/dafd6610-5cfc-43bb-917d-26b1ef475efd">
+
 ![image](https://github.com/ISET/isetcam/assets/1837145/dafd6610-5cfc-43bb-917d-26b1ef475efd)
 
 Key ip parameters on the right.  
