@@ -1,27 +1,48 @@
+The [this link](OI-tutorials-and-scripts) takes you to a page of scripts and tutorials that illustrate optical image calculations.
+
+***
+
 The base ISETCam repository includes three types of optical models.  These are designed to work with planar surfaces, or objects at a distance. For more complex optics, including depth of field and multi-element lenses, we use [ISET3d](https://github.com/ISET/iset3d/wiki). For many applications, the optical models in ISETCam are sufficient.
 
 The most commonly used optical model (wvf) approximates the lens as shift-invariant, and the point spread function is defined by a wavefront aberration function.  A second model (ray trace) incorporates shift-varying point spread functions and geometric distortion.  For backwards compatibility, we retain a diffraction limited model.  That optics model is a subset of the general wavefront model.  It is faster, but less accurate.
 
 ## Optics
-The relationship between the radiance and irradiance images is defined by the properties of the optics.  The optics structure is a slot within the optical image structure.  The optics slot has slightly different properties depending on the optics model.  Here is the slot for the diffraction limited model.
+The optics transforms the scene radiance into the irradiance at the sensor, which we call the optical image (oi). The oi structure contains general information about the optical image.
+```
+>> oi = oiCreate('wvf')
+
+oi = 
+
+  struct with fields:
+
+             type: 'opticalimage'
+             name: 'default'
+         metadata: []
+         diffuser: [1×1 struct]
+         spectrum: [1×1 struct]
+           optics: [1×1 struct]
+    computeMethod: 'opticspsf'
+ 
+```
+The information about the imaging lens optics is in oi.optics. Here is the optics slot for this wavefront defined, shift-invariant optics
 
 ```
-oi.optics
+>> oi.optics
 
 ans = 
 
   struct with fields:
 
              type: 'optics'
-             name: 'standard (1/4-inch)'
-            model: 'diffractionlimited'
-          fNumber: 4
+             name: 'wvf'
+          offaxis: 'cos4th'
+       vignetting: 0
+              wvf: [1×1 struct]
+            model: 'shiftinvariant'
+          fNumber: 4.0000
       focalLength: 0.0039
               OTF: [1×1 struct]
     transmittance: [1×1 struct]
-          offaxis: 'cos4th'
-       vignetting: 0
-           cos4th: [1×1 struct]
 ```
 
 To access the parameters of the optics, you can use oiGet('<optics parameter name>'), such as
@@ -33,13 +54,6 @@ ans =
 
      4
 ```
-The [this link](OI-tutorials-and-scripts) takes you to a page of scripts and tutorials that illustrate optical image calculations.
-
-## Types of optics
-
-The optics are an essential part of the image systems simulation. We provide a quick overview here, and then link out to separate pages for more detailed information.
-
-
 
 ### Shift-invariant optics - wavefront aberrations
 
