@@ -27,11 +27,9 @@ ipWindow(ip);
 
 <img src="https://github.com/ISET/isetcam/assets/1837145/dafd6610-5cfc-43bb-917d-26b1ef475efd">
 
-![image](https://github.com/ISET/isetcam/assets/1837145/dafd6610-5cfc-43bb-917d-26b1ef475efd)
+The key ip parameters are shown on the right. In this case, beyond some of the earlier examples, the parameters include the names of methods that are used to perform the image processing.  For example, the demosaicking method or the method for converting from sensor space to the internal color space.
 
-Key ip parameters on the right.  
-
-The image processing parameters can be controlled programmatically with the ipSet and ipGet commands.  For example,
+As usual, the image processing parameters can be controlled programmatically with the ipSet and ipGet commands.  For example,
 ```
 >> ipGet(ip,'demosaic method')
 
@@ -56,6 +54,15 @@ ans =
 >> 
 ```
 
+There are also many plotting functions and functions for analyzing image quality metrics.
+
+```
+ipPlot(ip,'horizontal line',[1 160]);
+```
+
+![image](https://github.com/ISET/isetcam/assets/1837145/339c92e8-59a6-4b05-8c68-7c610a30bfb8)
+
 For a deeper dive, go to the [Image Processing Methods](Image-Processing-Methods) page.  There are many examples of using the ip methods on the [page of tutorials and scripts for image processing](Image-processing-tutorials-and-scripts).
+
 
 
