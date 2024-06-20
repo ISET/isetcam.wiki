@@ -19,7 +19,13 @@ We see the result in the ipWindow
 ```
 ipWindow(ip);
 ```
-Key ip parameters on the right.  The can be controlled programmatically with the ipSet and ipGet commands.  For example,
+## Displays and image quality metrics
+
+![image](https://github.com/ISET/isetcam/assets/1837145/dafd6610-5cfc-43bb-917d-26b1ef475efd)
+
+Key ip parameters on the right.  
+
+The image processing parameters can be controlled programmatically with the ipSet and ipGet commands.  For example,
 ```
 >> ipGet(ip,'demosaic method')
 
@@ -44,10 +50,7 @@ ans =
 >> 
 ```
 
-## Displays and image quality metrics
-
-![image](https://github.com/ISET/isetcam/assets/1837145/dafd6610-5cfc-43bb-917d-26b1ef475efd)
-
+For a deeper dive see the [image processing methods page](image-processing-methods).  
 
 
 
