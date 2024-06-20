@@ -8,7 +8,7 @@ The key ip routines are the same as for the other structures, ipCreate, ipComput
 
 For more, see the
 
-* [Image Processing Methods page](Image-Processing-Methods) page
+* [Image Processing Methods page](Image-Processing-Methods)
 * [Page of tutorials and scripts for image processing](Image-processing-tutorials-and-scripts).
 
 ## IP Basics
