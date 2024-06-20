@@ -1,4 +1,5 @@
-[Scripts for Optical Image and Optics](OI-tutorials-and-scripts)
+* [Scripts for Optical Image and Optics](OI-tutorials-and-scripts)
+* [Optics Models page](Optics-Models)
 
 ***
 ## Optical Image (oi Prefix) fundamentals
