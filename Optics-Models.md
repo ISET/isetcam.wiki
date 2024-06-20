@@ -1,28 +1,33 @@
-The [this link](OI-tutorials-and-scripts) takes you to a page of scripts and tutorials that illustrate optical image calculations.
+Here is [a page of scripts and tutorials](OI-tutorials-and-scripts) about the optical image and optics.
 
 ***
 
-The base ISETCam repository includes three types of optical models.  These are designed to work with planar surfaces, or objects at a distance. For more complex optics, including depth of field and multi-element lenses, we use [ISET3d](https://github.com/ISET/iset3d/wiki). For many applications, the optical models in ISETCam are sufficient.
+The ISETCam repository includes three types of optical models.  These are designed to work with planar surfaces, or equivalently objects at a relatively far distance. For more complex optical computations, that include depth of field and complex multi-element lenses, we use [ISET3d](https://github.com/ISET/iset3d/wiki). For many applications and experiments, the optical models in ISETCam are sufficient.  They are also almost always useful approximations.
 
-The most commonly used optical model (wvf) approximates the lens as shift-invariant, and the point spread function is defined by a wavefront aberration function.  A second model (ray trace) incorporates shift-varying point spread functions and geometric distortion.  For backwards compatibility, we retain a diffraction limited model.  That optics model is a subset of the general wavefront model.  It is faster, but less accurate.
+The most commonly used optical model (wvf) approximates the lens as shift-invariant, and the point spread function is defined by a wavefront aberration function.  A second model (ray trace) incorporates shift-varying point spread functions and geometric distortion.  We also include diffraction limited model (diffraction limited).  The diffraction limited model is shift invariant and corresponds to the case of an aberration free wavefront model. We retain this model because it is fast, but it is (slightly) less accurate.  The difference matters for high dynamic range scenes (e.g., nighttime driving).
 
 ## Optics
-The optics transforms the scene radiance into the irradiance at the sensor, which we call the optical image (oi). The oi structure contains general information about the optical image.
+The optics of the imaging lens transforms the scene radiance into the irradiance at the sensor surface. We call this the optical image (oi). The oi structure contains information about the optical image and the optics.
 ```
->> oi = oiCreate('wvf')
+>> scene = sceneCreate; oi = oiCreate('wvf'); oi = oiCompute(oi,scene,'crop',true);
+>> oi
 
 oi = 
 
   struct with fields:
 
              type: 'opticalimage'
-             name: 'default'
+             name: 'Macbeth (D65)'
          metadata: []
          diffuser: [1×1 struct]
          spectrum: [1×1 struct]
            optics: [1×1 struct]
     computeMethod: 'opticspsf'
- 
+         wAngular: 10.0321
+             data: [1×1 struct]
+         depthMap: [80×120 double]
+
+>> 
 ```
 The information about the imaging lens optics is in oi.optics. Here is the optics slot for this wavefront defined, shift-invariant optics
 
