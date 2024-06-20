@@ -11,8 +11,6 @@ For more, see the
 * [Image Processing Methods page](Image-Processing-Methods) page
 * [Page of tutorials and scripts for image processing](Image-processing-tutorials-and-scripts).
 
-
-
 ## IP
 The calculation from a scene all the way through the image processing pipeline to a rendered sRGB image looks like this
 ```
@@ -26,7 +24,6 @@ We see the result in the ipWindow
 ```
 ipWindow(ip);
 ```
-## Displays and image quality metrics
 
 ![image](https://github.com/ISET/isetcam/assets/1837145/dafd6610-5cfc-43bb-917d-26b1ef475efd)
 
