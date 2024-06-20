@@ -5,6 +5,14 @@ The ISETCam image Processing  structure (ip) is organized like the other importa
 The ip methods in ISETCam are mainly useful as a way to organize and carefully label the critical image processing steps. The ip routines also support many of the image quality metrics people use to measure the spatial and color quality of images.
 
 The key ip routines are the same as for the other structures, ipCreate, ipCompute, ipSet/Get, ipWindow, and ipPlot.  We summarize the key concepts of the ip pipeline and the structure here.  
+
+For more, see the
+
+* [Image Processing Methods page](Image-Processing-Methods) page
+* [Page of tutorials and scripts for image processing](Image-processing-tutorials-and-scripts).
+
+
+
 ## IP
 The calculation from a scene all the way through the image processing pipeline to a rendered sRGB image looks like this
 ```
