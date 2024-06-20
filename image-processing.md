@@ -54,7 +54,7 @@ ans =
 >> 
 ```
 
-There are also many plotting functions and functions for analyzing image quality metrics.
+There are also many plotting functions and functions for analyzing image quality metrics, including the ISO 12233 standard for the slanted edge, CIELAB, Spatial CIELAB, and noise.  Here is an example.
 
 ```
 ipPlot(ip,'horizontal line',[1 160]);
