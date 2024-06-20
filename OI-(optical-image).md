@@ -46,7 +46,7 @@ The RGB image shown in the oiWindow is computed from the spectral irradiance by 
 
 To learn more about how we represent displays see the [ISETCam displays](Display) section. Read about the [sRGB standard on Wikipedia](https://en.wikipedia.org/wiki/SRGB).
 
-To learn more about the optical calculations, continue to [the Optics Models page](Optics-Models).
+* [Optics Models page](Optics-Models).
 
 ### ISET3d
 
