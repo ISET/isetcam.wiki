@@ -73,7 +73,11 @@ Read more on the [Wavefront optics page](Optics-wavefront).
 
 ### Shift-variant optics - Ray tracing
 
-For many optical systems, the point spread function varies significantly with both wavelength and position in the visual field.  We have a computational method ('ray trace') that works for these lenses when we have a lens description.  Typically, these can be obtaine from lens designer programs, such as Code V or Zemax.  For example, we have a Zemax macro that produces a large number of point spread functions along with a description of the geometric distortion and the relative illumination of the model lens.  ISETCam (rtImagePSFFieldHeight) imports these data into the optics and uses them for the oiCompute calculation.  We have validated that the ISETCam import of the Zemax data produces a rendered image that matches the one calculated using Zemax directly.  And recently, we have built a similar macro for Code V.
+When analyzing a real lens, the point spread function varies both with wavelength and visual field position.  These variations will be present even when imaging a planar surface. To account for these variations, we use the ray trace lens model.
+
+The 'ray trace' is usually applied when we have a lens description in a lens designer programs, such as Code V or Zemax. We have a Zemax macro that produces a large number of point spread functions as well as the geometric distortion and relative illumination of the lens model. ISETCam (rtImagePSFFieldHeight) imports the output data from the Zemax macro into the ISETCam optics ray trace structure. The oiCompute function uses these parameters for the computation. We have validated that the ISETCam import of the Zemax data produces a rendered image that matches the one calculated using Zemax directly.  Recently, we have built a similar macro for Code V.
+
+[Zemax and Code V Macros](Zemax-CodeV-Macros)
 
 Read more on the [Ray trace optics page](Optics-raytrace).
 
