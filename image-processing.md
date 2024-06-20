@@ -11,23 +11,21 @@ For more, see the
 * [Image Processing Methods page](Image-Processing-Methods) page
 * [Page of tutorials and scripts for image processing](Image-processing-tutorials-and-scripts).
 
-## IP
-The calculation from a scene all the way through the image processing pipeline to a rendered sRGB image looks like this
+## IP Basics
+The simulation from a scene spectral radiance, through the optics, to a sensor, and then the image processing pipeline yields a rendered sRGB.  The code looks like this:
 ```
 scene = sceneCreate; scene = sceneSet(scene,'fov',10);
 oi = oiCreate('wvf'); oi = oiCompute(oi,scene,'crop',true);
-sensor = sensorCreate('imx363'); sensor = sensorSet(sensor,'fov',10,oi);
-sensor = sensorCompute(sensor,oi);
+sensor = sensorCreate('imx363'); sensor = sensorSet(sensor,'fov',10,oi); sensor = sensorCompute(sensor,oi);
 ip = ipCreate; ip = ipCompute(ip,sensor);
 ```
-We see the result in the ipWindow
+We can visualize the result in the ipWindow
 ```
 ipWindow(ip);
 ```
-
 <img src="https://github.com/ISET/isetcam/assets/1837145/dafd6610-5cfc-43bb-917d-26b1ef475efd">
 
-The key ip parameters are shown on the right. In this case, beyond some of the earlier examples, the parameters include the names of methods that are used to perform the image processing.  For example, the demosaicking method or the method for converting from sensor space to the internal color space.
+The key ip parameters are on the right side of the window. Beyond some of the earlier examples, the ip parameters include the names of methods that are used in the image processing.  For example, the demosaicking method and the method for converting from sensor space to the internal color space are both shown.
 
 As usual, the image processing parameters can be controlled programmatically with the ipSet and ipGet commands.  For example,
 ```
