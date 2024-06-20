@@ -48,6 +48,7 @@ ans =
       focalLength: 0.0039
               OTF: [1×1 struct]
     transmittance: [1×1 struct]
+           cos4th: [1×1 struct]
 ```
 
 To access the parameters of the optics, you can use oiGet('<optics parameter name>'), such as
