@@ -69,7 +69,7 @@ In the spectral irradiance calculations, wavefront aberrations are converted int
 
 Wavefront aberrations are particularly helpful when modeling the properties of the human eye, on axis. Many investigators use adaptive optics to measure these aberrations, and we take advantage of these data in the [ISETBio toolbox](https://github.com/isetbio/isetbio/wiki).
 
-Read more on the [Wavefront optics page](Optics-wavefront).
+* [Wavefront optics page](Optics-wavefront).
 
 ### Shift-variant optics - Ray tracing
 
@@ -77,9 +77,8 @@ When analyzing a real lens, the point spread function varies both with wavelengt
 
 The 'ray trace' is usually applied when we have a lens description in a lens designer programs, such as Code V or Zemax. We have a Zemax macro that produces a large number of point spread functions as well as the geometric distortion and relative illumination of the lens model. ISETCam (rtImagePSFFieldHeight) imports the output data from the Zemax macro into the ISETCam optics ray trace structure. The oiCompute function uses these parameters for the computation. We have validated that the ISETCam import of the Zemax data produces a rendered image that matches the one calculated using Zemax directly.  Recently, we have built a similar macro for Code V.
 
-[Zemax and Code V Macros](Zemax-CodeV-Macros)
-
-Read more on the [Ray trace optics page](Optics-raytrace).
+* [Zemax and Code V Macros](Zemax-CodeV-Macros)
+* [Ray trace optics page](Optics-raytrace).
 
 ### Shift-invariant optics - diffraction
 
@@ -87,4 +86,4 @@ Many evaluations use a simple approximation of the scene and optics. The scene i
 
 There is an important special case of the perfect, shift-invariant lens with a circular aperture.  Perfect optics is called diffraction-limited optics[See this Airy Disk tutorial](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_opticsAiryDisk.html).  The wavelength-dependent point spread function (PSF) of a diffraction-limited lens with circular optics can be calculated from a formula that depends only on the f-number (ratio of focal length to aperture diameter).  This lens model is often used for fast, approximate, calculations.
 
-Read more on the [Diffraction limited optics page](Optics-diffractionlimited).
+* [Diffraction limited optics page](Optics-diffractionlimited).
