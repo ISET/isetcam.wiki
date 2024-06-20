@@ -16,8 +16,10 @@ The simulation from a scene spectral radiance, through the optics, to a sensor, 
 ```
 scene = sceneCreate; scene = sceneSet(scene,'fov',10);
 oi = oiCreate('wvf'); oi = oiCompute(oi,scene,'crop',true);
-sensor = sensorCreate('imx363'); sensor = sensorSet(sensor,'fov',10,oi); sensor = sensorCompute(sensor,oi);
-ip = ipCreate; ip = ipCompute(ip,sensor);
+sensor = sensorCreate('imx363'); sensor = sensorSet(sensor,'fov',10,oi); 
+sensor = sensorCompute(sensor,oi);
+ip = ipCreate; 
+ip = ipCompute(ip,sensor);
 ```
 We can visualize the result in the ipWindow
 ```
