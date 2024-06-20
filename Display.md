@@ -2,7 +2,7 @@
 [Display tutorials and scripts](https://github.com/ISET/isetcam/wiki/Display-tutorials-and-scripts)
 
 ## Overview
-ISETCam is designed to evaluate image system components and overall image processing quality. To measure the quality of an RGB image, it is essential to calculate how the image would appear on the physical display devices. After all, nobody looks directly at RGB values - these values are displayed and the eye responds to the spectral radiance distribution.  Hence, it is critical to have models of displays to achieve our goal of quantifying image systems quality.
+ISETCam has tools to evaluate image system components and overall image processing quality. To measure the quality of an RGB image, it is essential to calculate how the image would appear on a display device. After all, nobody looks directly at RGB values - they are always displayed and the eye responds to the spectral radiance distribution.  Hence, the display model must be part of simulation. 
 
 <p align="center">
 <img src="https://github.com/iset/isetcam/wiki/images/displayMCC.png" width="620" height="260">
