@@ -1,5 +1,5 @@
-[Sensor Scripts and Tutorials](Sensor-tutorials-and-scripts)
-
+* [Sensor Scripts and Tutorials](Sensor-tutorials-and-scripts)
+* [Sensor model](Sensor-Model)
 ***
 
 ## Overview
