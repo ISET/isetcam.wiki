@@ -8,4 +8,6 @@
 * ISO12233
 * PSNR, SSIM
 * D-CIELAB
+* SQRI
+* Acutance
 
