@@ -10,4 +10,5 @@
 * D-CIELAB
 * SQRI
 * Acutance
+* vSNR
 
