@@ -1,4 +1,7 @@
-* [OI scripts and tutorials](OI-tutorials-and-scripts)
+* [OI scripts and tutorials](OI-tutorials-and-scripts).
+* [Wavefront optics page](Optics-wavefront).
+* [Ray trace optics page](Optics-raytrace).
+* [Diffraction limited optics page](Optics-diffractionlimited).
 
 ***
 
