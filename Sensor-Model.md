@@ -21,4 +21,9 @@ The sensorCompute also must account for
 Finally, it must account for the spatial nonuniformity of the pixels across the sensor array (DSNU, PRNU)
 
 ## Built-in sensor models
-Include examples of IMX363, IMX490, Microlens dual pixel concepts.  
+Include examples of 
+
+* Sony IMX363, IMX490
+* microlens dual pixel
+* Lightfield sensors
+* Automotive sensor models
