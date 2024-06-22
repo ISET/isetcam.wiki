@@ -1,5 +1,5 @@
-[Sensor Noise](Sensor-noise-model)
-[Sensor color filter array](Sensor-color-filter-array)
+* [Sensor Noise](Sensor-noise-model)
+* [Sensor color filter array](Sensor-color-filter-array)
 
 ***
 The sensorCompute() function takes the sensor and optical image as inputs
