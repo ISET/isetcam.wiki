@@ -1,5 +1,5 @@
-[Metrics tutorials and scripts]()
-[Spatial CIELAB](Spatial-cielab)
+* [Metrics tutorials and scripts](Metrics-tutorials-and-scripts)
+* [Spatial CIELAB](Spatial-cielab)
 
 ***
 
