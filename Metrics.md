@@ -3,12 +3,17 @@
 
 ***
 
+Color metrics
 * CIELAB
 * Spatial CIELAB (S-CIELAB)
-* ISO12233
-* PSNR, SSIM
 * D-CIELAB
+
+Spatial metrics
+* ISO12233
+* SSIM
 * SQRI
 * Acutance
-* vSNR
 
+Signal-to-noise metrics
+* PSNR
+* vSNR
