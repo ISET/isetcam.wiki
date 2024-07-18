@@ -8,5 +8,5 @@ We have extracted geometric distortion, relative illumination and PSFs from two 
 
 More to come here.
 
-[Back to Optics Model Page](https://github.com/ISET/isetcam/wiki/Optics-Models)
-[Back to Optical Image Page](https://github.com/ISET/isetcam/wiki/Optical image)
+* [Back to Optics Model Page](Optics-Models)
+* [Back to Optical Image Page](OI-(optical-image))
