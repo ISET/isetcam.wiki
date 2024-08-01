@@ -1,7 +1,6 @@
 
 * [Wavefront tutorial](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_wvfOverview.html)
 * [Zernike tutorial](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_wvfZernike.html)
-* [Optics model page](Optics-Models)
 
 ***
 
