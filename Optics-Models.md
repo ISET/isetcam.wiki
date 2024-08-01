@@ -66,7 +66,9 @@ ans =
 
 ### Shift-invariant optics - wavefront aberrations
 
-Deviations from ideal are typically described by the optics' wavefront aberrations, and ISETCam implements shift-invariant optics using wavefront aberrations. There are a large number of functions to create, set, get, and plot the wavefront representations (wvf<functions>), and these are at the heart of the shift-invariant optical calculations. The wavefront aberrations are described using the international standard Zernike polynomial representations, which includes aberrations with specific labels such as defocus, coma, and different types of astigmatism.
+ISETCam implements shift-invariant optics by specifying wavefront aberrations of the lens at a circular exit pupil. These are represented using the classical [Zernike polynomial representation](https://en.wikipedia.org/wiki/Zernike_polynomials) over the disk.  
+
+There are a large number of functions to create, set, get, and plot the wavefront representations (wvf<functions>), and these are at the heart of the shift-invariant optical calculations. The wavefront aberrations are described using the international standard Zernike polynomial representations, which includes aberrations with specific labels such as defocus, coma, and different types of astigmatism.
 
 In the spectral irradiance calculations, wavefront aberrations are converted into a point spread function. The PSF is convolved with the spectral radiance. The implementation requires paying attention to the details of the sampling rate for the scene spectral radiance. There are many tutorials and examples of these calculations in the ISETCam toolbox.  
 
