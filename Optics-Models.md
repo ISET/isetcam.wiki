@@ -1,6 +1,6 @@
 * [OI scripts and tutorials](OI-tutorials-and-scripts).
 * [Shift-invariant optics page](Optics-shift-invariant).
-* [Ray trace optics page](Optics-raytrace).
+* [Shift variant optics page](Optics-raytrace).
 
 ***
 
