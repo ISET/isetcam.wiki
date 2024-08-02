@@ -1,3 +1,8 @@
+
+[Optics Model page](Optics-Model)
+
+***
+
 The ray trace implementation in ISETCam will be renamed, shift-varying.  The true ray trace calculations are implemented in the ISET3d repository, which uses PBRT to compute the actual ray trace calculations given a scene and a lens.
 
 The ISETCam computation is a half-measure.  It assumes the user has extracted the geometric distortion and the relative illumination from a lens design program.  The user must also extract a set of point spread functions (PSFs) as a function of wavelength and field height. 
