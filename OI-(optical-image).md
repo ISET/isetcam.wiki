@@ -50,11 +50,11 @@ To learn more about how we represent displays see the [ISETCam displays](Display
 
 ### ISET3d
 
-Up to this point, we have only described calculations for a planar scene, or equivalently for a scene in which all the objects are far away. For many scenes the three-dimensional nature is important. To model how the three-dimensional scene radiance is converted to the irradiance at the sensor surface we developed [ISET3d](https://github.com/ISET/iset3d/wiki), and more recently ISET3d-tiny, which will replace the bloated ISET3d.  
+Up to this point, we have only described calculations for a planar scene, or equivalently for a scene in which all the objects are far away. For many applications the three-dimensional nature of the scene can be important, say if you are interested in depth of field effects (e.g., Bokeh). To accurately model how the three-dimensional scene radiance is converted to the irradiance at the sensor surface, we developed [ISET3d](https://github.com/ISET/iset3d/wiki), and more recently ISET3d-tiny which will replace the bloated ISET3d.  
 
-The ISET3d software takes 3D graphics models as inputs, allows the user to specify multi-element lenses, and then uses Physically Based Ray Tracing (PBRT) to trace rays in the 3D scene to the spectral irradiance at the sensor surface. 
+The ISET3d software takes 3D graphics models as inputs, allows the user to specify multi-element lenses.  The software uses Physically Based Ray Tracing (PBRT) to trace rays in the 3D scene to the spectral irradiance at the sensor surface. The ray tracing correctly handles three-dimensional effects, including occlusions and depth of field.
 
 We have implemented many tools, including features in PBRT, to coordinate this ray tracing with ISETCam.  The software includes functions and data, including lens models, to simulate fairly complex optics and sensors. It includes methods to place microlenses at the sensor surface to model advanced camera designs, such as dual pixel autofocus and light field cameras. 
 
-Because these calculations are complex and somewhat specialize, the ISET3d software requires a much more complex hardware configuration and data management.  For that reason we separated the code into its own separate repository [ISET3d](https://github.com/ISET/iset3d/wiki).  When it is installed, the ISET3d toolbox can be used to calculate ISET scenes and optical images, and it works with both ISETCam and ISETBio.
+These calculations are complex and somewhat specialized.  Thus, ISET3d software benefits from advanced hardware (GPUs) and data management of the many graphics assets.  For that reason we separated the code into its own separate repository [ISET3d](https://github.com/ISET/iset3d/wiki) and more recently iset3d-tiny.  The ISET3d toolbox can be used to calculate ISET scenes and optical images. It works smoothly with both ISETCam and ISETBio.
 
