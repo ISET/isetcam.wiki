@@ -2,11 +2,11 @@
 * [Optics Models page](Optics-Models)
 
 ***
-## Optical Image (oi Prefix) fundamentals
+## Optical Image
 
-ISETCam uses the term **_optical image_** to describe the the light that has passed through the optics and is incident at the sensor surface. This light is also called the spectral irradiance at the sensor surface. We use the letters 'oi*' to begin the name of many functions that operate on the optical image. This includes the basic functions oiCreate, oiSet/Get, oiCompute, oiWindow, and oiPlot. 
+ISETCam uses the term **_optical image_** to describe the the light that has passed through the optics and is incident at the sensor surface. This light is also called the spectral irradiance at the sensor surface. We use 'oi*' to denote the functions that operate on the optical image. As far all ISETCam functions, the basic functions are: oiCreate, oiSet/Get, oiCompute, oiWindow, and oiPlot. 
 
-These lines of code create a scene and optical image structures.  They then compute the irradiance and render it in a window.
+These following code snippet creates a scene and optical image.  It then displays the optical image in a window.
 
 ```
 scene = sceneCreate;
@@ -21,11 +21,11 @@ oiWindow(oi);
 
 Typing 'oi\<TAB\>' into the Matlab command prompt will bring up a large number of functions. You can find a large number of scripts and tutorials that compute, plot and derive properties of the optical image.
 
-The scene spectral **radiance** is measured in units of photons/sec/sr/nm/m^2. The optical image spectral **irradiance** is defined in terms of photons/sec/nm/m^2.  
+The scene spectral **radiance** is measured in units of photons/sec/sr/nm/m^2. The optical image spectral **irradiance** is defined with units of photons/sec/nm/m^2.  
 
 ## Optical Image (oi) data are spectral
 
-The image shown in an oiWindow is, of course, an RGB image.  But the oi data represented in the software are spectral.  For example, when we invoke oiPlot to show the data on the 63rd row of an optical image, the following images appear on the screen:
+The image shown in an oiWindow is, of course, an RGB image.  The image is a visual represetation of the oi spectral data. We can address the spectral data in many ways. For example, when we invoke oiPlot to show the data on the 63rd row of an optical image, the following images appear on the screen:
 
 ```
 thisRow = 63; oiPlot(oi,'irradiance hline',[1 thisRow]);
@@ -36,8 +36,6 @@ thisRow = 63; oiPlot(oi,'irradiance hline',[1 thisRow]);
 </p>
 
 The white line in the oiWindow shows which line is plotted.  The mesh in the plot window shows the spectral irradiance (quanta/sec/nm/m2) as a function of position on the sensor surface (microns).  This line is plotted through the gray-series in the chart, and for this line the spectral irradiance curves in each of the gray patches are mostly just scaled copies of one another.
-
-## Optical Image (oi) rendering
 
 The RGB image shown in the oiWindow is computed from the spectral irradiance by converting the spectral irradiance into an RGB image:
 
