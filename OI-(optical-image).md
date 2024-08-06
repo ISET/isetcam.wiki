@@ -35,9 +35,9 @@ thisRow = 63; oiPlot(oi,'irradiance hline',[1 thisRow]);
 <img src="https://github.com/iset/isetcam/wiki/images/oiWindowSpectral.png" width="660" height="220">
 </p>
 
-The white line in the oiWindow shows which line is plotted.  The mesh in the plot window shows the spectral irradiance (quanta/sec/nm/m2) as a function of position on the sensor surface (microns).  This line is plotted through the gray-series in the chart, and for this line the spectral irradiance curves in each of the gray patches are mostly just scaled copies of one another.
+The white line in the oiWindow shows which line is plotted - a line through the gray-series of the chart.  The height of the mesh shows the spectral irradiance (quanta/sec/nm/m^2).  It is plotted as a function of position on the sensor surface (microns) and wavelength (nanometers).  For this line the spectral irradiance of the gray patches are mainly scaled copies of one another, from light to dark.
 
-The RGB image shown in the oiWindow is computed from the spectral irradiance by converting the spectral irradiance into an RGB image:
+The RGB image shown in the oiWindow is computed from the spectral irradiance by converting the spectral irradiance into an sRGB image:
 
 * The spectral irradiance data are converted to CIE XYZ values (see ieXYZFromPhotons).  
 * The RGB values in the window are computed from XYZ by assuming the user is viewing a standard sRGB display (xyz2srgb).  
