@@ -4,9 +4,11 @@
 
 ***
 
-The ISETCam repository includes three types of optical models.  These are designed to work with planar surfaces, or equivalently objects at a relatively far distance. For more complex optical computations, that include depth of field and complex multi-element lenses, we use [ISET3d](https://github.com/ISET/iset3d/wiki). For many applications and experiments, the optical models in ISETCam are sufficient and almost always useful approximations.
+ISETCam includes two basic optical models.  These are designed to work with planar surfaces, or equivalently objects at a relatively far distance. For many applications and experiments, the optical models in ISETCam are sufficient and almost always useful approximations. For more complex optical computations, that include depth of field and complex multi-element lenses, we use [ISET3d](https://github.com/ISET/iset3d/wiki) (or iset3d-tiny). 
 
-The most commonly used ISETCam optical model (wvf) approximates the lens as shift-invariant, and the point spread function is defined by a wavefront aberration function.  A second model (ray trace) incorporates shift-varying point spread functions and geometric distortion.  We also include diffraction limited model (diffraction limited).  The diffraction limited model is shift invariant and corresponds to the case of an aberration free wavefront model. We retain this model because it is fast, but its implementation is (slightly) less accurate. The difference matters for high dynamic range scenes (e.g., nighttime driving).
+The most commonly used ISETCam optical model (wvf) approximates the optics as shift-invariant. The wavelength-dependent point spread function is defined by its wavefront aberration function, which is stored in the optics. We also include a special case of the shift-invariant model:  the diffraction limited lens (diffraction limited).  The diffraction limited model corresponds to the case of an aberration free wavefront model. We retain this model because it is fast, but its implementation is (slightly) less accurate. The difference between the wvf and diffraction limited models matters for high dynamic range scenes (e.g., nighttime driving).
+
+A second model (ray trace) adds some complexity. This is a shift-varying model in which the wavelength-dependent point spread function changes with field height.  The ray trace model also permits calculating lens geometric distortion. The data for the shift-varying model are typically extracted from lens design software, such as Zemax or Code V.
 
 ## Optics
 The optics of the imaging lens transforms the scene radiance into the irradiance at the sensor surface. We call this the optical image (oi). The oi structure contains information about the optical image and the optics.
