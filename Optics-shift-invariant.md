@@ -11,9 +11,11 @@ In general, the PSF depends on the location of the point in the scene, both its 
 ## ISETCam stores the shit-invariant PSF as a wavefront function
 The PSF is a property of the optics, and thus we describe it with parameters in the optics structure.  Over time, we have stored different representations. Starting in 2024, we began to rely on storing this information using wavefront aberrations.  We describe the representation here. For a review of why we evolved to use this format is explained in the page on [PSF representations](ISETCam-PSF-representations).
 
-The PSF is stored in the optics struct. Wavefront aberrations are described using the international standard Zernike polynomial representations, which includes aberrations with specific labels such as defocus, coma, and different types of astigmatism.  The value of using these polynomials is that we can use their continuous form to create a PSF that is properly sampled in space for the resolution of the scene or optical image (BW to say more here).
+The PSF is not stored directly in the **optics** struct, but it can be computed from the parameters of the optics. We store the wavefront aberration of the lens, described using the international standard Zernike polynomial representations. The different polynomial coefficients correspond to aberrations with specific labels such as defocus, coma, and different types of astigmatism.  We can compute the PSF from these polynomial coefficients, and this is done in oiCompute().
 
-In the spectral irradiance calculations, wavefront aberrations are converted into a point spread function. The PSF is convolved with the spectral radiance. The implementation requires paying attention to the details of the sampling rate for the scene spectral radiance. There are many tutorials and examples of these calculations in the ISETCam toolbox.  
+The value of using the polynomial representations is that they are continuous.  Thus, we can start with them and create a PSF that is properly sampled in space for the resolution of the scene or optical image (BW to say more here).  If we store the PSF, we need to pick a spatial sampling resolution, and that may not be appropriate for a specific scene's spatial resolution.
+
+In the spectral irradiance calculations within oiCompoute, the wavefront aberrations are converted into a point spread function. The PSF is convolved with the spectral radiance. The implementation requires paying attention to the details of the sampling rate for the scene spectral radiance. There are many tutorials and examples of these calculations in the ISETCam toolbox.  
 
 ## Diffraction limited
 
