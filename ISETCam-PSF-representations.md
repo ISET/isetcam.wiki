@@ -1,6 +1,6 @@
 
-[Optics Model Page](Optics-Models)
-[Optics Shift Invariant](Optics-shift-invariant)
+* [Optics Model Page](Optics-Models)
+* [Optics Shift Invariant](Optics-shift-invariant)
 
 ## Notes
 
