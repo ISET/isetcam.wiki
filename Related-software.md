@@ -7,10 +7,9 @@ We view ISETCam (or ISETBio) as fundamental repositories, essential the base lib
 * [ISETHyperspectral](https://github.com/ISET/isethyperspectral) - Methods for managing hyperspectral data, used to build the hyper- and multi-spectral databases
 * [ISETFluorescence](https://github.com/ISET/isetfluorescence/wiki) - Modeling fluorescent materials, particularly for biological applications
 
-### Other languages
+### Python in Matlab
 
-In some cases we require Python packages to run.  These have been used for HDR simulations (isethdrsensor), and possibly other cases.  We recommend using the miniconda installation methods to create virtual environments.  Here are some installation suggestions
-
+In some cases we require Python. For example, these have been used for HDR simulations [isethdrsensor](https://github.com/ISET/isethdrsensor), We recommend using the miniconda installation methods to create virtual environments.  Here are some installation suggestions
 
 Creating a Python environment from a mac terminal
 
