@@ -6,3 +6,28 @@ We view ISETCam (or ISETBio) as fundamental repositories, essential the base lib
 * [ISETBio](https://github.com/ISETBIO/isetbio/wiki) - A large collaborative project focused on human visual system simulation
 * [ISETHyperspectral](https://github.com/ISET/isethyperspectral) - Methods for managing hyperspectral data, used to build the hyper- and multi-spectral databases
 * [ISETFluorescence](https://github.com/ISET/isetfluorescence/wiki) - Modeling fluorescent materials, particularly for biological applications
+
+### Other languages
+
+In some cases we require Python packages to run.  These have been used for HDR simulations (isethdrsensor), and possibly other cases.  We recommend using the miniconda installation methods to create virtual environments.  Here are some installation suggestions
+
+
+Creating a Python environment from a mac terminal
+
+Download the miniconda installer.  There is both an Apple Silicon version and an Intel version. Here is the link to [the Miniconda installer](https://docs.anaconda.com/free/miniconda/)
+
+After installation, I updated conda using this command
+
+`conda update -n base -c defaults conda`
+
+I then created a py39 version using the conda command
+
+`conda create -n py39 python=3.9 ` 
+
+I then activated the environment with this version of python
+
+`conda activate py39  `
+
+We then have a py39 environment activated as a python environment, which you can see in the terminal window (zsh).
+
+
