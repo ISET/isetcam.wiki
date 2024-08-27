@@ -6,7 +6,7 @@ We view ISETCam (or ISETBio) as fundamental repositories, essential the base lib
 * [ISETBio](https://github.com/ISETBIO/isetbio/wiki) - A large collaborative project focused on human visual system simulation
 * [ISETHyperspectral](https://github.com/ISET/isethyperspectral) - Methods for managing hyperspectral data, used to build the hyper- and multi-spectral databases
 * [ISETFluorescence](https://github.com/ISET/isetfluorescence/wiki) - Modeling fluorescent materials, particularly for biological applications
-* [ISETHDRSensor](https://github.com/ISET/isethdrsensor/wiki) - Exploring HDR scene creation and sensor designs (nighttime driving especially)
+* [ISETHDRSensor](https://github.com/ISET/isethdrsensor/wiki/Figures-(Main)) - Exploring HDR scene creation and sensor designs (nighttime driving especially)
 
 ### Python in Matlab
 
