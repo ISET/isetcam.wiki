@@ -20,11 +20,11 @@ The scene representation is useful for many calculations.  For example, many sim
 
 ### Creating 3D scenes
 
-* N.B.  We are starting to rely on ISET3d-tiny.  More to come here in the near future (May, 2024).
+We are mainly relying on [ISET3d-tiny](https://github.com/ISET/iset3d-tiny) as of September, 2024.
 
-A more complete representation of a 3D scene describes all the rays arriving at the camera aperture. At every point in the aperture we represent the intensity, wavelength and direction of the incident rays (light field). For calculations that account for the light field, we use graphics rendering methods [ISET3d toolbox](https://github.com/isetcam/iset3d/wiki). This toolbox traces rays from the scene through a model of the camera optics. The  **ISET3d** calculations account for multi-element optics and diffraction. The rendering accounts for occlusions and depth of field depth (bokeh) effects.
+A more complete representation of a 3D scene describes all the rays arriving at the camera aperture. At every point in the aperture we represent the intensity, wavelength and direction of the incident rays (light field). For calculations that account for the light field, we use graphics rendering methods [ISET3d toolbox](https://github.com/ISET/iset3d-tiny/wiki). This toolbox traces rays from the scene through a model of the camera optics. The  **ISET3d** calculations account for multi-element optics and diffraction. The rendering accounts for occlusions and depth of field depth (bokeh) effects.
 
-The [ISET3d-tiny](https://github.com/isetcam/iset3d-tiny/wiki) methods are constantly being expanded.  At present they account for various types of bidirectional reflectance distribution functions, transparency, fluorescence, and retroreflective materials. The **ISET3d** package also simulates light field cameras with microlens arrays. When using **ISET3d** with a lens model, we return an _optical image_ that can be used by **ISETCam**.
+The [ISET3d-tiny](https://github.com/ISET/iset3d-tiny/wiki) methods are constantly being expanded.  At present they account for various types of bidirectional reflectance distribution functions, transparency, fluorescence, and retroreflective materials. The **ISET3d** package also simulates light field cameras with microlens arrays. When using **ISET3d** with a lens model, we return an _optical image_ that can be used by **ISETCam**.
 
 A special case arises when we use **ISET3d** with a pinhole model of the camera and diffraction turned off.  In that case the **iset3d** code returns an **ISETCam** _scene_ structure.  
 
