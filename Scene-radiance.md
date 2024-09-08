@@ -1,6 +1,6 @@
 * [Scene tutorials and scripts](Scene-tutorials-and-scripts)
 * [Scene test targets](Scene-test-targets)
-* [Scene from RGB files](Scene-from-rgb-file)
+* [Scene from files](Scenes-from-files)
 * [Scene spectral dimensionality reduction](Scene-basis-functions)
 
 ***
