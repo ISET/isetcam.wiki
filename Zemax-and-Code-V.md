@@ -1,6 +1,10 @@
 From Xin-Yi Pan.  
 ***
 
+Expand on these scripts.  Reach out to Pan for more help.  This list is from her Project in Psych 276.
+
+<img width="716" alt="image" src="https://github.com/user-attachments/assets/13773331-67ed-4b9d-b236-7e536ed952b9">
+
 
 How we convert lenses from Zemax (Optic Studio) into ISETCam/ISET3d format.
 
