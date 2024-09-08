@@ -14,7 +14,7 @@ These are all targets built into **sceneCreate**.  The list of targets is always
 
 <img width="275" alt="image" src="https://github.com/user-attachments/assets/f47aab7f-fef2-43ca-9a86-2c68f9bda89d">
 
-(hdr image, slanted edge) <br>
+(hdr image, rings rays, slanted edge) <br>
 
 <img width="275" alt="image" src="https://github.com/user-attachments/assets/58907904-af12-42a9-b34e-0ee122b1a602">
 
