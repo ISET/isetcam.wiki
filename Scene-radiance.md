@@ -10,13 +10,13 @@
     scene = sceneCreate;
     scene = sceneCreate('slanted bar');
 
-The ISETCam _scene_ structure is a description of the scene spectral radiance. The _scene_ structure includes the parameters necessary to describe the spectral radiance at sample points in the world.  The scene model is simplified because each point is assumed to emit light uniformly in all of the directions that reach the camera aperture. (For a discussion of the full scene description, see [light field](Lightfield).)  We store the spectral radiance of each point in the _scene_ structure using units of quanta/sec/sr/nm/m^2 (scene.data.photons).
+The ISETCam _scene_ structure is a description of the **scene spectral radiance**. The _scene_ structure includes the parameters necessary to describe the spectral radiance at sample points in the world.  The scene model is simplified because each point is assumed to emit light uniformly in all of the directions that reach the camera aperture. (For a discussion of the full scene description, see [light field](Lightfield).)  We store the spectral radiance of each point in the _scene_ structure using units of quanta/sec/sr/nm/m^2 (scene.data.photons).
 
-In general the _scene_ structure includes a depth map - the distance from the observer to each point in the scene (scene.depthMap), or the distance from the observer to the central point in a planar scene (scene.distance). 
+_Depth map:_  The _scene_ structure includes a depth map - the distance from the observer to each point in the scene (scene.depthMap), or the distance from the observer to the central point in a planar scene (scene.distance). 
 
-We also store the spectral radiance distribution of the light source. The light can be represented either as a uniform light by a single spectral vector, or as a space-varying representation of the illuminant spectral radiance distribution. 
+_Illumination:_ The spectral radiance distribution of the light source is also stored. The light can be represented either as a uniform light by a single spectral vector, or as a space-varying representation of the illuminant spectral radiance distribution. 
 
-The scene representation is useful for many calculations.  For example, many simple but important scenes are used in image quality metrics and camera evaluation. The **sceneCreate** function can create a large variety of scenes.  The **sceneFromFile** function enables you to create a scene from JPEG, PNG, EXR and related image files. These are described below.
+The scene representation is useful for many calculations.  For example, many simple but important scenes are used in image quality metrics and camera evaluation. The **sceneCreate** function can create a large variety of scenes.  The **sceneFromFile** function enables you to create a scene from JPEG, PNG, EXR and related image files. To learn more about [creating scenes click here](Scene-creation).
 
 ### Creating 3D scenes
 
