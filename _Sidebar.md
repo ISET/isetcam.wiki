@@ -11,7 +11,7 @@
 * [ISETCam Videos](ISETCam-Videos)
 ***
 * [ISETxxx and Python libraries](Related-software)
-* [Zemax interoperatbility](Zemax-and-ISETCam)
+* [Optics design](Zemax-and-ISETCam)
 * [Publications](Related-published-work)
 * [Scenes databases](Spectral-scene-database)
 * [Related projects](Related-projects)
