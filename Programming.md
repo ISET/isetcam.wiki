@@ -65,6 +65,8 @@ One axis in the mesh (right) shows the spatial position (mm) and the second axis
 * Tutorials (t_<mainName>) teach about the code (```ieRunTutorialsAll```)
 * Scripts (s_<mainName>) illustrate basic operations (```ieRunScriptsAll```)
 
+**Note:** For many years, each repository included its own tutorials and scripts. As the number of tutorials and scripts grew, we become dissatisifed with the organization.  As of September, 2024, we created a new [ISETTutorials](https://github.com/ISET/ISETTutorials) repository specifically for tutorials related to the ISET repositories. By early 2025, we hope to improve the organization of scripts and tutorials using this new reepository.
+
 ## Historical note - Matlab classes
 The **ISETCam** programming style was set in 2003, before Matlab had a set of tools for building and maintaining classes. Despite being based on structures, the style emulates object-based programming.  The newer code in **ISETBio**, **ISETLens**, **ISET3d**, and the Computational Photography toolbox in **ISETCam** was written later and uses Matlab classes.  Someone may convert the **ISETCam** structures into Matlab classes - it wouldn't be hard conceptually, but it would take time and testing.
 
