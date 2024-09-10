@@ -10,7 +10,5 @@ Here are two examples.
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/aea216ff-0bd2-486c-8a61-5423a17f9288">
 
 (CausianMale) <br>
-<img src="your-image.jpg" alt="Image description" style="display: block; margin-left: auto; margin-right: auto;">
-
-<img width="400" style="display: block; margin-left: auto; margin-right: auto;" alt="Caucasian Male" src="https://github.com/user-attachments/assets/4325352e-7581-4fad-85f3-c577c5331bfe">
+<img width="400" alt="Caucasian Male" style="display: block; margin-left: auto; margin-right: auto;"  src="https://github.com/user-attachments/assets/4325352e-7581-4fad-85f3-c577c5331bfe">
 
