@@ -1,4 +1,4 @@
-* [Scene spectral representations](spectral-representations)
+* [Scene spectral representations](Scene-basis-functions)
 * [Scene-radiance](Scene-radiance)
 
 # **sceneFromFile**: Converting rgb images into spectral scenes
