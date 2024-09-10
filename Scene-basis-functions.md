@@ -1,4 +1,5 @@
-* sceneFromBasis
+* [Scene radiance](Scene-radiance)
+* sceneFromBasis() and sceneFromFile()
 * Hyperspectral scenes
 
 # Spectral basis representations
