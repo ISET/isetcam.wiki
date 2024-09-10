@@ -12,7 +12,7 @@ Here are two examples.
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
-    .center-image {
+    center-image {
       text-align: center;
     }
   </style>
