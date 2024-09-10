@@ -10,7 +10,7 @@
 * [Tutorials](Tutorials-and-scripts)
 * [ISETCam Videos](ISETCam-Videos)
 ***
-* [ISETxxx and Python libraries](Related-software)
+* [ISET and Python libraries](Related-software)
 * [Optics design](Zemax-and-Code-V)
 * [Publications](Related-published-work)
 * [Scenes databases](Spectral-scene-database)
