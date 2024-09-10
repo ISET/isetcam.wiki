@@ -7,6 +7,6 @@ The function can also read multispectral data files that have been saved in ISET
 Here are two examples.
 
 (CausianMale, Stuffed Animals) <br>
-<img src="https://github.com/user-attachments/assets/4325352e-7581-4fad-85f3-c577c5331bfe" alt="Caucasian Male" width="300">
-<img src="https://github.com/user-attachments/assets/aea216ff-0bd2-486c-8a61-5423a17f9288" alt="Stuffed Animals" width="300">
+<img src="https://github.com/user-attachments/assets/4325352e-7581-4fad-85f3-c577c5331bfe" alt="Caucasian Male" width="350">
+<img src="https://github.com/user-attachments/assets/aea216ff-0bd2-486c-8a61-5423a17f9288" alt="Stuffed Animals" width="350">
 
