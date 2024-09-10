@@ -7,8 +7,8 @@ The function can also read multispectral data files that have been saved in ISET
 Here are two examples.
 
 (StuffedAnimals) <br>
-<img width="275" alt="image" src="https://github.com/user-attachments/assets/aea216ff-0bd2-486c-8a61-5423a17f9288">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/aea216ff-0bd2-486c-8a61-5423a17f9288">
 
 (CausianMale) <br>
-<img width="275" alt="image" src="https://github.com/user-attachments/assets/4325352e-7581-4fad-85f3-c577c5331bfe">
+<img width="400" align="center" alt="image" src="https://github.com/user-attachments/assets/4325352e-7581-4fad-85f3-c577c5331bfe">
 
