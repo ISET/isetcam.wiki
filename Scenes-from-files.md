@@ -13,8 +13,8 @@ Here are two examples.
 
 
 (CausianMale) <br>
-<div style="text-align: center;">
+<center>
   <img src="https://github.com/user-attachments/assets/4325352e-7581-4fad-85f3-c577c5331bfe" alt="Caucasian Male" width="400">
-</div>
+</center>
 
 
