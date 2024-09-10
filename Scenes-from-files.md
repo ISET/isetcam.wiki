@@ -6,27 +6,11 @@ The function can also read multispectral data files that have been saved in ISET
 
 Here are two examples.
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <style>
-    center-image {
-      text-align: center;
-    }
-  </style>
-</head>
-<body>
-  <div class="center-image">
-    <img src="https://github.com/user-attachments/assets/aea216ff-0bd2-486c-8a61-5423a17f9288.jpg" alt="Image description">
-  </div>
-</body>
-</html>
-
-
 (StuffedAnimals) <br>
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/aea216ff-0bd2-486c-8a61-5423a17f9288">
+<div style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/aea216ff-0bd2-486c-8a61-5423a17f9288" alt="Caucasian Male" width="400">
+</div>
+
 
 (CausianMale) <br>
 <img width="400" src="https://github.com/user-attachments/assets/4325352e-7581-4fad-85f3-c577c5331bfe" alt="Caucasian Male" style="display: block; margin-left: auto; margin-right: auto;">
