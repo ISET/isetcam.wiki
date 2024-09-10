@@ -1,5 +1,6 @@
 * [Scene spectral representations](spectral-representations)
-* [Scene-radiance]
+* [Scene-radiance](Scene-radiance)
+
 # **sceneFromFile**: Converting rgb images into spectral scenes
 
 The function **sceneFromFile** reads an RGB image and converts it into a spectral scene.  The spectrum is created by assuming the RGB image is displayed on a known, calibrated display. We treat the white point of the display as the illumination.
