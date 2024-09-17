@@ -1,5 +1,5 @@
 * [Optical image scripts and tutorials](OI-tutorials-and-scripts)
-* [Optics Models page](Optics-Models)
+* [Optics Models](Optics-Models)
 
 ***
 ## Optical Image
