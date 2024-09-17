@@ -1,5 +1,6 @@
 
-[Optics Models](Optics-Models)
+* [Optics Model](Optics-Models)
+* [Optical Image](OI-(optical-image))
 
 ***
 
@@ -13,5 +14,4 @@ We have extracted geometric distortion, relative illumination and PSFs from two 
 
 More to come here.
 
-* [Back to Optics Model Page](Optics-Models)
-* [Back to Optical Image Page](OI-(optical-image))
+
