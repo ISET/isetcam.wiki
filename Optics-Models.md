@@ -14,8 +14,10 @@ A second model (ray trace) uses a point spread function that varies with positio
 
 Finally, we implemented a ray trace calculation that applies to three-dimensional scenes in [ISET3d-tiny](https://github.com/iset/iset3d-tiny/wiki). That software uses multi-element lens prescriptions of the certain optics (spherical and biconvenx lenses). It uses ray tracing software ([PBRT](https://pbrt.org/)) to model the optics.
 
-## Optics
-The optics of the imaging lens transforms the scene radiance into the irradiance at the sensor surface. We call this the optical image (oi). The oi structure contains information about the optical image and the optics.
+On this page, we provide a brief overview of these different optics calculations.  The links take you to pages that provide more details about the calculations.
+
+## Optical image (OI)
+The imaging lens transforms the scene radiance into the irradiance at the sensor surface. We call this the optical image (oi). The oi structure contains information about the optical image and the optics.
 ```
 >> scene = sceneCreate; oi = oiCreate('wvf'); oi = oiCompute(oi,scene,'crop',true);
 >> oi
