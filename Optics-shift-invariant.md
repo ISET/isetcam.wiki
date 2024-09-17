@@ -19,12 +19,17 @@ In the spectral irradiance calculations within oiCompute, the wavefront aberrati
 
 ## Diffraction limited
 
-The diffraction-limited calculation is based on the formula for a diffraction-limited, circular aperture.  The calculation is shift-invariant, applying the classic point spread uniformly across the scene to create the optical image.  The point spread is wavelength-dependent, but shift-invariant.
+There is an important special case of the perfect, shift-invariant lens with a circular aperture.  The diffraction-limited calculation for a circular aperture has a formula for the point spread function.  The calculation is shift-invariant, applying the classic point spread uniformly across the scene to create the optical image.  The point spread is wavelength-dependent, but shift-invariant.
 
-The diffraction-limited PSF depends only on the f-number of the lens.  We will explain the formula and the issues with spatial sampling here.
+The diffraction-limited PSF depends only on the f-number (ratio of the focal length to the aperture) of the lens.  We will explain the formula and the issues with spatial sampling here.
 
-We will contrast this calculation with the wavefront calculation, which can also be diffraction limited.  They differ in how they handle the spatial sampling.  The wavefront calculation,which is a bit slower, is more accurate for very high dynamic range scenes.
+The wavefront calculation can also be diffraction limited, with a circular (or non-circular) aperture. The calulcations differ in how they handle the spatial sampling.  The wavefront calculation,which is a bit slower, and it is more accurate for very high dynamic range scenes.
 
+Many evaluations use a simple approximation of the scene and optics. The scene is modeled as a two-dimensional plane, and for each wavelength the optics is modeled as a shift-invariant linear system. In this way the calculation from the scene radiance to the optical image is no more than a set of convolutions, one for each wavelength. The convolution kernel, called the **point spread function (PSF)**, varies with wavelength but (in this case) not with position in the visual field. Even systems that are not completely shift-invariant, are approximately shift-invariant over some region (isoplanatic).
+
+Perfect optics is called diffraction-limited optics.  The wavelength-dependent point spread function (PSF) of a diffraction-limited lens with circular optics can be calculated from a formula that depends only on the f-number (ratio of focal length to aperture diameter).  This PSF is called the Airy Disk.  This lens model is often used for fast, approximate, calculations.
+
+* [Airy Disk tutorial](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_opticsAiryDisk.html)
 * [Back to Optics Model Page](Optics-Models)
 * [Back to Optical Image Page](OI-(optical-image))
 
