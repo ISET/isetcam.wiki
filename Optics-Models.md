@@ -1,4 +1,4 @@
-* [OI scripts and tutorials](OI-tutorials-and-scripts).
+* [Optical Image scripts and tutorials](OI-tutorials-and-scripts).
 * [Shift-invariant optics page](Optics-shift-invariant).
 * [Shift variant optics page](Optics-raytrace).
 
