@@ -44,8 +44,6 @@ The RGB image shown in the oiWindow is computed from the spectral irradiance by 
 
 To learn more about how we represent displays see the [ISETCam displays](Display) section. Read about the [sRGB standard on Wikipedia](https://en.wikipedia.org/wiki/SRGB).
 
-* [Optics Models page](Optics-Models).
-
 ### ISET3d-tiny
 
 Up to this point, we have only described optical image calculations for a planar scene; or equivalently, for a scene in which all the objects are far away. For many applications the three-dimensional nature of the scene can be important - perhaps you are interested in depth of field effects (e.g., Bokeh). To accurately model three-dimensional scenes, we developed [ISET3d-tiny](https://github.com/ISET/iset3d-tiny/wiki).
