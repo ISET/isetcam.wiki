@@ -79,8 +79,6 @@ ISETCam has a large number of functions to create, set, get, and plot the wavefr
 
 Wavefront aberrations are particularly helpful when modeling the properties of the human eye, on axis. Many investigators use adaptive optics to measure these aberrations, and we take advantage of these data in the [ISETBio toolbox](https://github.com/isetbio/isetbio/wiki).
 
-To read more about the wavefront tools, go to the [Wavefront optics page](Optics-wavefront).
-
 ### Shift-variant optics - ray tracing
 
 When analyzing a real lens, the point spread function varies both with wavelength and visual field position.  These variations will be present even when imaging a planar surface. To account for these variations, we use the ray trace lens model.
