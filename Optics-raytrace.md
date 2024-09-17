@@ -1,5 +1,5 @@
 
-[Optics Models page](Optics-Models)
+[Optics Models](Optics-Models)
 
 ***
 
