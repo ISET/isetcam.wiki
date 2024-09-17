@@ -12,7 +12,7 @@ An important, special case of the shift-invariant model, the diffraction limited
 
 A second model (ray trace) uses a point spread function that varies with position in the visual field (shift-varying). In this case we have a wavelength-dependent point spread function that changes with field height. The ray trace model also calculating lens geometric distortion. The data for the shift-varying model are typically extracted from lens design software, such as Zemax or Code V ([see this repository](https://github.com/PXY2202/mlp-tiny)).
 
-A more complete version of the ray trace calculation, which also applies to three-dimensional scenes, is implemented in [ISET3d-tiny](https://github.com/iset/iset3d-tiny/wiki). That calculation is capable of using certain multi-element lens prescriptions in the model. It relies upon ray tracing software ([PBRT](https://pbrt.org/)) to model the optics.
+Finally, we implemented a ray trace calculation that applies to three-dimensional scenes in [ISET3d-tiny](https://github.com/iset/iset3d-tiny/wiki). That software uses multi-element lens prescriptions of the certain optics (spherical and biconvenx lenses). It uses ray tracing software ([PBRT](https://pbrt.org/)) to model the optics.
 
 ## Optics
 The optics of the imaging lens transforms the scene radiance into the irradiance at the sensor surface. We call this the optical image (oi). The oi structure contains information about the optical image and the optics.
