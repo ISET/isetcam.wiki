@@ -81,7 +81,7 @@ Wavefront aberrations are particularly helpful when modeling the properties of t
 
 To read more about the wavefront tools, go to the [Wavefront optics page](Optics-wavefront).
 
-### Shift-variant optics - Ray tracing
+### Shift-variant optics - ray tracing
 
 When analyzing a real lens, the point spread function varies both with wavelength and visual field position.  These variations will be present even when imaging a planar surface. To account for these variations, we use the ray trace lens model.
 
@@ -90,7 +90,7 @@ The 'ray trace' is usually applied when we have a lens description in a lens des
 * [Zemax and Code V Macros](Zemax-CodeV-Macros)
 * [Ray trace optics page](Optics-raytrace).
 
-### Shift-invariant optics - diffraction
+### Shift-invariant optics - diffraction limited
 
 Many evaluations use a simple approximation of the scene and optics. The scene is modeled as a two-dimensional plane, and for each wavelength the optics is modeled as a shift-invariant linear system. In this way the calculation from the scene radiance to the optical image is no more than a set of convolutions, one for each wavelength. The convolution kernel, called the **point spread function (PSF)**, varies with wavelength but (in this case) not with position in the visual field. Even systems that are not completely shift-invariant, are approximately shift-invariant over some region (isoplanatic).
 
