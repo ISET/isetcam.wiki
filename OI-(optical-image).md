@@ -42,7 +42,10 @@ The RGB image shown in the oiWindow is computed from the spectral irradiance by 
 * The spectral irradiance data are converted to CIE XYZ values (see ieXYZFromPhotons).  
 * The RGB values in the window are computed from XYZ by assuming the user is viewing a standard sRGB display (xyz2srgb).  
 
-To learn more about how we represent displays see the [ISETCam displays](Display) section. Read about the [sRGB standard on Wikipedia](https://en.wikipedia.org/wiki/SRGB).
+To learn more about the OI and optics, see
+* [Optics Models](Optics-Models)
+* Also, see [ISETCam displays](Display)
+* The [sRGB standard is described on Wikipedia](https://en.wikipedia.org/wiki/SRGB)
 
 ### ISET3d-tiny
 
