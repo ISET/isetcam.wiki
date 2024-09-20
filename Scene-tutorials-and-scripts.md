@@ -25,7 +25,7 @@
   
 ### Color and illumination
   * [s_sceneIlluminant](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIlluminant.html) Creating scene illuminant structures 
-  * ( [s_sceneDaylight](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDaylight.html) Create daylight illuminants - Bug)
+  * [s_sceneDaylight](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDaylight.html) Create daylight illuminants
   * [s_sceneChangeIlluminant](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneChangeIlluminant.html) Change the illuminant spectral power distribution of a scene  
   * [s_sceneCCT](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneCCT.html) Correlated color temperature of a light (spectral power distribution) 
   * [s_sceneReflectanceSamples](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneReflectanceSamples.html) Creating your own reflectance chart 
