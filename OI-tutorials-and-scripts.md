@@ -10,7 +10,6 @@ These tutorials and scripts are part of the standard ISETCam distribution.  We r
   * [t_wvfZernike](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/optics/t_wvfZernike.html) Wavefront calculations
   * [t_wvfPlot](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfPlot.html)  Using the wvfPlot function
   * [t_wvfZernikeSet](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfZernikeSet.html) Wavefront aberrations and the Zernike polynomial
-  * [t_wvfAstigmatism](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfAstigmatism.html) Wavefront calculations of astigmatism
 
 ### Ray trace model
   * [t_oiRTCompute](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/oi/t_oiRTCompute.html)
@@ -33,6 +32,7 @@ These tutorials and scripts are part of the standard ISETCam distribution.  We r
   * [s_opticsMicrolens ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsMicrolens.html) The microlens object and window
   * [s_opticsDefocusWVF](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusWVF.html) Wavefront defocus calculations
   * [s_opticsDefocusScene ](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDefocusScene.html) Defocusing a scene
+  * [s_wvfAstigmatism](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfAstigmatism.html) Wavefront calculations of astigmatism
 
 ### Diffraction
   * [s_opticsDLPsf](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsDLPsf.html)  Diffraction limited point spread function calculations
