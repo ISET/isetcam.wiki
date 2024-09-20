@@ -8,7 +8,8 @@ These tutorials and scripts are part of the standard ISETCam distribution.  We r
 
 ### Wavefront aberrations
   * [t_wvfOverview](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/optics/t_wvfOverview.html) Wavefront calculations
-  * [t_wvfZernike](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/optics/t_wvfZernike.html) Wavefront calculations
+  * [t_wvfZernike](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/optics/t_wvfZernike.html) Wavefront parameters explained
+  * [t_wvfMTF](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/optics/t_wvfMTF.html) Wavefront and MTF calculations
 
 
 ### Ray trace model
