@@ -2,22 +2,20 @@ These tutorials and scripts are part of the standard ISETCam distribution.  We r
 
 # Tutorials
 
-### Basic optical image and optics
+### Optical image and wavefront optics
   * [t_oiIntroduction](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/oi/t_oiIntroduction.html) Introduction to the optical image object
   * [t_oiRadiance2Irradiance](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/oi/t_oiRadiance2Irradiance.html) Using the oiCompute function
 
-### Wavefront aberrations and Zernike Polynomial
+### Wavefront aberrations
   * [t_wvfZernike](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/optics/t_wvfZernike.html) Wavefront calculations
   * [t_wvfPlot](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfPlot.html)  Using the wvfPlot function
   * [t_wvfZernikeSet](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfZernikeSet.html) Wavefront aberrations and the Zernike polynomial
   * [t_wvfAstigmatism](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfAstigmatism.html) Wavefront calculations of astigmatism
-  * [t_wvfPupilSize](https://stanford.edu/~wandell/data/isetcam/optics/t_wvfPupilSize.html)  The effect of human pupil size on defocus
-  * [t_opticsDefocus](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDefocus.html) Set defocus
 
-### Ray trace
+### Ray trace model
   * [t_oiRTCompute](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/oi/t_oiRTCompute.html)
 
-### Diffraction limited
+### Diffraction limited model
   * [t_opticsDiffraction](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDiffraction.html) Illustrate diffraction calculations
   * [t_opticsPSFPlot](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsPSFPlot.html) Point spread function (PSF) plots
  
