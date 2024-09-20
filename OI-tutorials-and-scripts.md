@@ -4,8 +4,8 @@ These tutorials and scripts are part of the standard ISETCam distribution.  We r
 
 ### Basic optical image and optics
   * [t_oiIntroduction](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/oi/t_oiIntroduction.html) Introduction to the optical image object
-  * [t_oiCompute](https://stanford.edu/~wandell/data/isetcam/oi/t_oiCompute.html) Using the oiCompute function
-  * [t_opticsImageFormation](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsImageFormation.html) Psych 221 introduction to image formation
+  * [t_oiCompute](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/oi/t_oiCompute.html) Using the oiCompute function
+  * [t_oiRadiance2Irradiance](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/oi/t_oiRadiance2Irradiance.html) 
   
 ### Wavefront aberrations and Zernike Polynomial
   * [t_wvfZernike](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/master/tutorials/optics/t_wvfZernike.html) Wavefront calculations
