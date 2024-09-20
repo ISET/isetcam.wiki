@@ -171,6 +171,7 @@ You might consider
   url      = "http://dx.doi.org/10.1167/19.4.8",
   language = "en"
 }
+
 @ARTICLE{Lian2019-xr,
   title    = "Ray tracing {3D} spectral scenes through human optics models",
   author   = "Lian, Trisha and MacKenzie, Kevin J and Brainard, David H and
