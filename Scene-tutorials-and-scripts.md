@@ -1,39 +1,39 @@
 
 ### Tutorials and scene basics
-  * [t_sceneIntroduction](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneIntroduction.html) Describing the scene structure [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneIntroduction.pdf)
-  * [t_sceneSurfaceModels](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneSurfaceModels.html) Use linear models to approximate surface reflectances [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneSurfaceModels.pdf) 
-  * [s_sceneDemo](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDemo.html) Create and modify scene parameters [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDemo.pdf)
-  * [s_sceneExamples](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneExamples.html) Examples of built-in scenes [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneExamples.pdf)
-  * [s_sceneDataExtractionAndPlotting](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDataExtractionAndPlotting.html) The scene Window [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDataExtractionAndPlotting.pdf)
-  * [s_sceneRoi](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneRoi.html) Extracting region of interest (ROI) scene data [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneRoi.pdf)
+  * [t_sceneIntroduction](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneIntroduction.html) Describing the scene structure 
+  * [t_sceneSurfaceModels](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneSurfaceModels.html) Use linear models to approximate surface reflectances 
+  * [s_sceneDemo](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDemo.html) Create and modify scene parameters 
+  * [s_sceneExamples](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneExamples.html) Examples of built-in scenes 
+  * [s_sceneDataExtractionAndPlotting](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDataExtractionAndPlotting.html) The scene Window 
+  * [s_sceneRoi](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneRoi.html) Extracting region of interest (ROI) scene data 
 
 ### RGB, multiband and hyperspectral
-  * [t_sceneRGB2Radiance](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneRGB2Radiance.html) Convert RGB image to scene spectral radiance [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneRGB2Radiance.pdf) 
-  * [s_sceneWavelength](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneWavelength.html) Adjust the scene wavelength representation [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneWavelength.pdf)
-  * [s_sceneFromRGB](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromRGB.html ) Algorithm that converts RGB image to spectral radiance [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromRGB.pdf)
-  * [s_sceneFromRGBvsMultispectral](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromRGBvsMultispectral.html) How well does sceneFromRGB perform? [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromRGBvsMultispectral.pdf)
-  * [s_sceneFromMultispectral](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromMultispectral.html) Reading multispectral and hyperspectral scenes [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromMultispectral.pdf)
-  * [s_sceneHCCompress](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneHCCompress.html) Compressing hyperspectral data (hypercube) [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneHCCompress.pdf)
+  * [t_sceneRGB2Radiance](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneRGB2Radiance.html) Convert RGB image to scene spectral radiance  
+  * [s_sceneWavelength](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneWavelength.html) Adjust the scene wavelength representation 
+  * [s_sceneFromRGB](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromRGB.html ) Algorithm that converts RGB image to spectral radiance 
+  * [s_sceneFromRGBvsMultispectral](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromRGBvsMultispectral.html) How well does sceneFromRGB perform? 
+  * [s_sceneFromMultispectral](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneFromMultispectral.html) Reading multispectral and hyperspectral scenes 
+  * [s_sceneHCCompress](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneHCCompress.html) Compressing hyperspectral data (hypercube) 
 
 ### Spatial properties
-  * [s_sceneHarmonics](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneHarmonics.html) Creating scenes with spatial frequency (harmonic) patterns  [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneHarmonics.pdf) 
-  * [s_sceneIncreaseSize](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIncreaseSize.html) Increase the number of scene spatial samples [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIncreaseSize.pdf)
-  * [s_sceneMonochrome](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneMonochrome.html) Read in a monochrome image [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneMonochrome.pdf)
-  * [s_sceneRender](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneRender.html) Rendering a scene [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneRender.pdf)
-  * [s_sceneRotate](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneRotate.html) Rotate a scene [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneRotate.pdf)
-  * [s_sceneSlantedBar](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneSlantedBar.html) Create the spatial resolution slanted bar target ISO 12233 [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneSlantedBar.pdf)
+  * [s_sceneHarmonics](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneHarmonics.html) Creating scenes with spatial frequency (harmonic) patterns  
+  * [s_sceneIncreaseSize](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIncreaseSize.html) Increase the number of scene spatial samples
+  * [s_sceneMonochrome](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneMonochrome.html) Read in a monochrome image 
+  * [s_sceneRender](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneRender.html) Rendering a scene 
+  * [s_sceneRotate](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneRotate.html) Rotate a scene 
+  * [s_sceneSlantedBar](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneSlantedBar.html) Create the spatial resolution slanted bar target ISO 12233 
   
 ### Color and illumination
-  * [s_sceneIlluminant](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIlluminant.html) Creating scene illuminant structures [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIlluminant.pdf)
-  * ( [s_sceneDaylight](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDaylight.html) Create daylight illuminants - Bug) [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDaylight.pdf)
-  * [s_sceneChangeIlluminant](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneChangeIlluminant.html) Change the illuminant spectral power distribution of a scene [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneChangeIlluminant.pdf) 
-  * [s_sceneCCT](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneCCT.html) Correlated color temperature of a light (spectral power distribution) [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneCCT.pdf)
-  * [s_sceneReflectanceSamples](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneReflectanceSamples.html) Creating your own reflectance chart [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneReflectanceSamples.pdf) 
-  * [s_sceneIlluminantMixtures](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIlluminantMixtures.html) Combining multiple illuminants in a single scene [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIlluminantMixtures.pdf) 
-  * [s_sceneIlluminantSpace](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIlluminantSpace.html) The spatial-spectral illumination representation [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIlluminantSpace.pdf)
-  * [s_sceneXYZilluminantTransforms](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneXYZilluminantTransforms.html) Illuminant correction [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneXYZilluminantTransforms.pdf)
+  * [s_sceneIlluminant](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIlluminant.html) Creating scene illuminant structures 
+  * ( [s_sceneDaylight](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDaylight.html) Create daylight illuminants - Bug)
+  * [s_sceneChangeIlluminant](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneChangeIlluminant.html) Change the illuminant spectral power distribution of a scene  
+  * [s_sceneCCT](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneCCT.html) Correlated color temperature of a light (spectral power distribution) 
+  * [s_sceneReflectanceSamples](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneReflectanceSamples.html) Creating your own reflectance chart 
+  * [s_sceneIlluminantMixtures](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIlluminantMixtures.html) Combining multiple illuminants in a single scene 
+  * [s_sceneIlluminantSpace](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneIlluminantSpace.html) The spatial-spectral illumination representation
+  * [s_sceneXYZilluminantTransforms](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneXYZilluminantTransforms.html) Illuminant correction
 
 ### Reflectances
-  * [s_surfaceMunsell](https://stanford.edu/~wandell/data/isetcam/scene/s_surfaceMunsell.html) Load the Munsell chip data and create images [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_surfaceMunsell.pdf)
-  * [s_sceneReflectanceCharts](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneReflectanceCharts.html) A scene color chart from specific reflectances.   [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneReflectanceCharts.pdf)
-  * [s_sceneReflectanceChartBasisFunctions](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneReflectanceChartBasisFunctions.html) The Natural-100 reflectance chart [(pdf)](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneReflectanceChartBasisFunctions.pdf) 
+  * [s_surfaceMunsell](https://stanford.edu/~wandell/data/isetcam/scene/s_surfaceMunsell.html) Load the Munsell chip data and create images 
+  * [s_sceneReflectanceCharts](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneReflectanceCharts.html) A scene color chart from specific reflectances.   
+  * [s_sceneReflectanceChartBasisFunctions](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneReflectanceChartBasisFunctions.html) The Natural-100 reflectance chart 
