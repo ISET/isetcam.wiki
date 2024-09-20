@@ -4,7 +4,6 @@
 ***
 
 Color metrics
-  * [t_cielabEllipsoids ](https://stanford.edu/~wandell/data/isetcam/color/t_cielabEllipsoids.html) CIE error metric plots
   * Spatial CIELAB (S-CIELAB)
   * D-CIELAB
   * calculations and plots
