@@ -1,7 +1,8 @@
 There are many ISET related publications (both ISETCam and ISETBio) with links to the articles on [Wandell's Publication Page](https://wandell.vista.su.domains/blog/publications/)
 
-You might consider
+## Bibtex references
 
+These are papers from the last few years for ISETCam and ISETBio.
 
 ## ISETCam
 ```
