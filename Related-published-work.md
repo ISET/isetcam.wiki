@@ -3,63 +3,112 @@ There are many ISET related publications (both ISETCam and ISETBio) on [Wandell'
 You might consider
 
 
-
-
-@ARTICLE{Cottaris2020-jk,
-  title    = "A computational observer model of spatial contrast sensitivity:
-              Effects of photocurrent encoding, fixational eye movements, and
-              inference engine",
-  author   = "Cottaris, Nicolas P and Wandell, Brian A and Rieke, Fred and
-              Brainard, David H",
-  journal  = "J. Vis.",
-  volume   =  20,
-  number   =  7,
-  pages    =  17,
-  month    =  jul,
-  year     =  2020,
-  url      = "http://dx.doi.org/10.1167/jov.20.7.17",
-  language = "en"
-}
-
-@ARTICLE{Jiang2017-pj,
-  title    = "Simulating retinal encoding: factors influencing Vernier acuity",
-  author   = "Jiang, Haomiao and Cottaris, Nicolas and Golden, James and
-              Brainard, David and Farrell, Joyce E and Wandell, Brian A",
-  journal  = "Electronic Imaging",
-  volume   =  2017,
-  number   =  14,
-  pages    = "177--181",
-  year     =  2017,
-  url      = "https://www.ingentaconnect.com/content/ist/ei/2017/00002017/00000014/art00023",
-  keywords = "COMPUTATIONAL SIMULATIONS, VERNIER ACUITY, HUMAN VISION"
-}
-
-
-
 ## ISETCam
 ```
-ISETHDR: A Physics-based Synthetic Radiance Dataset for High Dynamic
-Range Driving Scenes (2024).
-Zhenyi Liu, Devesh Shah, Brian Wandell
-https://www.arxiv.org/abs/2408.12048 (under review)
-[GitHub computations and source](https://github.com/ISET/isethdrsensor)
+@ARTICLE{Liu2024-oj,
+  title         = "{ISETHDR}: A physics-based synthetic radiance dataset for
+                   high dynamic range driving scenes",
+  author        = "Liu, Zhenyi and Shah, Devesh and Wandell, Brian",
+  journal       = "arXiv [cs.CV]",
+  month         =  aug,
+  year          =  2024,
+  url           = "http://arxiv.org/abs/2408.12048",
+  archivePrefix = "arXiv",
+  primaryClass  = "cs.CV"
+}
 
-[Using Simulation to Quantify the Performance of Automotive Perception Systems. (2023)](https://library.imaging.org/ei/articles/35/16/AVM-118)
-Liu, Zhenyi, Devesh Shah, Alireza Rahimpour, Devesh Upadhyay, Joyce Farrell, and Brian A. Wandell.
-Electronic Imaging,  2023,  pp 118-1 – 118-8
-https://doi.org/10.2352/EI.2023.35.16.AVM-118
+@INPROCEEDINGS{Liu2019-ds,
+  title     = "Soft Prototyping Camera Designs for Car Detection Based on a
+               Convolutional Neural Network",
+  author    = "Liu, Zhenyi and Lian, Trisha and Farrell, Joyce and Wandell,
+               Brian",
+  booktitle = "Proceedings of the IEEE International Conference on Computer
+               Vision Workshops",
+  pages     = "0--0",
+  year      =  2019,
+  url       = "http://openaccess.thecvf.com/content_ICCVW_2019/html/ADW/Liu_Soft_Prototyping_Camera_Designs_for_Car_Detection_Based_on_a_ICCVW_2019_paper.html"
+}
 
-[Accurate smartphone camera simulation using 3D scenes (2022)](https://stanford.edu/~wandell/data/papers//2022-CornellBoxValidation-Lyu.pdf)
-Zheng Lyu, Thomas Goossens, Brian Wandell, Joyce Farrell
-IEEE Sensors, VOL. 22, NO. 20, 15 OCTOBER 2022
-[GitHub Repository for figure reproducibility](https://github.com/ISET/isetcornellbox);
-Associated [Dataset](https://purl.stanford.edu/jz021qy7454)
-[Original arXiv (v2)](https://arxiv.org/abs/2201.07411)
+@ARTICLE{Liu2020-wx,
+  title    = "Neural Network Generalization: The Impact of Camera Parameters",
+  author   = "Liu, Zhenyi and Lian, Trisha and Farrell, Joyce and Wandell, Brian",
+  journal  = "IEEE Access",
+  volume   =  8,
+  pages    = "10443--10454",
+  year     =  2020,
+  url      = "http://dx.doi.org/10.1109/ACCESS.2020.2965089",
+  keywords = "Imaging systems;camera design;autonomous driving;network
+              generalization;convolutional neural network;physically based ray
+              tracing"
+}
 
-[Soft Prototyping Camera Designs for Car Detection Based on a Convolutional Neural Network](http://openaccess.thecvf.com/content_ICCVW_2019/papers/ADW/Liu_Soft_Prototyping_Camera_Designs_for_Car_Detection_Based_on_a_ICCVW_2019_paper.pdf) (2019)
-Zhenyi Liu, Trisha Lian, Joyce Farrell, and Brian Wandell
-ICCV Workshop on Autonomous Vehicles
-[arXiv link.](https://arxiv.org/abs/1910.10916)
+@ARTICLE{Blasinski2018-em,
+  title     = "Optimizing Image Acquisition Systems for Autonomous Driving",
+  author    = "Blasinski, Henryk and Farrell, Joyce and Lian, Trisha and Liu,
+               Zhenyi and Wandell, Brian",
+  journal   = "Electronic Imaging",
+  publisher = "ingentaconnect.com",
+  volume    =  2018,
+  number    =  5,
+  pages     = "161--1--161--7",
+  year      =  2018,
+  url       = "https://www.ingentaconnect.com/content/ist/ei/2018/00002018/00000005/art00002",
+  keywords  = "MACHINE LEARNING, IMAGE SENSORS, IMAGE SYSTEMS SIMULATION,
+               AUTONOMOUS VEHICLES"
+}
+
+@ARTICLE{Lyu2021-cu,
+  title         = "Validation of image systems simulation technology using a
+                   Cornell Box",
+  author        = "Lyu, Zheng and Kripakaran, Krithin and Furth, Max and Tang,
+                   Eric and Wandell, Brian and Farrell, Joyce",
+  journal       = "arXiv [eess.IV]",
+  month         =  may,
+  year          =  2021,
+  url           = "http://arxiv.org/abs/2105.04106",
+  archivePrefix = "arXiv",
+  primaryClass  = "eess.IV"
+}
+
+@ARTICLE{Lyu2022-fd,
+  title         = "Accurate smartphone camera simulation using {3D} scenes",
+  author        = "Lyu, Zheng and Goossens, Thomas and Wandell, Brian and
+                   Farrell, Joyce",
+  journal       = "arXiv [eess.IV]",
+  month         =  jan,
+  year          =  2022,
+  url           = "http://arxiv.org/abs/2201.07411",
+  archivePrefix = "arXiv",
+  primaryClass  = "eess.IV"
+}
+
+@ARTICLE{Goossens2022-ub,
+  title         = "Ray-transfer functions for camera simulation of {3D} scenes
+                   with hidden lens design",
+  author        = "Goossens, Thomas and Lyu, Zheng and Ko, Jamyuen and Wan,
+                   Gordon and Farrell, Joyce and Wandell, Brian",
+  journal       = "arXiv [eess.IV]",
+  month         =  feb,
+  year          =  2022,
+  url           = "http://arxiv.org/abs/2202.08880",
+  archivePrefix = "arXiv",
+  primaryClass  = "eess.IV"
+}
+
+@ARTICLE{Liu2023-ai,
+  title         = "Using simulation to quantify the performance of automotive
+                   perception systems",
+  author        = "Liu, Zhenyi and Shah, Devesh and Rahimpour, Alireza and
+                   Upadhyay, Devesh and Farrell, Joyce and Wandell, Brian A",
+  journal       = "Electronic Imaging",
+  pages         = "118--1 -- 118--8",
+  month         =  mar,
+  year          =  2023,
+  url           = "https://library.imaging.org/ei/articles/35/16/AVM-118",
+  archivePrefix = "arXiv",
+  primaryClass  = "cs.CV"
+}
+
 ```
 
 ## ISETBio
@@ -136,7 +185,6 @@ https://doi.org/10.1098/rspb.2024.0347
   url       = "https://www.biorxiv.org/content/early/2018/04/16/302315.abstract"
 }
 
-
 @ARTICLE{Cottaris2020-jk,
   title    = "A computational observer model of spatial contrast sensitivity:
               Effects of photocurrent encoding, fixational eye movements, and
@@ -163,6 +211,19 @@ https://doi.org/10.1098/rspb.2024.0347
   publisher = "biorxiv.org",
   year      =  2018,
   url       = "https://www.biorxiv.org/content/10.1101/378323v1.abstract"
+}
+
+@ARTICLE{Jiang2017-pj,
+  title    = "Simulating retinal encoding: factors influencing Vernier acuity",
+  author   = "Jiang, Haomiao and Cottaris, Nicolas and Golden, James and
+              Brainard, David and Farrell, Joyce E and Wandell, Brian A",
+  journal  = "Electronic Imaging",
+  volume   =  2017,
+  number   =  14,
+  pages    = "177--181",
+  year     =  2017,
+  url      = "https://www.ingentaconnect.com/content/ist/ei/2017/00002017/00000014/art00023",
+  keywords = "COMPUTATIONAL SIMULATIONS, VERNIER ACUITY, HUMAN VISION"
 }
 ```
 
