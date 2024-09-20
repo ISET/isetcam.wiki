@@ -4,7 +4,6 @@
 
 ### Color Matching
   * [t_colorMatching](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/color/t_colorMatching.html) Tutorial on color matching
-  * [t_colorMetamerism ](https://stanford.edu/~wandell/data/isetcam/color/t_colorMetamerism.html) Illustrate a metameric matching and chromatic aberration
 
 ### Illuminant
   * [s_colorIlluminantTransforms](https://stanford.edu/~wandell/data/isetcam/color/s_colorIlluminantTransforms.html) Find linear transforms for blackbody illuminant corrections
