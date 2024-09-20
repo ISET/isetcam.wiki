@@ -9,5 +9,4 @@
   * [s_colorIlluminantTransforms](https://stanford.edu/~wandell/data/isetcam/color/s_colorIlluminantTransforms.html) Find linear transforms for blackbody illuminant corrections
 
 ### Standards
-  * [t_cieChromaticity ](https://stanford.edu/~wandell/data/isetcam/color/t_cieChromaticity.html) Illustrate CIE xy chromaticity calculations and plots
-  * [t_cielabEllipsoids ](https://stanford.edu/~wandell/data/isetcam/color/t_cielabEllipsoids.html) CIE error metric plots
+  * [t_cieChromaticity ](https://stanford.edu/~wandell/data/isetcam/color/t_cieChromaticity.html) Illustrate CIE xy chromaticity 
