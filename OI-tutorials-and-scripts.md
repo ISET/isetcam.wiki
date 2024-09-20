@@ -23,7 +23,7 @@ These tutorials and scripts are part of the standard ISETCam distribution.  We r
  
 ## Example calculations
   * [t_opticsAiryDisk](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/optics/t_opticsAiryDisk.html) Diffraction limited blur of a circular aperture (Airy)
-* [t_opticsFresnel](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/optics/t_opticsFresnel.html) Calculate expected Fresnel reflectance and transmission
+  * [t_opticsFresnel](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/optics/t_opticsFresnel.html) Calculate expected Fresnel reflectance and transmission
   * [t_opticsBarrelDistortion](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsBarrelDistortion.html) The Blasinski implementation of barrel distortion removal (web page needs to be movied from Imageval site).
   * [t_opticsBarrelDistortion](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsBarrelDistortion.html) The Blasinski implementation of barrel distortion removal (web page needs to be movied from Imageval site).
 
