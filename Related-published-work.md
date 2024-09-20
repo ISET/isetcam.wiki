@@ -1,4 +1,4 @@
-There are many ISET related publications (both ISETCam and ISETBio) on [Wandell's Publication Page](https://wandell.vista.su.domains/blog/publications/)
+There are many ISET related publications (both ISETCam and ISETBio) with links to the articles on [Wandell's Publication Page](https://wandell.vista.su.domains/blog/publications/)
 
 You might consider
 
