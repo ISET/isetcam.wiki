@@ -113,12 +113,21 @@ You might consider
 
 ## ISETBio
 ```
-[Deriving the cone fundamentals: a subspace intersection method (2024).](https://royalsocietypublishing.org/doi/pdf/10.1098/rspb.2024.0347)
-Wandell BA, Goossens T, Brainard DH. 2024.
-Proc. R. Soc. B 291: 20240347.
-https://doi.org/10.1098/rspb.2024.0347
-[GitHub computations and source](https://github.com/isetbio/isetfundamentals/wiki)
-[Online data](https://searchworks.stanford.edu/view/jz111ct9401)
+@ARTICLE{Wandell2024-qr,
+  title     = "Deriving the cone fundamentals: a subspace intersection method",
+  author    = "Wandell, Brian A and Goossens, Thomas and Brainard, David H",
+  journal   = "Proc. Biol. Sci.",
+  publisher = "The Royal Society",
+  volume    =  291,
+  number    =  2030,
+  pages     =  20240347,
+  month     =  sep,
+  year      =  2024,
+  url       = "http://dx.doi.org/10.1098/rspb.2024.0347",
+  keywords  = "colour; perception; retina",
+  language  = "en"
+}
+
 
 @INCOLLECTION{Wandell2021-mo,
   title     = "Principles and Consequences of the Initial Visual Encoding",
