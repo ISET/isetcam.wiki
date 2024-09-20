@@ -4,6 +4,17 @@ You might consider
 
 ## ISETCam
 ```
+ISETHDR: A Physics-based Synthetic Radiance Dataset for High Dynamic
+Range Driving Scenes (2024).
+Zhenyi Liu, Devesh Shah, Brian Wandell
+https://www.arxiv.org/abs/2408.12048 (under review)
+[GitHub computations and source](https://github.com/ISET/isethdrsensor)
+
+[Using Simulation to Quantify the Performance of Automotive Perception Systems. (2023)](https://library.imaging.org/ei/articles/35/16/AVM-118)
+Liu, Zhenyi, Devesh Shah, Alireza Rahimpour, Devesh Upadhyay, Joyce Farrell, and Brian A. Wandell.
+Electronic Imaging,  2023,  pp 118-1 – 118-8
+https://doi.org/10.2352/EI.2023.35.16.AVM-118
+
 [Accurate smartphone camera simulation using 3D scenes (2022)](https://stanford.edu/~wandell/data/papers//2022-CornellBoxValidation-Lyu.pdf)
 Zheng Lyu, Thomas Goossens, Brian Wandell, Joyce Farrell
 IEEE Sensors, VOL. 22, NO. 20, 15 OCTOBER 2022
@@ -19,6 +30,14 @@ ICCV Workshop on Autonomous Vehicles
 
 ## ISETBio
 ```
+[Deriving the cone fundamentals: a subspace intersection method (2024).](https://royalsocietypublishing.org/doi/pdf/10.1098/rspb.2024.0347)
+Wandell BA, Goossens T, Brainard DH. 2024.
+Proc. R. Soc. B 291: 20240347.
+https://doi.org/10.1098/rspb.2024.0347
+[GitHub computations and source](https://github.com/isetbio/isetfundamentals/wiki)
+[Online data](https://searchworks.stanford.edu/view/jz111ct9401)
+
+
 Visual encoding:  principles and software (2022).
 Wandell, Brian A., David H. Brainard, and Nicolas P. Cottaris.
 Progress in Brain Research 273.1 (2022): 199-229.
