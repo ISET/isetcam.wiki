@@ -3,7 +3,7 @@
   * [t_colorSpectrum](https://stanford.edu/~wandell/data/isetcam/color/t_colorSpectrum.html)  Use color principles to create the image of a rainbow (spectrum, Psych 221)
 
 ### Color Matching
-  * [t_colorMatching](https://stanford.edu/~wandell/data/isetcam/color/t_colorMatching.html) Tutorial on color matching (Psych 221)
+  * [t_colorMatching](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/color/t_colorMatching.html) Tutorial on color matching
   * [t_colorMetamerism ](https://stanford.edu/~wandell/data/isetcam/color/t_colorMetamerism.html) Illustrate a metameric matching and chromatic aberration
 
 ### Illuminant
