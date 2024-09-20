@@ -14,10 +14,6 @@ These tutorials and scripts are part of the standard ISETCam distribution.  We r
 ### Ray trace model
   * [t_oiRTCompute](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/oi/t_oiRTCompute.html)
 
-### Diffraction limited model
-  * [t_opticsDiffraction](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDiffraction.html) Illustrate diffraction calculations
-  * [t_opticsPSFPlot](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsPSFPlot.html) Point spread function (PSF) plots
- 
 ## Example calculations
   * [t_opticsAiryDisk](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/optics/t_opticsAiryDisk.html) Diffraction limited blur of a circular aperture (Airy)
   * [t_opticsFresnel](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/optics/t_opticsFresnel.html) Calculate expected Fresnel reflectance and transmission
@@ -47,3 +43,10 @@ These tutorials and scripts are part of the standard ISETCam distribution.  We r
   * [s_opticsRTPSF](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsRTPSF.html) The ray trace point spread function (PSF)
   * [s_opticsRTPSFView](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsRTPSFView.html) Calculating with the ray trace model (synthetic) 
   * [s_opticsRTSynthetic](https://stanford.edu/~wandell/data/isetcam/optics/s_opticsRTSynthetic.html) Ray trace optics model based on synthetic PSFs
+
+## Deprecated
+
+### Diffraction limited model
+  * [t_opticsDiffraction](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsDiffraction.html) Illustrate diffraction calculations
+  * [t_opticsPSFPlot](https://stanford.edu/~wandell/data/isetcam/optics/t_opticsPSFPlot.html) Point spread function (PSF) plots
+ 
