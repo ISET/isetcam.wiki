@@ -9,7 +9,7 @@
   * [t_metricsColor ](https://stanford.edu/~wandell/data/isetcam/metrics/t_metricsColor.html) Color metrics tutorial
   * [s_metricsColorAccuracy](https://stanford.edu/~wandell/data/isetcam/metrics/s_metricsColorAccuracy.html) Evaluate the color accuracy of a camera
   * [s_metricsMacbethDeltaE](https://stanford.edu/~wandell/data/isetcam/metrics/s_metricsMacbethDeltaE.html) Demonstrate ISET analyses for evaluating CIELAB color error
-  * [t_cielabEllipsoids ](https://stanford.edu/~wandell/data/isetcam/color/t_cielabEllipsoids.html) CIE error metric plots
+  * [t_metricsCIELAB ](https://stanford.edu/~wandell/data/isetcam/color/t_metricsCIELAB.html) CIE error metric plots
 
 
 ### Noise metrics
