@@ -2,6 +2,40 @@ There are many ISET related publications (both ISETCam and ISETBio) on [Wandell'
 
 You might consider
 
+
+
+
+@ARTICLE{Cottaris2020-jk,
+  title    = "A computational observer model of spatial contrast sensitivity:
+              Effects of photocurrent encoding, fixational eye movements, and
+              inference engine",
+  author   = "Cottaris, Nicolas P and Wandell, Brian A and Rieke, Fred and
+              Brainard, David H",
+  journal  = "J. Vis.",
+  volume   =  20,
+  number   =  7,
+  pages    =  17,
+  month    =  jul,
+  year     =  2020,
+  url      = "http://dx.doi.org/10.1167/jov.20.7.17",
+  language = "en"
+}
+
+@ARTICLE{Jiang2017-pj,
+  title    = "Simulating retinal encoding: factors influencing Vernier acuity",
+  author   = "Jiang, Haomiao and Cottaris, Nicolas and Golden, James and
+              Brainard, David and Farrell, Joyce E and Wandell, Brian A",
+  journal  = "Electronic Imaging",
+  volume   =  2017,
+  number   =  14,
+  pages    = "177--181",
+  year     =  2017,
+  url      = "https://www.ingentaconnect.com/content/ist/ei/2017/00002017/00000014/art00023",
+  keywords = "COMPUTATIONAL SIMULATIONS, VERNIER ACUITY, HUMAN VISION"
+}
+
+
+
 ## ISETCam
 ```
 ISETHDR: A Physics-based Synthetic Radiance Dataset for High Dynamic
@@ -37,38 +71,99 @@ https://doi.org/10.1098/rspb.2024.0347
 [GitHub computations and source](https://github.com/isetbio/isetfundamentals/wiki)
 [Online data](https://searchworks.stanford.edu/view/jz111ct9401)
 
-Visual encoding:  principles and software (2022).
-Wandell, Brian A., David H. Brainard, and Nicolas P. Cottaris.
-Progress in Brain Research 273.1 (2022): 199-229.
-Elsevier Press, Ed. Manual Spitschan.
+@INCOLLECTION{Wandell2021-mo,
+  title     = "Principles and Consequences of the Initial Visual Encoding",
+  author    = "Wandell, B A and Brainard, David",
+  editor    = "F. Gregory Ashby, Hans Colonius And Ehtibar N Dzhafarov",
+  booktitle = "New Handbook of Mathematical Psychology",
+  volume    =  3,
+  year      =  2021,
+  url       = "https://scarlet.stanford.edu/~brian/papers/ise/2021-Principles-Ashby.pdf"
+}
 
-[Principles and consequences of the initial visual encoding (2021)](https://stanford.edu/~wandell/data/papers//2021-Principles-Ashby.pdf).
-Brian Wandell and David Brainard
-To appear in “New Handbook of Mathematical Psychology”, Volume 3
-edited by F. Gregory Ashby, Hans Colonius and Ehtibar N. Dzhafarov.
+@ARTICLE{Wandell2022-cf,
+  title     = "Visual encoding: Principles and software",
+  author    = "Wandell, Brian A and Brainard, David H and Cottaris, Nicolas P",
+  journal   = "Prog. Brain Res.",
+  publisher = "Elsevier B.V.",
+  volume    =  273,
+  number    =  1,
+  pages     = "199--229",
+  month     =  jun,
+  year      =  2022,
+  url       = "http://dx.doi.org/10.1016/bs.pbr.2022.04.006",
+  keywords  = "Computer graphics; Cone fundamentals; Cone mosaic; Display;
+               Irradiance; Lens; Optics; Photoreceptor; Pigment density; Point
+               spread function; Radiance; Retina; ipRGC",
+  language  = "en"
+}
 
-[A computational observer model of spatial contrast sensitivity: Effects of photocurrent encoding, fixational eye movements and inference engine](https://jov.arvojournals.org/article.aspx?articleid=2770341) (2020).
-Nicolas P. Cottaris,  Brian A. Wandell,  Fred Rieke, David H. Brainard
-Journal of Vision
-doi:https://doi.org/10.1167/jov.20.7.17
+@ARTICLE{Cottaris2020-en,
+  title    = "A computational-observer model of spatial contrast sensitivity:
+              Effects of wave-front-based optics, cone-mosaic structure, and
+              inference engine",
+  author   = "Cottaris, Nicolas P and Jiang, Haomiao and Ding, Xiaomao and
+              Wandell, Brian A and Brainard, David H",
+  journal  = "J. Vis.",
+  volume   =  19,
+  number   =  4,
+  pages    =  8,
+  month    =  apr,
+  year     =  2019,
+  url      = "http://dx.doi.org/10.1167/19.4.8",
+  language = "en"
+}
+@ARTICLE{Lian2019-xr,
+  title    = "Ray tracing {3D} spectral scenes through human optics models",
+  author   = "Lian, Trisha and MacKenzie, Kevin J and Brainard, David H and
+              Cottaris, Nicolas P and Wandell, Brian A",
+  journal  = "J. Vis.",
+  number   =  12,
+  pages    =  589234,
+  month    =  mar,
+  year     =  2019,
+  url      = "https://iovs.arvojournals.org/article.aspx?articleid=2753752",
+  language = "en"
+}
 
-[Ray tracing 3D spectral scenes through human optics models](https://jov.arvojournals.org/article.aspx?articleid=2753752) (2019).
-Trish Lian, Kevin McKenzie, David Brainard, Nicolas Cottaris, Brian Wandell.
-Journal of Vision
-October 2019, Vol.19, 23.
-doi:https://doi.org/10.1167/19.12.23
-[BioRxiv](https://www.biorxiv.org/content/biorxiv/early/2019/03/27/589234.full.pdf).
+@ARTICLE{Ding2018-ah,
+  title     = "Computational-observer analysis of illumination discrimination",
+  author    = "Ding, X and Radonjić, A and Cottaris, N P and Jiang, H and
+               Wandell, B A and {others}",
+  journal   = "bioRxiv",
+  publisher = "biorxiv.org",
+  year      =  2018,
+  url       = "https://www.biorxiv.org/content/early/2018/04/16/302315.abstract"
+}
 
-[Computational-Observer Analysis of Illumination Discrimination. (2018)](https://jov.arvojournals.org/article.aspx?articleid=2738232&resultClick=1)
-BioRxiv doi: https://doi.org/10.1101/302315
-Xiaomao Ding, Ana Radonjić, Nicolas P. Cottaris, Haomiao Jiang, Brian A Wandell, David Brainard
-Journal of Vision
-July 2019, Vol.19, 11. doi:https://doi.org/10.1167/19.7.11
 
-[A computational observer model of spatial contrast sensitivity: Effects of wavefront-based optics, cone mosaic structure, and inference engine](https://jov.arvojournals.org/article.aspx?articleid=2730345) (2018)
-Nicolas Cottaris, Haomiao Jiang, Xiaomao Ding, Brian Wandell, David H. Brainard
-Journal of Vision April 2019, Vol.19, 8
-doi: https://doi.org/10.1101/378323
+@ARTICLE{Cottaris2020-jk,
+  title    = "A computational observer model of spatial contrast sensitivity:
+              Effects of photocurrent encoding, fixational eye movements, and
+              inference engine",
+  author   = "Cottaris, Nicolas P and Wandell, Brian A and Rieke, Fred and
+              Brainard, David H",
+  journal  = "J. Vis.",
+  volume   =  20,
+  number   =  7,
+  pages    =  17,
+  month    =  jul,
+  year     =  2020,
+  url      = "http://dx.doi.org/10.1167/jov.20.7.17",
+  language = "en"
+}
+
+@ARTICLE{Cottaris2018-py,
+  title     = "A computational observer model of spatial contrast sensitivity:
+               Effects of wavefront-based optics, cone mosaic structure, and
+               inference engine",
+  author    = "Cottaris, N and Jiang, H and Ding, X and Wandell, B and Brainard,
+               D H",
+  journal   = "bioRxiv",
+  publisher = "biorxiv.org",
+  year      =  2018,
+  url       = "https://www.biorxiv.org/content/10.1101/378323v1.abstract"
+}
 ```
 
 
