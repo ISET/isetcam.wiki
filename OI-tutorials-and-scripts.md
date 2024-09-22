@@ -6,7 +6,9 @@ These tutorials and scripts are part of the standard ISETCam distribution.  We r
   * [t_oiIntroduction](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/oi/t_oiIntroduction.html) Introduction to the optical image object
   * [t_oiRadiance2Irradiance](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/oi/t_oiRadiance2Irradiance.html) Using the oiCompute function
 
+
 ### Wavefront aberrations
+  * [t_oiPrinciples](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/oi/t_oiPrinciples.html) Illustrating principles of the optics calculations
   * [t_wvfOverview](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/optics/t_wvfOverview.html) Wavefront calculations
   * [t_wvfZernike](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/optics/t_wvfZernike.html) Wavefront parameters explained
   * [t_wvfMTF](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/optics/t_wvfMTF.html) Wavefront and MTF calculations, including defocus
