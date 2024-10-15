@@ -1,6 +1,7 @@
 These tutorials and scripts are part of the standard ISETCam distribution.  We routinely check them with ieValidate.  Over time, we hope to simplify the tutorials, make them look nicer as HTML files, and integrate these examples with online books: Foundations of Image Systems Engineering and/or Foundations of Vision.
 
 # Tutorials
+[sensorAliasing](https://htmlpreview.github.io/?https://github.com/ISET/psych221/slides/slidesSensorAliasing.html)
 
 ### Optical image and wavefront optics
   * [t_oiIntroduction](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/oi/t_oiIntroduction.html) Introduction to the optical image object
