@@ -1,6 +1,6 @@
 
 ### Tutorials and scene basics
-  * [t_sceneIntroduction](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneIntroduction.html) Describing the scene structure 
+  * [t_sceneIntroduction](https://htmlpreview.github.io/?https://github.com/ISET/isetcam/blob/main/tutorials/scene/t_sceneIntroduction.html) Describing the scene structure 
   * [t_sceneSurfaceModels](https://stanford.edu/~wandell/data/isetcam/scene/t_sceneSurfaceModels.html) Use linear models to approximate surface reflectances 
   * [s_sceneDemo](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneDemo.html) Create and modify scene parameters 
   * [s_sceneExamples](https://stanford.edu/~wandell/data/isetcam/scene/s_sceneExamples.html) Examples of built-in scenes 
