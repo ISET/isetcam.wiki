@@ -13,7 +13,7 @@ We view ISETCam (or ISETBio) as fundamental repositories, essential the base lib
 
 In some cases we require Python. For example, these have been used for HDR simulations [isethdrsensor](https://github.com/ISET/isethdrsensor), We recommend using the miniconda installation methods to create virtual environments.  Here are some installation suggestions
 
-Creating a Python environment from a mac terminal
+#### Creating a Python environment from a mac terminal
 
 Download the miniconda installer.  There is both an Apple Silicon version and an Intel version. Here is the link to [the Miniconda installer](https://docs.anaconda.com/free/miniconda/)
 
