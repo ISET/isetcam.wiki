@@ -3,7 +3,7 @@
 * 2026.06.26 - There is a [Matlab testing framework](https://github.com/ISET/isetcam/blob/main/docs/testing.md) for ISETCam. The framework includes unit tests as well as validations for the Tutorials and Examples.  
    * The tests are in folders labeled _tests_ throughout the repository
    * Use the Matlab function 'runtest' to execute one of the test
-   * Use the methods described in [the link]((https://github.com/ISET/isetcam/blob/main/docs/testing.md)) to run a large collection of tests 
+   * Use the methods described in [the link](https://github.com/ISET/isetcam/blob/main/docs/testing.md) to run a large collection of tests 
 ***
 
 ## Data and function organization
