@@ -1,5 +1,5 @@
 * **ISETCam** serves as the main toolbox that other ISET projects use. 
-* This page summarizes **ISETCam** programming conventions that are generally followed here and inin related toolboxes (ISETBio, ISETLens, ISET3d).  
+* This page summarizes **ISETCam** programming conventions that are generally followed here and in related toolboxes (ISETBio, ISETLens, ISET3d).  
 * 2026.06.26 - There is a [Matlab testing framework](https://github.com/ISET/isetcam/blob/main/docs/testing.md) for ISETCam. The framework includes unit tests as well as validations for the Tutorials and Examples.  
    * The tests are in folders labeled _tests_ throughout the repository
    * Use the Matlab function 'runtest' to execute one of the test
