@@ -1,4 +1,5 @@
-### Displays
+# Moved
 
-  * [t_displayIntroduction](https://stanford.edu/~wandell/data/isetcam/display/t_displayIntroduction.html) Introduction to ISET display structure
-  * [t_displayRendering](https://stanford.edu/~wandell/data/isetcam/display/t_displayRendering.html)  Review rendering images on a display (Psych 221)
+This page has been replaced by
+**[Image processing, color, metrics, and displays](Tutorials-Image-Processing-Color-Metrics-and-Displays)**,
+part of the current **[Tutorials](Tutorials)** index.

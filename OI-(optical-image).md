@@ -1,4 +1,4 @@
-* [Optical image scripts and tutorials](OI-tutorials-and-scripts)
+* [Optics and optical image tutorials](Tutorials-Optics-and-Optical-Images)
 * [Optics Models](Optics-Models)
 
 ***

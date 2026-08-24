@@ -1,4 +1,4 @@
-* [Metrics tutorials and scripts](Metrics-tutorials-and-scripts)
+* [Metrics tutorials](Tutorials-Image-Processing-Color-Metrics-and-Displays)
 * [Spatial CIELAB](Spatial-cielab)
 
 ***

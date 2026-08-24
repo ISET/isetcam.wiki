@@ -14,7 +14,7 @@ It is possible to convert from a display model with an image into a scene repres
 
 The display data and methods allow the user to incorporate the calibrated display models when evaluating image quality. When no display is explicitly defined, such as when we render the images in the scene, oi, and ip windows we use an implicit display color model: [sRGB](https://en.wikipedia.org/wiki/SRGB).  Explicit displays are typically used for image quality metrics, such as CIELAB and Spatial CIELAB.   We are aware, of course, that not many engineers follow this path, and the only use RGB values without accounting for factors such as the physics of the display device or the viewing distance from the display device.  This is true, for example, of SSIM which is only a luminance metric in any event.
 
-For a deeper dive into the display methods, visit the [display model page](Display-Model). There is also a page with [links to the display tutorials and scripts](Display-tutorials-and-scripts). These links include many examples of computations that account for display properties.
+For a deeper dive into the display methods, visit the [display model page](Display-Model). There are also [display tutorials](Tutorials-Image-Processing-Color-Metrics-and-Displays) covering computations that account for display properties.
 
 
 

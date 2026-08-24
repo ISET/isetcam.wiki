@@ -1,4 +1,4 @@
-* [Sensor Scripts and Tutorials](Sensor-tutorials-and-scripts)
+* [Sensor tutorials](Tutorials-Sensors-and-Camera-Systems)
 * [Sensor noise](Sensor-noise-model)
 * [Sensor color filter array](Sensor-color-filter-array)
 * [Built-in sensor models](Sensor-models-built-in)

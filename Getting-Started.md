@@ -101,8 +101,9 @@ see [t_cameraIntroduction.m](https://github.com/ISET/isetcam/blob/main/tutorials
 
 ## Where to go next
 
-- **Tutorials and Examples**: Explore the [Tutorials](Tutorials-and-scripts)
-  index to learn core operations step-by-step.
+- **Tutorials and Examples**: Explore the [Tutorials](Tutorials) index to
+  learn core operations step-by-step, or the [Examples](Examples) index for
+  longer, adaptable workflows.
 - **Core Pipeline**: Understand the physics and calculations at each stage:
   [Scene Radiance](Scene-radiance),
   [Optical Image](OI-(optical-image)),

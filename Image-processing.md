@@ -1,4 +1,4 @@
-* [Image processing tutorials and scripts](Image-processing-tutorials-and-scripts).
+* [Image processing tutorials](Tutorials-Image-Processing-Color-Metrics-and-Displays)
 * [Image Processing Methods](Image-Processing-Methods)
 
 ***
@@ -62,7 +62,7 @@ ipPlot(ip,'horizontal line',[1 160]);
 
 ![image](https://github.com/ISET/isetcam/assets/1837145/339c92e8-59a6-4b05-8c68-7c610a30bfb8)
 
-For a deeper dive, go to the [Image Processing Methods](Image-Processing-Methods) page.  There are many examples of using the ip methods on the [page of tutorials and scripts for image processing](Image-processing-tutorials-and-scripts).
+For a deeper dive, go to the [Image Processing Methods](Image-Processing-Methods) page.  There are many examples of using the ip methods on the [image processing tutorials page](Tutorials-Image-Processing-Color-Metrics-and-Displays).
 
 
 

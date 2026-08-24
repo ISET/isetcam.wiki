@@ -1,4 +1,4 @@
-* [Sensor Scripts and Tutorials](Sensor-tutorials-and-scripts)
+* [Sensor tutorials](Tutorials-Sensors-and-Camera-Systems)
 * [Sensor model](Sensor-Model)
 ***
 
@@ -13,7 +13,7 @@ Image sensors are an array of pixels.  Each pixel contains one (or more) photode
 
 ISETCam groups the IR filter, color filters, and photodetector parameters as part of the sensor model. The parameters accounts for both geometric and electrical properties of the sensor. Sophisticated microlens properties, however, are part of the optics calculations in [ISET3d](https://github.com/ISET/iset3d/wiki). See the section on Lightfields.
 
-Like other fundamental ISETCam structures, the sensor is managed using several functions (sensorCreate, sensorCompute, sensorSet/Get, sensorWindow, sensorPlot). A large number of sensor\<TAB\> functions are implemented for analyzing sensor properties.  There are multiple [sensor tutorials and scripts](Sensor-tutorials-and-scripts) that illustrate various simulations.
+Like other fundamental ISETCam structures, the sensor is managed using several functions (sensorCreate, sensorCompute, sensorSet/Get, sensorWindow, sensorPlot). A large number of sensor\<TAB\> functions are implemented for analyzing sensor properties.  There are multiple [sensor tutorials](Tutorials-Sensors-and-Camera-Systems) that illustrate various simulations.
 
 ## Sensor overview
 This code creates a simple scene, renders it through wavefront optics, and then captures it using a Sony IMX363 sensor model.
@@ -76,7 +76,7 @@ ans =
 ## Sensor model
 For all of the ISETCam structures, there are many different parameters that we can get. There are also many, but fewer, parameters that can be set. We choose a minimum set that we can set so they do not conflict with one another.  The larger number we can get includes parameters that are derived from the ones that are set.
 
-A deeper dive into the sensor structure and sensor computations, is on the [Sensor model](Sensor-Model) page.  There are many example scripts and tutorials on the [Sensor Scripts and Tutorials Page](Sensor-tutorials-and-scripts).  The full range of sensor scripts and tutorials can be found from the Matlab prompt, type either t_sensor\<TAB\> or s_sensor\<TAB\>.
+A deeper dive into the sensor structure and sensor computations, is on the [Sensor model](Sensor-Model) page.  There are many example scripts and tutorials on the [Sensors and camera systems tutorials page](Tutorials-Sensors-and-Camera-Systems).  The full range of sensor scripts and tutorials can be found from the Matlab prompt, type either t_sensor\<TAB\> or s_sensor\<TAB\>.
 
 ## Human visual system
 
