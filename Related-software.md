@@ -6,8 +6,10 @@ We view ISETCam (or ISETBio) as fundamental repositories, essential the base lib
 * [ISET3D-tiny](https://github.com/ISET/iset3d-tiny/wiki) is under active development for creating quantitative computer graphics scene and optical image representations.  It is planned to be used with ISEThdrsensor in particular.
 * [ISETBio](https://github.com/ISETBIO/isetbio/wiki) - A large collaborative project focused on human visual system simulation
 * [ISETHyperspectral](https://github.com/ISET/isethyperspectral) - Methods for managing hyperspectral data, used to build the hyper- and multi-spectral databases
-* [ISETFluorescence](https://github.com/ISET/isetfluorescence/wiki) - Modeling fluorescent materials, particularly for biological applications
+* [ISETFluorescence](https://github.com/ISET/isetfluorescence) - Modeling fluorescent materials, particularly for biological applications
 * [ISETHDRSensor](https://github.com/ISET/isethdrsensor) - Exploring HDR scene creation and sensor designs (nighttime driving especially)
+* [ISET Cornell Box](https://github.com/ISET/isetcornellbox) - Scenes, recipes, and analysis code for the Cornell Box validation study, comparing physical measurements against ISETCam/ISET3D simulation
+* [ISET Oral Health](https://github.com/ISET/ISETOralMucosa)
 
 ### Python in Matlab
 
