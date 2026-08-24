@@ -2,13 +2,19 @@
 
 Status: in progress.
 
-Implementation tracking (2026-08-23):
+Implementation tracking (2026-08-23 / 2026-08-24):
 
 - [x] 1. Inventory and link baseline — recorded in
   [Wiki Inventory and Link Baseline](Wiki-Inventory-and-Link-Baseline).
-- [x] 2. Home and History — `Home.md` rewritten and `History.md` added.
-- [x] 3. Getting Started — `Getting-Started.md` added; `Installation.md`
-  retained as a moved-page stub. The route was checked in MATLAB R2025b.
+- [x] 2. Home and History — `Home.md` rewritten with the new `isetcam-overview-1.png`
+  diagram, device and spectral scene data overview, and dual foundational/validation
+  citations; `History.md` added.
+- [x] 3. Getting Started — `Getting-Started.md` consolidated with all `Installation.md`
+  content into a single entry point; `Installation.md` retained as a moved stub;
+  `_Sidebar.md` updated.
+- [x] 7. Spectral Scene Data — `Spectral-Scene-Data.md` created with comprehensive
+  documentation of SDR hyperspectral, multispectral, HDR, and 3D rendered datasets,
+  `ieWebGet`, `sceneSDR`, and physical units; older legacy data pages merged/redirected.
 
 Scope: reorganize the ISETCam wiki around a concise, welcoming Home page; a
 single new-user route; the current ISETCam computational pipeline; curated
@@ -346,13 +352,13 @@ consistent page shape:
 
 Proposed consolidation:
 
-| Target page | Current material to merge/review |
-| --- | --- |
-| `Scene-Radiance.md` | `Scene-radiance.md`, `Scene-creation.md`, `Scenes-from-files.md`, `scene-programming.md`, `Scene-test-targets.md`, `Scene-basis-functions.md` |
+| Target page                    | Current material to merge/review                                                                                                                                                                         |
+| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `Scene-Radiance.md`            | `Scene-radiance.md`, `Scene-creation.md`, `Scenes-from-files.md`, `scene-programming.md`, `Scene-test-targets.md`, `Scene-basis-functions.md`                                                            |
 | `Optics-and-Optical-Images.md` | `OI-(optical-image).md`, `Optics-Models.md`, `Optics-shift-invariant.md`, `Optics-diffractionlimited.md`, `Optics-raytrace.md`, `ISETCam-PSF-representations.md`, `Lightfield.md`, `Zemax-and-Code-V.md` |
-| `Sensors.md` | `Sensor.md`, `Sensor-Model.md`, `Sensor-models-built-in.md`, `Sensor-color-filter-array.md`, `Sensor-noise-model.md` |
-| `Image-Processing.md` | `Image-processing.md`, `Image-Processing-Methods.md`, relevant GUI material |
-| `Displays.md` | `Display.md`, `Display-Model.md` |
+| `Sensors.md`                   | `Sensor.md`, `Sensor-Model.md`, `Sensor-models-built-in.md`, `Sensor-color-filter-array.md`, `Sensor-noise-model.md`                                                                                     |
+| `Image-Processing.md`          | `Image-processing.md`, `Image-Processing-Methods.md`, relevant GUI material                                                                                                                              |
+| `Displays.md`                  | `Display.md`, `Display-Model.md`                                                                                                                                                                         |
 
 This is a consolidation proposal, not an instruction to discard all detail.
 During implementation, decide whether a long, scientifically useful topic
@@ -468,12 +474,12 @@ either repository must have ISETCam on the MATLAB path. Their documentation
 should say this early and consistently. The wiki update should also make it
 easy to simplify both dependent wikis without creating documentation gaps:
 
-| Subject | Canonical wiki | What the other wikis should do |
-| --- | --- | --- |
-| Scene radiance, optical-image irradiance, 2D optics, sensors, image processing, displays, color, general metrics | ISETCam | Link to the relevant ISETCam concept/tutorial page |
-| 3D scene recipes, assets, PBRT, local/remote rendering, multi-element rendering workflow | ISET3D | ISETCam gives a short boundary explanation and links out |
-| Human optics, cone mosaics, eye movements, retinal current and RGC mosaics | ISETBio | ISETCam keeps only camera/display-relevant human computations and links out |
-| Foundational scientific concepts and historical narrative of image systems engineering | FISE | All wikis link selectively; none copy the book wholesale |
+| Subject                                                                                                          | Canonical wiki | What the other wikis should do                                              |
+| ---------------------------------------------------------------------------------------------------------------- | -------------- | --------------------------------------------------------------------------- |
+| Scene radiance, optical-image irradiance, 2D optics, sensors, image processing, displays, color, general metrics | ISETCam        | Link to the relevant ISETCam concept/tutorial page                          |
+| 3D scene recipes, assets, PBRT, local/remote rendering, multi-element rendering workflow                         | ISET3D         | ISETCam gives a short boundary explanation and links out                    |
+| Human optics, cone mosaics, eye movements, retinal current and RGC mosaics                                       | ISETBio        | ISETCam keeps only camera/display-relevant human computations and links out |
+| Foundational scientific concepts and historical narrative of image systems engineering                           | FISE           | All wikis link selectively; none copy the book wholesale                    |
 
 Use stable page names for these cross-wiki targets. Once the ISETCam pages are
 published, update ISETBio's pending generic scene/OI links and audit ISET3D's

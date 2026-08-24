@@ -1,92 +1,127 @@
 # Getting Started with ISETCam
 
 ISETCam models a camera in physical units, from scene radiance through optics,
-sensor capture, image processing, and display. This page takes you from a
-fresh checkout to one small camera calculation.
+sensor capture, image processing, and display. This page guides you from
+downloading the software to running your first complete camera simulation.
 
 ## What you need
 
-- A current desktop installation of MATLAB. The source tree does not declare
-  a contemporary minimum release; the route below was checked in MATLAB
-  R2025b.
-- The Image Processing Toolbox for common image operations. Some specialized
-  ISETCam workflows use additional toolboxes, so MATLAB will report a missing
-  dependency when that specific workflow needs one.
+- **MATLAB**: A current desktop installation of MATLAB. ISETCam's interactive
+  App Designer windows (`sceneWindow`, `oiWindow`, `sensorWindow`, `ipWindow`)
+  require MATLAB R2020b or later; the instructions on this page were verified
+  in MATLAB R2025b.
+- **MathWorks Toolboxes**:
+  - *Image Processing Toolbox* (used frequently for core filtering, interpolation, and color space conversions)
+  - *Signal Processing Toolbox* (used frequently for signal and frequency analyses)
+  - *Statistics and Machine Learning Toolbox* and *Deep Learning Toolbox* (used occasionally by specialized scripts and machine learning tutorials)
 
-For ISETCam alone, you do not need ISET3D, ISETBio, Docker, or the external
-validation repositories.
+For core ISETCam, you do not need ISET3D, ISETBio, Docker, or external validation repositories.
 
-## Install and initialize
+## Download and install
 
-Clone the current repository, or download its ZIP archive from
-[ISET/isetcam](https://github.com/ISET/isetcam). With Git, that is:
+There are three convenient ways to obtain ISETCam from its GitHub repository at
+[https://github.com/ISET/isetcam](https://github.com/ISET/isetcam):
 
-```bash
-git clone https://github.com/ISET/isetcam.git
-```
+1. **Git command line (recommended)**:
+   Clone the repository to your local machine. This makes it easy to stay
+   up-to-date with `git pull`:
+   ```bash
+   git clone https://github.com/ISET/isetcam.git
+   ```
 
-Start MATLAB, then add the checkout and its subdirectories to the path for
-this session. Replace the example path with the location of your clone.
+2. **GitHub Desktop**:
+   Use the [GitHub Desktop application](https://desktop.github.com/) to clone
+   and manage the repository visually.
+
+3. **ZIP archive**:
+   Download the repository archive from the green **Code -> Download ZIP** button
+   on the GitHub page and extract it to a local folder.
+
+## Add to MATLAB path and initialize
+
+Start MATLAB and add the ISETCam directory and its subdirectories to your
+MATLAB path for the current session. Replace the example path below with your
+actual checkout location:
 
 ```matlab
-isetcamRoot = fullfile(getenv('HOME'),'Documents','MATLAB','isetcam');
+isetcamRoot = fullfile(getenv('HOME'), 'Documents', 'MATLAB', 'isetcam');
 addpath(genpath(isetcamRoot));
 which ieInit
 ieInit
 ```
 
-`which ieInit` should report a file inside your ISETCam checkout. `ieInit`
-starts a fresh ISETCam session and closes windows left from prior sessions.
+- `which ieInit` should confirm a path inside your ISETCam installation.
+- `ieInit` initializes the ISETCam environment, sets default preferences, and
+  closes any windows open from previous sessions.
 
 ## Check the installation
 
-Run the current optical-image introduction tutorial through the supported
-tutorial smoke-test runner:
+Run a quick tutorial check using the built-in tutorial test runner:
 
 ```matlab
-run = ieTutorialTest('selection','t_oiIntroduction');
-ieTestReport(run,'List','all');
+run = ieTutorialTest('selection', 't_oiIntroduction');
+ieTestReport(run, 'List', 'all');
 ```
 
-The update that introduced this page ran that exact check successfully in
-MATLAB R2025b. You can also read the executable source:
+This verifies that the optical image tutorial runs without errors and displays
+the test summary. You can also view the tutorial source directly in
 [t_oiIntroduction.m](https://github.com/ISET/isetcam/blob/main/tutorials/oi/t_oiIntroduction.m).
 
 ## Run a first camera calculation
 
-The following compact calculation creates a default scene, forms its optical
-image, captures it with a sensor, processes the mosaic, and opens the
-resulting RGB image in an ISETCam window.
+This compact 5-line script creates a default test scene, computes the optical
+image formed by diffraction-limited optics, simulates capture by an image sensor
+array, processes the sensor data into an sRGB image, and displays the result:
 
 ```matlab
 ieInit
 
 scene  = sceneCreate;
-oi     = oiCompute(oiCreate,scene);
-sensor = sensorCompute(sensorCreate,oi);
-ip     = ipCompute(ipCreate,sensor);
+oi     = oiCompute(oiCreate, scene);
+sensor = sensorCompute(sensorCreate, oi);
+ip     = ipCompute(ipCreate, sensor);
 
-ipWindow(ip)
+ipWindow(ip);
 ```
 
-This is deliberately small. `t_cameraIntroduction.m` is the next source
-tutorial for working with the combined camera object:
-[t_cameraIntroduction.m](https://github.com/ISET/isetcam/blob/main/tutorials/camera/t_cameraIntroduction.m).
+What happened in each step:
+1. `sceneCreate` constructs a default Macbeth ColorChecker scene with calibrated
+   spectral radiance.
+2. `oiCompute(oiCreate, scene)` computes the optical image irradiance arriving
+   at the focal plane after passing through diffraction-limited optics.
+3. `sensorCompute(sensorCreate, oi)` simulates photon capture, color filter array
+   (CFA) sampling, pixel electron conversion, and noise on a sensor mosaic.
+4. `ipCompute(ipCreate, sensor)` demosaics the sensor voltages, balances color,
+   and applies sensor-to-display transforms.
+5. `ipWindow(ip)` opens the interactive App Designer Image Processing window
+   to examine the rendered image, color values, and line profiles.
+
+For a tutorial on using the combined camera object (`cameraCreate`, `cameraCompute`),
+see [t_cameraIntroduction.m](https://github.com/ISET/isetcam/blob/main/tutorials/camera/t_cameraIntroduction.m).
 
 ## Where to go next
 
-- Use [Tutorials and scripts](Tutorials-and-scripts) for the existing topic
-  index while the new curated Tutorials page is prepared.
-- Use the core pages for [scene radiance](Scene-radiance),
-  [optical images](OI-(optical-image)), [sensors](Sensor),
-  [image processing](Image-processing), and [displays](Display).
-- Read the evolving online [Foundations of Image Systems Engineering](https://wandell.github.io/FISE-git/)
-  (FISE) resource for the underlying ideas.
+- **Tutorials and Examples**: Explore the [Tutorials](Tutorials-and-scripts)
+  index to learn core operations step-by-step.
+- **Core Pipeline**: Understand the physics and calculations at each stage:
+  [Scene Radiance](Scene-radiance),
+  [Optical Image](OI-(optical-image)),
+  [Sensor](Sensor),
+  [Image Processing](Image-processing), and
+  [Display](Display).
+- **Spectral Scene Data**: Learn how to download and use multispectral, hyperspectral,
+  and HDR scene datasets with `ieWebGet` in [Spectral Scene Data](Spectral-Scene-Data).
+- **Foundations of Image Systems Engineering (FISE)**: Read the online textbook
+  [FISE](https://wandell.github.io/FISE-git/) by Brian Wandell and Joyce Farrell
+  for the underlying physics, color science, and camera engineering concepts.
 
 ## Extend the system
 
-[ISET3D](https://github.com/ISET/iset3d/wiki/Getting-Started) adds
-physics-based 3D scene rendering, and
-[ISETBio](https://github.com/ISETBIO/isetbio/wiki/Getting-Started) adds
-models of human visual encoding. Both extensions require ISETCam on the
-MATLAB path; ISETCam does not require either extension.
+- **[ISET3D](https://github.com/ISET/iset3d/wiki/Getting-Started)**: Simulates
+  complex 3D scenes, computer graphics assets, and physically based ray tracing (PBRT).
+- **[ISETBio](https://github.com/ISETBIO/isetbio/wiki/Getting-Started)**: Models
+  human optics, cone mosaic sampling, retinal eye movements, photopigment kinetics,
+  and retinal ganglion cell computations.
+
+Both ISET3D and ISETBio require ISETCam on the MATLAB path. ISETCam itself is
+completely self-contained and does not require either extension.

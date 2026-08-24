@@ -1,10 +1,10 @@
 * [Home](Home)
-* [Installation](Installation)
+* [Getting Started](Getting-Started)
 * [Programming overview](Programming)
 * [Scene](Scene-radiance)
 * [Optical image](OI-(optical-image))
-* [Sensor](sensor)
-* [Image processing](image-processing)
+* [Sensor](Sensor)
+* [Image Processing](Image-processing)
 * [Metrics](Metrics)
 * [Display](Display)
 * [Tutorials](Tutorials-and-scripts)
@@ -12,7 +12,7 @@
 ***
 * [ISET and Python libraries](Related-software)
 * [Publications](Related-published-work)
-* [Scenes databases](Spectral-scene-database)
+* [Spectral Scene Data](Spectral-Scene-Data)
 * [Related projects](Related-projects)
   * ISETBio
   * ISET3d

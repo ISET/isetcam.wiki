@@ -1,5 +1,6 @@
-# Installation moved
+# Installation
 
-Installation and the first camera calculation are now part of
-[Getting Started](Getting-Started). This page remains so that existing links
-continue to reach the current route.
+Installation, system requirements, and the first camera calculation have been
+consolidated into **[Getting Started](Getting-Started)**.
+
+Please see **[Getting Started](Getting-Started)** for complete installation instructions.

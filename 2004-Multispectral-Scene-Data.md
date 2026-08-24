@@ -1,3 +1,6 @@
-These scene data were acquired with a 12-bit CCD 6 Megapixel camera with three different color filters. We acquired eighteen different images, including six exposure durations for each of the three color filters. These data were combined to estimate the scene radiance. The multiple filters expand the spectral dimension of the scene data; the multiple exposures expand the dynamic range of the scene data. Details about the image capture and analysis can be found here.
+# 2004 Multispectral Scene Data
 
-Download all the scene data in a zip file (208 MB).
+These scene data have been consolidated into **[Spectral Scene Data](Spectral-Scene-Data)**.
+
+Please visit **[Spectral Scene Data](Spectral-Scene-Data)** for dataset information,
+SDR persistent links, and access using `ieWebGet`.
