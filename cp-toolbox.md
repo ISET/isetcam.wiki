@@ -1,4 +1,9 @@
-**This will move to a separate ISET repository, probably isetcomputationalphotography (or something shorter), this summer**
+**Status: experimental, and not actively maintained.** This page has said
+since at least 2024 that the toolbox would move to a separate repository
+"this summer," but as of this writing the `cp/` directory is still part of
+ISETCam and has had no commits since August 2024. See
+[Camera Systems](Camera-Systems) for the current, actively maintained way
+to run a full-pipeline simulation.
 
 # Computational Photography toolbox for ISETCam
 

@@ -16,7 +16,10 @@
   * [Sensors](Sensor)
   * [Image Processing](Image-processing)
   * [Displays](Display)
-* [Metrics](Metrics)
+* [Supporting Concepts](Supporting-Concepts)
+  * [Color Science](Color-Science)
+  * [Metrics](Metrics)
+  * [Camera Systems](Camera-Systems)
 * [ISETCam Videos](ISETCam-Videos)
 ***
 * [ISET and Python libraries](Related-software)
