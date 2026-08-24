@@ -1,75 +1,108 @@
-* **ISETCam** serves as the main toolbox that other ISET projects use. 
-* This page summarizes **ISETCam** programming conventions that are generally followed here and in related toolboxes (ISETBio, ISETLens, ISET3d).  
-* 2026.06.26 - There is a [Matlab testing framework](https://github.com/ISET/isetcam/blob/main/docs/testing.md) for ISETCam. The framework includes unit tests as well as validations for the Tutorials and Examples.  
-   * The tests are in folders labeled _tests_ throughout the repository
-   * Use the Matlab function 'runtest' to execute one of the test
-   * Use the methods described in [the link](https://github.com/ISET/isetcam/blob/main/docs/testing.md) to run a large collection of tests 
-***
+# Programming Overview
 
-## Data and function organization
-**ISETCam** is implemented using key Matlab structures that represent critical image systems components: the _scene, optical image, sensor, image processor and display_. The **ISETCam** programming style uses
+**ISETCam** provides a computational framework for simulating how scenes, optical systems, sensors, image processors, and displays interact to create digital images. It serves as the foundational imaging layer for the broader ISET ecosystem:
 
-* **create** to initiate the main structures (e.g., sensorCreate)
-* **set/get** to read and edit structure properties (e.g., sensorGet)
-* **compute** to combine the structure with other parts of the pipeline (e.g. sensorCompute)
-* **plot** to visualize parameters (e.g., sensorPlot)
-* **window** functions to bring up a graphical user interface (e.g. sensorWindow)
+* **[ISETBio](https://github.com/ISET/isetbio)** extends ISETCam to model human vision, ocular optics, cone mosaics, eye movements, and retinal ganglion cells.
+* **[ISET3D](https://github.com/ISET/iset3d-v4)** integrates physics-based 3D ray tracing (PBRT) to render complex 3D scenes into spectral radiance and irradiance distributions.
 
-## Names and documentation
+This overview describes how ISETCam code is structured, the primary data objects, and the patterns used to interact with them.
 
-We use these principles for variable and function names.
-
-* **Function names:** nounVerb, say ```sceneCreate```.  That way scene\<TAB\> produces all the functions that are relevant to the scene object.  The other way, createScene, would mean we find all the create functions.  Less desirable.
-* **Name space:**  most utilities are prepended by ie\<function\>, which has its roots in image evaluation (imageval). A few functions prepend 'vc'; which arises from an even earlier time when the project was called 'virtual camera'.
-* **Documentation:** we are working towards the [function documentation standards in ISETbio](https://github.com/isetbio/isetbio/wiki/Documentation-&-Formatting). 
-* Invoking ```doc functionName``` generates useful help
-* Many functions have examples inserted as block comments near the top of the file.  If you have **ISETValidate** toolbox and the **ExamplesTestToolbox**, you can print and run these examples using _ieExamplePrint(theFunction)_ or _ieExamplesOne(theFunction)_
-
-## Data management
-We often create multiple versions of a structure, say two types of sensors, so that we can compare them. We maintain a very simple database in the global environment where we store these objects.  You can add, get, or replace an object in the data base using the ```ieAddObject(), ieGetObject(), ieReplaceObject()``` functions.
-
-## Visualization
-There is a graphical user interface (GUI) for visualizing many of the key structures.  We find these GUIs to be particularly helpful for debugging.  A quick look at a structure and the parameters as shown in the GUI can reveal many important details.
-
-This simple example illustrates how the code feels
+```mermaid
+graph LR
+    Scene[Scene<br/><i>Spectral Radiance</i>] -->|oiCompute| OI[Optical Image<br/><i>Spectral Irradiance</i>]
+    OI -->|sensorCompute| Sensor[Sensor<br/><i>Electrons / Volts</i>]
+    Sensor -->|ipCompute| IP[Image Processor<br/><i>Display RGB</i>]
+    IP --> Display[Display<br/><i>Visual Output</i>]
 ```
-scene = sceneCreate('macbeth');    % Create a scene spectral radiance
-scene = sceneSet(scene,'fov',1);   % Give it a small field of view
-oi    = oiCreate('diffraction');   % Create some diffraction limited optics
-oi    = oiCompute(oi,scene);       % Compute the spectral irradiance
-sceneWindow(scene);                % Add the scene or oi to the data management system
-oiWindow(oi);                      % and visualize
-ieAddObject(scene); sceneWindow;   % Explicitly add and show; ieReplaceObject() 
-ieAddObject(oi); oiWindow;         % is another option.  Just calling sceneWindow or oiWindow
-                                   % shows the currently selected object.
+
+---
+
+## Core Architecture & Data Structures
+
+ISETCam simulations are organized around five principal image systems structures, plus an integrated camera model:
+
+1. **Scene (`scene`)**: Represents the physical world as a spectral radiance distribution (photons or energy per second, steradian, nanometer, and square meter).
+2. **Optical Image (`oi`)**: Represents the retinal or sensor irradiance distribution after light passes through an optical system (lenses, apertures, diffusers).
+3. **Sensor (`sensor`)**: Simulates the photodetector array, color filter array (CFA), pixel geometry, charge accumulation, noise mechanisms (shot noise, read noise, DSNU, PRNU), and analog-to-digital conversion (ADC).
+4. **Image Processor (`ip`)**: Performs digital processing on raw sensor voltages, including demosaicking, color correction, illuminant estimation, and tone mapping.
+5. **Display (`display`)**: Models the spectral power distribution, subpixel layout, and gamma curves of output monitors or presentation devices.
+6. **Camera (`camera`)**: A convenience structure combining the optical image, sensor, and image processor into a single object for end-to-end calculations.
+
+### Structs Emulating Object-Oriented Design
+
+ISETCam was originally designed in 2003, before MATLAB introduced its modern object-oriented class system. To achieve modularity and data protection, ISETCam uses MATLAB structures managed by accessor and compute functions:
+
+* Data fields inside each structure are managed by dedicated functions (`*Get`, `*Set`).
+* Users interact with objects through public APIs rather than directly manipulating raw struct fields.
+* This encapsulation ensures that dependent parameters (such as sample spacing, field of view, and pixel dimensions) remain synchronized and physically consistent.
+
+---
+
+## The Noun-Verb API Pattern
+
+Functions operating on ISETCam structures follow a consistent **nounVerb** naming convention:
+
+| Action      | Pattern    | Examples                                      | Purpose                                                                    |
+| :---------- | :--------- | :-------------------------------------------- | :------------------------------------------------------------------------- |
+| **Create**  | `*Create`  | `sceneCreate`, `oiCreate`, `sensorCreate`     | Construct a new object with default or parameterized properties            |
+| **Get**     | `*Get`     | `sceneGet`, `oiGet`, `sensorGet`, `ipGet`     | Retrieve parameters, dimensions, spectra, or calculated values             |
+| **Set**     | `*Set`     | `sceneSet`, `oiSet`, `sensorSet`, `ipSet`     | Set parameters, illuminants, geometry, or operational modes                |
+| **Compute** | `*Compute` | `oiCompute`, `sensorCompute`, `ipCompute`     | Execute the physical or algorithmic transformation between pipeline stages |
+| **Plot**    | `*Plot`    | `scenePlot`, `oiPlot`, `sensorPlot`, `ipPlot` | Generate calibrated figures with accurate physical units and labels        |
+| **Window**  | `*Window`  | `sceneWindow`, `oiWindow`, `sensorWindow`     | Open or refresh the interactive graphical user interface (GUI)             |
+
+Because functions use the **nounVerb** pattern (`sceneCreate` rather than `createScene`), typing `scene<TAB>` in the MATLAB Command Window immediately reveals all functions relevant to the scene object.
+
+---
+
+## Interactive GUI vs. Programmatic Scripting
+
+ISETCam provides two complementary modes of operation:
+
+1. **Interactive Exploration via Windows**: Each main object has an associated GUI window (`sceneWindow`, `oiWindow`, `sensorWindow`, `ipWindow`). These windows allow users to inspect images, zoom in on pixel mosaics, measure regions of interest (ROIs), adjust display gamma, and run diagnostic plots from pulldown menus.
+2. **Programmatic Scripting**: All GUI operations are thin wrappers around the core MATLAB API. Everything that can be done in the GUI can be automated in batch scripts, parallel loops, or optimization routines without displaying windows.
+
+```matlab
+% A minimal programmatic simulation
+scene  = sceneCreate('macbeth d65');    % Create scene
+oi     = oiCreate('diffraction');       % Create diffraction-limited optics
+oi     = oiCompute(oi, scene);          % Compute optical irradiance
+sensor = sensorCreate('bayer (rggb)');  % Create Bayer sensor
+sensor = sensorCompute(sensor, oi);     % Compute sensor voltage
+ip     = ipCreate;                      % Create default image processor
+ip     = ipCompute(ip, sensor);         % Compute processed image
 ```
-In this case the scene is very small (1 deg fov), so the sharp scene spectral radiance (left) is blurred by the lens into an optical image spectral irradiance (right).
 
-<p align="center">
-<img src="https://github.com/imageval/isetcam/wiki/images/oiSceneMCC.png" width="640" height="210">
-</p>
+---
 
-## Plotting
-In addition to viewing the image, there are many ways to plot values indicating true units. For example, to plot the spectral radiance along a horizontal line in the scene, you can use this code.
+## Global Object Registry & Session Management
 
-```
-scene = sceneCreate('macbeth');     % Create a Macbeth color checker scene structure
-sceneWindow(scene);                 % Add scene to database and visualize the scene in a window
-rows  = sceneGet(scene,'rows');     % Plot the middle row  
-scenePlot(scene,'hline radiance',[1,round(rows/2)]);   
-```
-<p align="center">
-<img src="https://github.com/imageval/isetcam/wiki/images/sceneMCC.png" width="320" height="210">
-<img src="https://github.com/imageval/isetcam/wiki/images/sceneRadiance.png" width="320" height="210">
-</p>
-One axis in the mesh (right) shows the spatial position (mm) and the second axis shows the wavelength (nm).  The height of the mesh shows the radiance (q/s/sr/nm/m^2).
+To support both the interactive GUIs and programmatic scripting, ISETCam maintains an object database in the global environment:
 
-### Scripts and Tutorials
-* Tutorials (t_<mainName>) teach about the code (```ieRunTutorialsAll```)
-* Scripts (s_<mainName>) illustrate basic operations (```ieRunScriptsAll```)
+* `ieAddObject(obj)`: Adds a scene, optical image, sensor, or image processor to the global list.
+* `ieGetObject(objType)`: Retrieves the currently selected object of that type.
+* `ieReplaceObject(obj)`: Replaces an existing object in the database after modifying its parameters.
+* Calling a window function with an argument, such as `sceneWindow(scene);`, adds the object to the database and displays it. Calling `sceneWindow;` without arguments displays the currently active scene.
 
-**Note:** For many years, each repository included its own tutorials and scripts. As the number of tutorials and scripts grew, we become dissatisifed with the organization.  As of September, 2024, we created a new [ISETTutorials](https://github.com/ISET/ISETTutorials) repository specifically for tutorials related to the main ISET repositories (ISETCam, ISETBio, ISET3d). By early 2025, we hope to improve the organization of scripts and tutorials using this new reepository.  Repositories for specific projects, and associated with publications, will continue to have their own scripts and tutorials.
+At the beginning of scripts or tutorials, calling `ieInit` initializes the environment, closes open windows, and resets preferences.
 
-## Historical note - Matlab classes
-The **ISETCam** programming style was set in 2003, before Matlab had a set of tools for building and maintaining classes. Despite being based on structures, the ISETCam style emulates object-based programming.  The newer code in **ISETBio**, **ISET3d**, and other toolboxes were written later and use Matlab classes. Someone may convert the **ISETCam** structures into Matlab classes - it wouldn't be hard conceptually, but it would take time and testing.
+---
+
+## Testing Framework Note
+
+ISETCam includes an automated testing framework to verify numerical accuracy, script runnability, and regression stability:
+
+* **Unit tests** (`ieUnitTest`) in colocated `_tests_` directories.
+* **Tutorial smoke tests** (`ieTutorialTest`) executing tutorial scripts (`tutorials/t_*.m`).
+* **Example validations** (`ieExampleTest`) verifying example scripts (`examples/s_*.m`).
+* **Test reporting** (`ieTestReport`) summarizing results and execution times.
+
+Details of the testing architecture, authoring tests, and running validation suites are covered in the Developer section of the wiki.
+
+---
+
+## Where to Go Next
+
+* **[Programming Conventions](Programming-Conventions)** — Detailed style guide covering accessor methods, get/set philosophy, physical units, parameter normalization, and documentation standards.
+* **[Programming Examples](Programming-Examples)** — Code walkthroughs based on core tutorials (`t_introduction2ISET`, `t_sceneIntroduction`, `t_SystemSimulate`) illustrating complete system simulations and published HTML reports.
 
