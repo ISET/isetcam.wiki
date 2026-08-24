@@ -1,85 +1,119 @@
 * [Sensor tutorials](Tutorials-Sensors-and-Camera-Systems)
-* [Sensor model](Sensor-Model)
+* [Built-in sensor models](Sensor-models-built-in)
+* [Color filter arrays](Sensor-color-filter-array)
+* [Sensor noise model](Sensor-noise-model)
+
 ***
 
-## Overview
-* The first part of ISETCam uses computer graphics to model scene radiance. 
-* The second part of ISETCam uses optics to model the transformation of scene radiance to sensor irradiance.
-* The third stage of ISETCam uses device physics to model how irradiance creates the sensor response. 
+## What the sensor represents
 
-With the development of CMOS image sensors in the 1990s, sensor structures and electronics have become increasingly sophisticated. Modern sensors comprise multiple components with a wide range of geometric and electronic properties. Simulation requires accounting for these properties.
+The **sensor** structure models an image sensor array: the photodetectors,
+color filter array (CFA), pixel electronics, and noise sources that convert
+optical-image irradiance into an array of digital pixel values. It is the
+third stage of the ISETCam pipeline, after scene radiance and optical-image
+irradiance are computed. With the development of CMOS image sensors in the
+1990s, sensor structures and electronics have become increasingly
+sophisticated; modern sensors combine many components with a wide range of
+geometric and electronic properties, and ISETCam's sensor model accounts
+for them.
 
-Image sensors are an array of pixels.  Each pixel contains one (or more) photodetectors which convert the photons into electrons. The pixels, which spatially sample the irradiance, are almost always behind a microlenses and a color filter. The photodetector signals are processed both on the sensor and computers to manage focus, exposure duration, and high dynamic range imaging, and color processing.
+Each pixel contains one or more photodetectors that convert photons into
+electrons. Pixels spatially sample the irradiance and normally sit behind a
+microlens and a color filter. ISETCam groups the IR filter, color filters,
+and photodetector parameters as part of the sensor model, covering both
+geometric and electrical properties. Sophisticated microlens geometry,
+however, is part of the optics calculations in
+[ISET3D](https://github.com/ISET/iset3d/wiki) — see
+[Light field](Lightfield).
 
-ISETCam groups the IR filter, color filters, and photodetector parameters as part of the sensor model. The parameters accounts for both geometric and electrical properties of the sensor. Sophisticated microlens properties, however, are part of the optics calculations in [ISET3d](https://github.com/ISET/iset3d/wiki). See the section on Lightfields.
+## Where the sensor fits in the pipeline
 
-Like other fundamental ISETCam structures, the sensor is managed using several functions (sensorCreate, sensorCompute, sensorSet/Get, sensorWindow, sensorPlot). A large number of sensor\<TAB\> functions are implemented for analyzing sensor properties.  There are multiple [sensor tutorials](Tutorials-Sensors-and-Camera-Systems) that illustrate various simulations.
-
-## Sensor overview
-This code creates a simple scene, renders it through wavefront optics, and then captures it using a Sony IMX363 sensor model.
-
+```text
+Scene (radiance) --oiCompute--> Optical Image (irradiance) --sensorCompute--> Sensor --ipCompute--> Image Processor --> Display
 ```
-scene = sceneCreate;    scene = sceneSet(scene,'fov',10);
-oi = oiCreate('wvf');   oi = oiCompute(oi,scene,'crop',true);
-sensor = sensorCreate('imx363');  sensor = sensorSet(sensor,'fov',10,oi);
+
+`sensorCompute` takes a sensor definition and an optical image and produces
+the pixel voltages:
+
+```matlab
+scene  = sceneCreate;                scene  = sceneSet(scene,'fov',10);
+oi     = oiCreate('wvf');            oi     = oiCompute(oi,scene,'crop',true);
+sensor = sensorCreate('imx363');     sensor = sensorSet(sensor,'fov',10,oi);
 sensor = sensorCompute(sensor,oi);
-```
-We can visualize the sensor data this way
-
-```
 sensorWindow(sensor);
 ```
 
 <img src="https://github.com/ISET/isetcam/assets/1837145/2ac56e5b-ab3a-4066-ab5d-2a1baf38394f" alt="sensor window">
 
-The left side of the window shows the properties of the pixel, including its size, fill factor, electrical noise, and so forth.  The right side summarizes the properties of the sensor as a whole, including the number of pixels, color filter pattern, dark signal nonuniformity (DSNU), photoresponse nonuniformity (PRNU), and so forth.
+The left side of the sensor window shows pixel properties — size, fill
+factor, electrical noise, and so on. The right side summarizes properties
+of the sensor as a whole: pixel count, color filter pattern, dark signal
+nonuniformity (DSNU), photoresponse nonuniformity (PRNU), and more.
 
-## The sensor structure
+## What `sensorCompute` does
 
-There are many different sensor parameters stored in the sensor structure. For example, the pixel characteristics are stored within a slot, sensor.pixel.  The sensorCompute() command calculates the voltage at each pixel, which is stored in the sensor.data.volts slot.  
+`sensorCompute` reads the spectral irradiance stored in the optical image
+and calculates the expected number of electrons at each pixel, accounting
+for:
 
-We programmatically interact with the sensor structure using sensorSet and sensorGet commands. For example, to get information about the pixel size we can use
+* the spatial sampling of the irradiance data relative to the size and
+  position of the pixels in the sensor array;
+* the color filter covering each pixel — see
+  [Color filter arrays](Sensor-color-filter-array);
+* the light sensitivity of each pixel through its filter, and its well
+  capacity;
+* shot noise and other electrical noise sources — see
+  [Sensor noise model](Sensor-noise-model);
+* spatial nonuniformity of the pixels across the array (DSNU, PRNU).
 
-```
->> sensorGet(sensor,'pixel size','um')
+## Basic sensor functions
 
-ans =
+Like other ISETCam structures, the sensor has the standard set of methods:
+`sensorCreate`, `sensorSet`/`sensorGet`, `sensorCompute`, `sensorWindow`,
+and `sensorPlot`. Pixel-level parameters live in a `pixel` sub-structure
+(`sensorGet(sensor,'pixel')`) and are read and written with the same
+`sensorSet`/`sensorGet` calls, using a `'pixel ...'` parameter name.
 
-    1.4000    1.4000
-```
-Or, to ask how many electrons are encoded at each of the pixels in the sensor array, we can use
-```
->> e = sensorGet(sensor,'electrons');
->> size(e)
+```matlab
+sensorGet(sensor,'pixel size','um')      % ans = 1.4000  1.4000
+e = sensorGet(sensor,'electrons');       % Per-pixel electron count
+size(e)                                  % ans = 362  484
 
-ans =
-
-   362   484 
-```
-We can control the sensor properties using sensorSet.  For example, to set the exposure time in seconds, we can type
-```
-
->> sensor = sensorSet(sensor,'exp time',0.050);
-
-```
-Notice that when we call sensorSet, we need the output to be the sensor structure.  
-
-In this case, we can confirm the new exposure time with a sensorGet.  (Notice this time I specified the time unit).
-```
->> sensorGet(sensor,'exp time','ms')
-
-ans =
-
-    50
+sensor = sensorSet(sensor,'exp time',0.050);   % Exposure time, seconds
+sensorGet(sensor,'exp time','ms')              % ans = 50
 ```
 
-## Sensor model
-For all of the ISETCam structures, there are many different parameters that we can get. There are also many, but fewer, parameters that can be set. We choose a minimum set that we can set so they do not conflict with one another.  The larger number we can get includes parameters that are derived from the ones that are set.
+ISETCam sets a deliberately small number of parameters directly; the much
+larger set of values you can *get* includes quantities derived from those
+you set, so that dependent properties never fall out of sync. See
+[Programming Conventions](Programming-Conventions) for the general
+`*Get`/`*Set` philosophy shared by all ISETCam structures. Typing
+`sensor<TAB>` or `pixel<TAB>` at the MATLAB prompt lists the full set of
+sensor functions.
 
-A deeper dive into the sensor structure and sensor computations, is on the [Sensor model](Sensor-Model) page.  There are many example scripts and tutorials on the [Sensors and camera systems tutorials page](Tutorials-Sensors-and-Camera-Systems).  The full range of sensor scripts and tutorials can be found from the Matlab prompt, type either t_sensor\<TAB\> or s_sensor\<TAB\>.
+## Recommended tutorials and examples
 
-## Human visual system
+* [Sensors and camera systems](Tutorials-Sensors-and-Camera-Systems) —
+  sensor tutorials covering color filters, exposure, noise, and spatial
+  resolution.
+* [Examples](Examples) — `s_sensorSNR` works through the sensor SNR
+  formula and how pixel and sensor parameters determine it.
 
-For many years, we also modeled human visual encoding using portions and specialization in ISETCam.  Around 2015, Dave Brainard, Joyce Farrell, and Brian Wandell decided that the many specializations of the human encoding needed their own implementation. Until about 2023, we maintained parallel repositories for ISETCam and ISETBio.
+## Related FISE concepts
 
-In 2023-2024 we refactored the code in the two repositories, making ISETCam the base and ISETBio a specialization that built on ISETCam. These days the way we calculate for the human specializations is by using [ISETBio](https://github.com/ISETBIO/isetbio/wiki) and including both ISETCam and ISETBio on the Matlab path.
+The online [Foundations of Image Systems Engineering](https://wandell.github.io/FISE-git/)
+(FISE) develops sensor and pixel physics, and signal-to-noise ratio, as
+conceptual background.
+
+## Boundaries: human vision
+
+For many years ISETCam also modeled human visual encoding directly.
+Around 2015, Dave Brainard, Joyce Farrell, and Brian Wandell decided the
+many specializations required for human encoding needed their own
+implementation, and ISETCam and ISETBio were maintained as parallel
+repositories until about 2023. Since the 2023-2024 refactor, ISETCam is
+the base and [ISETBio](https://github.com/ISETBIO/isetbio/wiki) is a
+specialization built on it: human visual calculations use ISETBio with
+both ISETCam and ISETBio on the MATLAB path, rather than the sensor
+structure's legacy `'human'` cone-mosaic option described in
+[Built-in sensor models](Sensor-models-built-in).

@@ -20,7 +20,7 @@ Cameras bring together light, lenses, electronics, algorithms, perception, and i
 
 ISETCam models the physical and computational pipeline of an imaging system. Scene spectral radiance data can be measured directly or, as illustrated in the image, data can be synthesized from 3D graphics models in [ISET3D](https://github.com/ISET/iset3d/wiki), and then analyzed through optics, sensor capture, image processing algorithms, and display simulation in ISETCam:
 
-Explore the pipeline stages: [scene radiance](Scene-radiance), [optical images](OI-(optical-image)), [sensors](Sensor), [image processing](Image-processing), and [displays](Display).
+Explore the pipeline stages: [scene radiance](Scene-radiance), [optics and optical images](Optics-and-Optical-Images), [sensors](Sensor), [image processing](Image-processing), and [displays](Display).
 
 ## Device and spectral scene data
 

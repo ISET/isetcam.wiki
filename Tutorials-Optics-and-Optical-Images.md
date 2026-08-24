@@ -2,7 +2,7 @@
 
 Tutorials on optical image formation: how scene radiance becomes the
 irradiance arriving at the sensor. See
-**[OI (optical image)](OI-(optical-image))** for the conceptual page and
+**[Optics and Optical Images](Optics-and-Optical-Images)** for the conceptual page and
 **[Tutorials](Tutorials)** for the full topic index.
 
 ### Optical image basics

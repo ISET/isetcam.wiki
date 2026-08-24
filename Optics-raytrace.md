@@ -1,17 +1,32 @@
-
-* [Optics Model](Optics-Models)
-* [Optical Image](OI-(optical-image))
+* [Optics and Optical Images](Optics-and-Optical-Images)
+* [Zemax and Code V lens import](Zemax-and-Code-V)
 
 ***
 
-The ray trace implementation in ISETCam will be renamed, shift-varying.  The true ray trace calculations are implemented in the ISET3d repository, which uses PBRT to compute the actual ray trace calculations given a scene and a lens.
+# Ray trace (shift-variant) optics
 
-The ISETCam computation is a half-measure.  It assumes the user has extracted the geometric distortion and the relative illumination from a lens design program.  The user must also extract a set of point spread functions (PSFs) as a function of wavelength and field height. 
+The ray trace optics model in ISETCam is a **shift-variant** calculation:
+unlike the shift-invariant wavefront model (see
+[Wavefront and PSF representations](ISETCam-PSF-representations)), the
+point spread function is allowed to vary with position in the visual field
+(field height), not only with wavelength.
 
-The ISETCam ray trace calculation applies the distortion, illumination, and point spread functions to a scene. In this way, the computed optical image is blurred by different amounts as a function of wavelength and field height. This is more elaborate than the usual shift-invariant calculation, which blurs by different amounts for wavelength but the same amount across the image. The jargon for this in optics is isoplanatic, and in the rest of the world it is shift-invariant.
+The true physical ray tracing — following rays through a 3D scene and a
+multi-element lens — is implemented in [ISET3D](https://github.com/ISET/iset3d/wiki),
+which uses PBRT to compute it directly from a scene and a lens description.
+The ISETCam ray trace calculation described here is a lighter-weight
+approximation: it assumes you have already extracted, from a lens design
+program, the geometric distortion, the relative illumination, and a set of
+point spread functions as a function of wavelength and field height.
+ISETCam then applies that distortion, illumination, and set of PSFs to a
+scene, so the computed optical image is blurred by different amounts as a
+function of both wavelength and field height. This is more elaborate than
+the shift-invariant (isoplanatic) calculation, which blurs by different
+amounts per wavelength but the same amount everywhere in the image.
 
-We have extracted geometric distortion, relative illumination and PSFs from two lens design programs (Zemax at first, now also Code V). We have small scripts for each of those programs, that we share.
+We have extracted geometric distortion, relative illumination, and PSFs
+from two lens design programs, Zemax and Code V — see
+[Zemax and Code V lens import](Zemax-and-Code-V) for the conversion tools
+and scripts.
 
-More to come here.
-
-
+Back to [Optics and Optical Images](Optics-and-Optical-Images).

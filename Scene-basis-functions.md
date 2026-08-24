@@ -1,12 +1,52 @@
 * [Scene radiance](Scene-radiance)
-* sceneFromBasis() and sceneFromFile()
-* Hyperspectral scenes
+* [Spectral Scene Data](Spectral-Scene-Data)
 
-# Spectral basis representations
+***
 
-For large spectral files, we generally use linear models to represent the spectral information.  That is because even though the spectral curves may be sampled at many wavelengths, the data are typically very closely modeled by a small number of basis functions. In the case of natural scenes, there has been a great deal of work characterizing the dimensionality of the illumination and surfaces.
+# Scene spectral basis representations
 
-This page will describe the sceneFromBasis and related functions.  How do we store the data using a basis representation.
+A scene's radiance data can be large: one value per spatial sample per
+wavelength. Even though the underlying spectral curves are sampled at many
+wavelengths, natural illuminants and surface reflectances are usually well
+approximated by a small number of basis functions — a handful of principal
+components typically captures most of the variance in a set of measured
+spectra. ISETCam stores and transmits large spectral datasets (particularly
+hyperspectral scenes) using this compressed, linear-model representation
+rather than the full wavelength-by-wavelength array.
 
-How do calculate the linear model basis functions for a specific scene.
+## The representation
 
+A basis-function scene is stored as:
+
+* `basis` — a small set of spectral basis functions (for example, the
+  leading principal components of a set of measured reflectances or
+  radiances).
+* `mcCOEF` — the per-pixel coefficients that weight those basis functions
+  at each spatial location.
+* an optional `imgMean` — a mean spectrum added back after reconstruction,
+  when the basis was computed from mean-subtracted data (i.e., principal
+  components rather than a plain SVD).
+
+## Reconstructing the scene
+
+`sceneFromBasis` reconstructs the full spectral radiance from this
+compressed form:
+
+```matlab
+% sceneS is a structure with fields mcCOEF, basis, and (optionally) imgMean,
+% as returned when downloading a compressed hyperspectral dataset.
+scene = sceneFromBasis(sceneS);
+```
+
+Internally this is a linear transform: photon radiance at each pixel is the
+basis functions weighted by that pixel's coefficients
+(`imageLinearTransform(mcCOEF, basis.basis')`), with the mean spectrum
+added back in if one was stored. The result is an ordinary ISETCam scene
+structure, usable anywhere a scene created by `sceneCreate` or
+`sceneFromFile` is used.
+
+This is the representation used by many of the hyperspectral and
+multispectral datasets downloaded with `ieWebGet` — see
+[Spectral Scene Data](Spectral-Scene-Data) for the datasets themselves and
+their physical calibration, and [Scene Radiance](Scene-radiance) for the
+uncompressed scene representation this reconstructs.

@@ -1,68 +1,89 @@
 * [Image processing tutorials](Tutorials-Image-Processing-Color-Metrics-and-Displays)
-* [Image Processing Methods](Image-Processing-Methods)
+* [Image processing methods](Image-Processing-Methods)
+* [GUI utilities](GUI-utilities)
 
 ***
 
-The image processing pipeline is critical for transforming sensor voltages into display images. The pipeline accounts for the sensor properties and the display properties, linking these two critical hardware devices.
+## What the image processor represents
 
-The ISETCam image Processing  structure (ip) is organized like the other important ISETCam structures.  But in some ways it is profoundly different. Whereas the other main structures are connected to physics, optics, or hardware, the ip is connected only to software. For many ISETCam users the image processing steps in the cameras they use are entirely within their control. 
+The **image processor** (`ip`) structure turns raw sensor voltages into a
+displayed image: demosaicking, color balance, illuminant correction, and
+the transform into a display-referred color space. It is the fourth stage
+of the ISETCam pipeline, after scene, optical image, and sensor.
 
-The ip methods in ISETCam are mainly useful as a way to organize and carefully label the critical image processing steps. The ip routines also support many of the image quality metrics people use to measure the spatial and color quality of images.
+The `ip` is different in kind from the other core structures. Scene,
+optical image, and sensor are all tied to physics, optics, or hardware; the
+`ip` is tied only to software choices. For most ISETCam users, the image
+processing steps in a real camera are entirely within their own control,
+and the `ip` methods exist mainly to organize and clearly label those
+choices — and to support the image-quality metrics (spatial, color, and
+noise) that measure the result. See [Metrics](Metrics).
 
-The key ip routines are the same as for the other structures, ipCreate, ipCompute, ipSet/Get, ipWindow, and ipPlot.  We summarize the key concepts of the ip pipeline and the structure here.  
+## Where the image processor fits in the pipeline
 
-## IP Basics
-The simulation from a scene spectral radiance, through the optics, to a sensor, and then the image processing pipeline yields a rendered sRGB.  The code looks like this:
+```text
+Scene (radiance) --oiCompute--> Optical Image (irradiance) --sensorCompute--> Sensor --ipCompute--> Image Processor --> Display
 ```
-scene = sceneCreate; scene = sceneSet(scene,'fov',10);
-oi = oiCreate('wvf'); oi = oiCompute(oi,scene,'crop',true);
-sensor = sensorCreate('imx363'); sensor = sensorSet(sensor,'fov',10,oi); 
+
+The key `ip` routines follow the usual pattern: `ipCreate`, `ipCompute`,
+`ipSet`/`ipGet`, `ipWindow`, and `ipPlot`.
+
+```matlab
+scene  = sceneCreate;                scene  = sceneSet(scene,'fov',10);
+oi     = oiCreate('wvf');            oi     = oiCompute(oi,scene,'crop',true);
+sensor = sensorCreate('imx363');     sensor = sensorSet(sensor,'fov',10,oi);
 sensor = sensorCompute(sensor,oi);
-ip = ipCreate; 
-ip = ipCompute(ip,sensor);
-```
-We can visualize the result in the ipWindow
-```
+ip     = ipCreate;
+ip     = ipCompute(ip,sensor);
 ipWindow(ip);
 ```
+
 <img src="https://github.com/ISET/isetcam/assets/1837145/dafd6610-5cfc-43bb-917d-26b1ef475efd">
 
-The key ip parameters are on the right side of the window. Beyond some of the earlier examples, the ip parameters include the names of methods that are used in the image processing.  For example, the demosaicking method and the method for converting from sensor space to the internal color space are both shown.
+The key `ip` parameters appear on the right side of the window, including
+the names of the methods used at each processing step — for example, the
+demosaicking method and the sensor-to-internal-color-space conversion
+method:
 
-As usual, the image processing parameters can be controlled programmatically with the ipSet and ipGet commands.  For example,
-```
->> ipGet(ip,'demosaic method')
-
-ans =
-
-    'bilinear'
-
-```
-Or
-```
->> ipGet(ip,'internal color space')
-
-ans =
-
-    'stockman'
->> ipGet(ip,'internal color space')
-
-ans =
-
-    'stockman'
-
->> 
+```matlab
+ipGet(ip,'demosaic method')          % ans = 'bilinear'
+ipGet(ip,'internal color space')     % ans = 'stockman'
 ```
 
-There are also many plotting functions and functions for analyzing image quality metrics, including the ISO 12233 standard for the slanted edge, CIELAB, Spatial CIELAB, and noise.  Here is an example.
+See [Image processing methods](Image-Processing-Methods) for the specific
+demosaicking, sensor-conversion, and illuminant-correction methods
+available and how to select them.
 
-```
+There are also many plotting functions for analyzing image quality,
+including the ISO 12233 slanted-edge standard, CIELAB, spatial CIELAB, and
+noise metrics:
+
+```matlab
 ipPlot(ip,'horizontal line',[1 160]);
 ```
 
 ![image](https://github.com/ISET/isetcam/assets/1837145/339c92e8-59a6-4b05-8c68-7c610a30bfb8)
 
-For a deeper dive, go to the [Image Processing Methods](Image-Processing-Methods) page.  There are many examples of using the ip methods on the [image processing tutorials page](Tutorials-Image-Processing-Color-Metrics-and-Displays).
+## Recommended tutorials and examples
 
+* [Image processing, color, metrics, and displays](Tutorials-Image-Processing-Color-Metrics-and-Displays) —
+  `t_ip` and `t_ipDemosaic` cover the pipeline directly.
+* [Examples](Examples) — `s_ipSRGB` demonstrates the sRGB display
+  calculation, the last step before an image reaches the screen.
+* [GUI utilities](GUI-utilities) — Macbeth Color Checker (MCC) selection
+  and other window tools frequently used alongside image-processing
+  analysis.
 
+## Related FISE concepts
 
+The online [Foundations of Image Systems Engineering](https://wandell.github.io/FISE-git/)
+(FISE) develops demosaicking, color balance, and color rendering as
+conceptual background.
+
+## Boundaries: displays and metrics
+
+Evaluating an `ip` result meaningfully requires a display model — nobody
+looks directly at RGB values; they are always displayed, and the eye
+responds to the resulting spectral radiance. See [Display](Display) for
+how ISETCam represents that step, and [Metrics](Metrics) for the
+image-quality measures built on top of the `ip` output.

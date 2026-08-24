@@ -1,7 +1,5 @@
-What is represented in the display structure.
+# Moved
 
-Dealing with the display window.
-
-Converting from a display image to a scene.
-
-using the display model with sceneFromFile.
+This page has been merged into **[Display](Display)**, which now covers
+the display structure, `displayWindow`, and the `sceneFromFile` connection
+directly.

@@ -106,7 +106,7 @@ see [t_cameraIntroduction.m](https://github.com/ISET/isetcam/blob/main/tutorials
   longer, adaptable workflows.
 - **Core Pipeline**: Understand the physics and calculations at each stage:
   [Scene Radiance](Scene-radiance),
-  [Optical Image](OI-(optical-image)),
+  [Optics and Optical Images](Optics-and-Optical-Images),
   [Sensor](Sensor),
   [Image Processing](Image-processing), and
   [Display](Display).
