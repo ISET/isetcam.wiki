@@ -3,7 +3,7 @@
 The Image Systems Engineering Toolbox for Cameras models complete imaging systems in physical units. By insisting on keeping track of the units, the software connects the absolute light levels in a scene to the physical properties of optics and sensors, through digital computations, and to a final displayed image or to the digital values used by an AI. By sticking with the true physical parameters you can analyze not only whether a system works, but you can also trace the success or failure to specific system components.
 
 <p align="center">
-<img src="https://github.com/iset/isetcam/wiki/images/ISETCAM-1.png" width="576" height="192" alt="ISETCam imaging pipeline">
+<img src="https://github.com/iset/isetcam/wiki/images/ISETCAM-1.png" width="576" alt="ISETCam imaging pipeline">
 </p>
 
 **New to ISETCam? Start with [Getting Started](Getting-Started).**

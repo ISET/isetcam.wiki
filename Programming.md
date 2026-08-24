@@ -2,8 +2,8 @@
 
 **ISETCam** provides a computational framework for simulating how scenes, optical systems, sensors, image processors, and displays interact to create digital images. It serves as the foundational imaging layer for the broader ISET ecosystem:
 
-* **[ISETBio](https://github.com/ISET/isetbio)** extends ISETCam to model human vision, ocular optics, cone mosaics, eye movements, and retinal ganglion cells.
-* **[ISET3D](https://github.com/ISET/iset3d-v4)** integrates physics-based 3D ray tracing (PBRT) to render complex 3D scenes into spectral radiance and irradiance distributions.
+* **[ISETBio](https://github.com/ISETBIO/isetbio/wiki)** extends ISETCam to model human vision, ocular optics, cone mosaics, eye movements, and retinal ganglion cells.
+* **[ISET3D](https://github.com/ISET/iset3d/wiki)** integrates physics-based 3D ray tracing (PBRT) to render complex 3D scenes into spectral radiance and irradiance distributions.
 
 This overview describes how ISETCam code is structured, the primary data objects, and the patterns used to interact with them.
 
@@ -97,7 +97,7 @@ ISETCam includes an automated testing framework to verify numerical accuracy, sc
 * **Example validations** (`ieExampleTest`) verifying example scripts (`examples/s_*.m`).
 * **Test reporting** (`ieTestReport`) summarizing results and execution times.
 
-Details of the testing architecture, authoring tests, and running validation suites are covered in the Developer section of the wiki.
+Details of the testing architecture, authoring tests, and running validation suites are covered in the ISETCam source repository's `testing-workflow` skill and will be summarized in a wiki Testing page.
 
 ---
 

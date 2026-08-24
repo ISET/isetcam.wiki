@@ -1,6 +1,6 @@
 # Programming Conventions
 
-This page summarizes the core coding standards, API patterns, and naming conventions used across **ISETCam** and related toolboxes ([ISETBio](https://github.com/ISET/isetbio), [ISET3D](https://github.com/ISET/iset3d-v4)). Following these conventions ensures that code is maintainable, self-documenting, and interoperable across the ISET ecosystem.
+This page summarizes the core coding standards, API patterns, and naming conventions used across **ISETCam** and related toolboxes ([ISETBio](https://github.com/ISETBIO/isetbio/wiki), [ISET3D](https://github.com/ISET/iset3d/wiki)). Following these conventions ensures that code is maintainable, self-documenting, and interoperable across the ISET ecosystem.
 
 ---
 
@@ -197,4 +197,4 @@ ISETCam incorporates an automated test suite:
 * **Example Tests (`ieExampleTest`)**: Validate applied `examples/s_*.m` scripts.
 * **Skipping Interactive Scripts**: Scripts requiring user interaction or long execution use the `% SkipFile` marker.
 
-For instructions on authoring tests and running repository validation, see the Developer section.
+For instructions on authoring tests and running repository validation, see the ISETCam source repository's `testing-workflow` skill.
