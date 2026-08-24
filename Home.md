@@ -1,44 +1,92 @@
-The Image Systems Engineering Toolbox for Cameras (**ISETCam**) is a Matlab toolbox used to design and evaluate imaging systems. ISETCam is implemented as an integrated suite of Matlab scripts, functions, and data structures that focus on modeling scene spectral radiance, optics, and image sensors.  The software is designed to:
+# ISETCam
 
-* Represent quantitative radiometric properties of scenes and illuminants 
-* Model image formation through optical elements such as microlens arrays and camera lenses
-* Characterize the sensitivity and noise of sensors, including spatial and spectral sampling of color filter arrays (CFAs)
-* Implement image processing algorithms
-* Calculate a calibrated (radiometric) representation of the rendered image
-* Throughout the simulations [real units matter](https://www.youtube.com/watch?v=KOO5S4vxi0o)
+The Image Systems Engineering Toolbox for Cameras models complete imaging
+systems in physical units. It lets you connect the light in a scene to optics,
+sensors, computation, and a displayed image—so you can ask not only whether a
+camera works, but why.
 
 <p align="center">
-<img src="https://github.com/iset/isetcam/wiki/images/ISETCAM-1.png" width="576" height="192">
+<img src="https://github.com/iset/isetcam/wiki/images/ISETCAM-1.png" width="576" height="192" alt="ISETCam imaging pipeline">
 </p>
 
-We originally sold ISETCam through **ImageVal Consulting**, and also shared it freely with many academic colleagues -- including labs around the world and students who took our Stanford course on [Image Systems Engineering](https://online.stanford.edu/courses/psych221-image-systems-engineering). Many of our colleagues are using the software in innovative ways, integrating ISETCam with quantitative computer graphics (PBRT, [ISET3d](https://github.com/ISET/iset3d-tiny/wiki)), AR/VR design, machine learning applications for rendering ([isethdrsensor](https://github.com/ISET/isethdrsensor)), modeling human vision [ISETBio](https://github.com/ISETBIO/isetbio/wiki), and automotive sensor design ([ISETAuto](https://github.com/ISET/isetauto/wiki)). There are many repositories describing research papers in the [ISET](https://github.com/ISET) and [ISETBio](https://github.com/ISETBIO) organizations on GitHub.
 
-At the time we open sourced the code, ISET had over 500 registered users who are working in more than 80 companies, 9 research institutes, and 65 universities in 24 different countries. As the usage increased, we decided that keeping ISET commercial would slow progress in developing innovative imaging systems for new applications in consumer, medical and industrial imaging.  This perception was reinforced by our experience with the [ISETBIO project](https://github.com/isetbio/isetbio/wiki), an effort that built on ISETCam to model the biology of the human visual system. 
+**New to ISETCam? Start with [Getting Started](Getting-Started).**
 
-By creating this open ISETCam repository, which includes the code that pertains to sensor and display models, we hope to support engineering reproducibility, provide educational tools for people entering the field, and speed progress in the exciting field of image systems engineering.
+## Why image systems engineering?
 
+Cameras bring together light, lenses, electronics, algorithms, perception,
+and inference. That combination matters in consumer imaging, medicine,
+robotics, automotive systems, and scientific measurement. ISETCam provides a
+place to make the assumptions explicit, compute their consequences, and learn
+how the parts of an image system interact.
 
-Joyce Farrell and Brian Wandell
+## What can ISETCam compute?
 
-## Download notes
+ISETCam follows the physical and computational pipeline:
 
-* In May, 2024, we completed the refactoring of ISETCam/ISETBio. As of this time, the main branch of ISETBio depends on having the main branch of ISETCam on your Matlab path. (We also renamed the default branch to 'main' from 'master' to be compliant with GitHub's new defaults.)  As part of this merge, we validated the tutorials, numerical validations, scripts, and and examples in ISETCam. Locally, we have been running with this approach for more than six months; the system appears stable and accurate.
+```text
+scene radiance -> optical image -> sensor -> image processing -> display
+```
 
-* In July 2023, we started to put scripts for quantitative validation of ISETCam into a separate repository (isetvalidate).  There are many such validations, and we consider them very important. Updates to the validations, however, should not interfere with the core ISETCam library itself.  Also, moving the validation into a separate repository allows us to develop additional validation tools that can apply to related repositories (e.g., ISETBio, ISET3D, ISETLens ...).  There will be a short time where the world is a bit shaky, but by September we expect that anyone wanting the validation scripts for ISETCam (or ISETBio) will need to download ISETValidate.
+Explore [scene radiance](Scene-radiance),
+[optical images](OI-(optical-image)), [sensors](Sensor),
+[image processing](Image-processing), and [displays](Display).
 
-* As of September 2020 and the Matlab 2020a release, we are dividing the ISETCam downloads into distinct branches.  The reason for this is largely because recent Mathworks developments required that we re-write the different windows with their 'appdesigner' framework, replacing the deprecated 'guide' framework.  Mathworks has urged us to shift away from 'guide' and we are doing so.  However, the 'appdesigner' windows are not supported in 3-year old Matlab versions.
+ISETCam also provides an integrated data foundation for these calculations:
+the repository includes device and calibration data for displays, lenses,
+optics, sensors, color filters, illuminants, and test targets. Its data tools
+also access spectral, multispectral, hyperspectral, and HDR scene collections
+in the Stanford Digital Repository. These resources work with the same ISETCam
+representations and computations as data you provide yourself; see
+[Spectral Scene Database](Spectral-scene-database) for the current collection.
 
-* The **'master'** branch is the current stable release that is tested using v_ISET, ieRunValidateAll, and ieRunScriptsAll.  The GUI in this branch was updated to appdesigner in September, 2020.
-* The **'dev'** branch, and various offshoots of that, is where we do our development.
+## Real units matter
 
-The core computations are the same in these branches and the differences are mainly confined to the CS framework and new features.
+ISETCam keeps the quantities that connect a camera to the world—spectral scene
+radiance, optical-image irradiance, and sensor photoelectrons and voltages—in
+physical units. This makes it possible to reason about changes in illumination,
+scene distance, field of view, aperture, exposure, pixel design, and
+processing choices. By comparing simulations with lab measurements, you can
+connect a camera model to a real device and real device components.
 
-## How to cite this work
+<p align="center">
+<a href="https://www.youtube.com/watch?v=KOO5S4vxi0o">
+<img src="goto-11-a.png" width="300" alt="These go to eleven — watch the Real Units Matter video">
+</a>
+<br>
+<a href="https://www.youtube.com/watch?v=KOO5S4vxi0o">Watch “Real units matter” — this one goes to eleven.</a>
+</p>
 
-If you use this toolbox in your published work, please cite this repository and at least one of the articles below.  We list them in order of preference:
+Simulations that capture the physical device parameters, usually called a 'digital twin',
+are particularly helpful for system design and component selection.
 
-* [A simulation tool for evaluating digital camera image quality](http://scarlet.stanford.edu/~brian/papers/pdc/SPIE-2004-Simulator-5294-17.pdf) (2004).  J. E. Farrell, F. Xiao, P. Catrysse, B. Wandell . Proc. SPIE vol. 5294, p. 124-131, Image Quality and System Performance, Miyake and Rasmussen (Eds). January 2004
+## Learn the ideas and use the software
 
-* [Digital camera simulation](http://scarlet.stanford.edu/~brian/papers/pdc/2012-DCS-OSA-Farrell.pdf) (2012). J. E. Farrell, P. B. Catrysse, B.A. Wandell . Applied Optics Vol. 51 , Iss. 4, pp. A80–A90
+The evolving online [Foundations of Image Systems Engineering](https://wandell.github.io/FISE-git/)
+(FISE) resource is a conceptual companion to ISETCam. Use it to develop the
+scientific picture, then use this wiki's tutorials and examples to run and
+adapt the software. FISE is a work in progress; the ISETCam source repository
+is the authority for current runnable workflows.
 
-* [Image Systems Simulation](http://scarlet.stanford.edu/~brian/papers/pdc/2014-ISE-Farrell-Kriss.pdf) (2015). J.E. Farrell and B.A. Wandell Handbook of Digital Imaging (Edited by Kriss). Chapter 8. ISBN: 978-0-470-51059-9
+## A foundation for the ISET ecosystem
+
+ISETCam is a required MATLAB-path dependency for both
+[ISET3D](https://github.com/ISET/iset3d/wiki), which adds physics-based 3D
+rendering, and [ISETBio](https://github.com/ISETBIO/isetbio/wiki), which adds
+models of human visual encoding. General scene, optical-image, sensor,
+image-processing, display, color, and metric guidance belongs here; the
+specialized 3D and biological workflows belong in those projects.
+
+## Open, reproducible image science
+
+ISETCam is open source so that image-system results can be inspected,
+reproduced, taught, and extended. It grew from ImageVal work and Stanford
+teaching; read [History](History) for that story, contributors, and detailed
+citation guidance.
+
+If ISETCam contributes to published work, cite the repository and an
+appropriate foundational or validation paper. A suggested validation reference
+is Lyu, Goossens, Wandell, and Farrell,
+[“Validation of Physics-Based Image Systems Simulation With 3-D Scenes”](https://stanford.edu/~wandell/data/papers/2022-CornellBoxValidation-Lyu.pdf),
+*IEEE Sensors* 22(20) (2022). See [History](History) for additional
+references.

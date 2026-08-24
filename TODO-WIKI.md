@@ -1,6 +1,14 @@
 # ISETCam wiki update plan
 
-Status: planning. No user-facing pages have been reorganized yet.
+Status: in progress.
+
+Implementation tracking (2026-08-23):
+
+- [x] 1. Inventory and link baseline — recorded in
+  [Wiki Inventory and Link Baseline](Wiki-Inventory-and-Link-Baseline).
+- [x] 2. Home and History — `Home.md` rewritten and `History.md` added.
+- [x] 3. Getting Started — `Getting-Started.md` added; `Installation.md`
+  retained as a moved-page stub. The route was checked in MATLAB R2025b.
 
 Scope: reorganize the ISETCam wiki around a concise, welcoming Home page; a
 single new-user route; the current ISETCam computational pipeline; curated
