@@ -22,6 +22,7 @@ accident.
 from __future__ import annotations
 
 import argparse
+import html as html_lib
 import http.server
 import re
 import shutil
@@ -30,7 +31,8 @@ import sys
 import tempfile
 from pathlib import Path
 
-# This file lives at <wiki-root>/.github/skills/wiki-local-preview/build_preview.py
+# This file lives at
+# <wiki-root>/.github/skills/isetcam-wiki-local-preview/build_preview.py
 WIKI_DIR = Path(__file__).resolve().parents[3]
 OUT_DIR = Path(tempfile.gettempdir()) / f"{WIKI_DIR.name}-preview"
 
@@ -41,7 +43,8 @@ EXCLUDE = {"AGENTS.md", "CLAUDE.md", "GEMINI.md", "_Sidebar.md", "_Footer.md",
 CSS = """
 body { max-width: 900px; margin: 0 auto; padding: 1.5rem 2rem 4rem;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-  color: #1f2328; line-height: 1.6; display: flex; gap: 2.5rem; align-items: flex-start; }
+  color: #1f2328; line-height: 1.6; display: flex; flex-direction: row-reverse;
+  gap: 2.5rem; align-items: flex-start; }
 nav { flex: 0 0 230px; position: sticky; top: 1.5rem; font-size: 0.9rem; }
 nav ul { list-style: none; padding-left: 0.9rem; margin: 0.2rem 0; }
 nav > ul { padding-left: 0; }
@@ -90,17 +93,18 @@ def rewrite_links(html: str, known_slugs: set) -> tuple[str, list]:
         href = m.group(1)
         if re.match(r"^([a-z]+:|#|\.\./|/)", href, re.I):
             return m.group(0)
-        target = href.split("#", 1)[0]
+        decoded_href = html_lib.unescape(href)
+        target = decoded_href.split("#", 1)[0]
         if "." in Path(target).name:
             return m.group(0)  # already has an extension (image, .md, etc.)
-        # GitHub wiki treats spaces/underscores/hyphens as equivalent
-        # page-name separators when resolving a link target.
-        candidates = {target, target.replace(" ", "-"), target.replace("_", "-")}
-        match = next((c for c in candidates if c in known_slugs), None)
-        if match:
-            frag = href[len(target):]
-            return f'href="{match}.html{frag}"'
-        unresolved.append(href)
+        # Match the page filename exactly. This deliberately exposes case,
+        # underscore, and hyphen mistakes instead of masking links that may
+        # fail on GitHub.
+        if target in known_slugs:
+            frag = decoded_href[len(target):]
+            local_href = html_lib.escape(f"{target}.html{frag}", quote=True)
+            return f'href="{local_href}"'
+        unresolved.append(decoded_href)
         return m.group(0).replace('href="', 'class="missing-page" href="', 1)
 
     new_html = re.sub(r'href="([^"]+)"', repl, html)
