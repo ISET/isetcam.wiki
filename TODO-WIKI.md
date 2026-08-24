@@ -396,6 +396,13 @@ clear title:
   content is not unique;
 - link ISET3D's current scene/asset data page for rendered 3D sources rather
   than mixing rendering infrastructure into this page.
+- Expand Home's integrated-data paragraph during this pass. Its current
+  high-level description omits the largest Stanford Digital Repository
+  collections discoverable through `ieWebGet`, including the ISET
+  multispectral, hyperspectral, and HDR scene collections and the rendered
+  ISETCam scene resources. Keep the Home summary concise, link to the
+  rewritten data page for detail, and preserve the ISET3D boundary for 3D
+  rendering workflows.
 
 ### 8. Programming and testing
 
