@@ -104,12 +104,9 @@ see [t_cameraIntroduction.m](https://github.com/ISET/isetcam/blob/main/tutorials
 - **Tutorials and Examples**: Explore the [Tutorials](Tutorials) index to
   learn core operations step-by-step, or the [Examples](Examples) index for
   longer, adaptable workflows.
-- **Core Pipeline**: Understand the physics and calculations at each stage:
-  [Scene Radiance](Scene-radiance),
-  [Optics and Optical Images](Optics-and-Optical-Images),
-  [Sensor](Sensor),
-  [Image Processing](Image-processing), and
-  [Display](Display).
+- **Core Pipeline**: Understand the physics and calculations at each stage
+  in the [Core Pipeline](Core-Pipeline) overview: scene radiance, optics
+  and optical images, sensors, image processing, and displays.
 - **Spectral Scene Data**: Learn how to download and use multispectral, hyperspectral,
   and HDR scene datasets with `ieWebGet` in [Spectral Scene Data](Spectral-Scene-Data).
 - **Foundations of Image Systems Engineering (FISE)**: Read the online textbook

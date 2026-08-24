@@ -1,3 +1,4 @@
+* [Core Pipeline overview](Core-Pipeline)
 * [Image processing tutorials](Tutorials-Image-Processing-Color-Metrics-and-Displays)
 * [Image processing methods](Image-Processing-Methods)
 * [GUI utilities](GUI-utilities)

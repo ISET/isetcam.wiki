@@ -1,3 +1,4 @@
+* [Core Pipeline overview](Core-Pipeline)
 * [Display tutorials](Tutorials-Image-Processing-Color-Metrics-and-Displays)
 
 ***

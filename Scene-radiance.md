@@ -1,3 +1,4 @@
+* [Core Pipeline overview](Core-Pipeline)
 * [Scene tutorials](Tutorials-Scenes-and-Light)
 * [Scene test targets](Scene-test-targets)
 * [Scene spectral basis representations](Scene-basis-functions)
