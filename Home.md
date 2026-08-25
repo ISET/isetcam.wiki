@@ -15,10 +15,15 @@ Cameras bring together light, lenses, electronics, algorithms, perception, and i
 ## What can ISETCam compute?
 
 <p align="center">
-<img src="isetcam-overview-1.png" width="700" alt="ISETCam and ISET3D computational pipeline overview">
+<img src="isetcam-overview-1.png" width="700" alt="ISETCam computational pipeline overview">
 </p>
 
-ISETCam models the physical and computational pipeline of an imaging system. Scene spectral radiance data can be measured directly or, as illustrated in the image, data can be synthesized from 3D graphics models in [ISET3D](https://github.com/ISET/iset3d/wiki), and then analyzed through optics, sensor capture, image processing algorithms, and display simulation in ISETCam:
+ISETCam models the physical and computational pipeline of an imaging system. Scene spectral radiance data can be measured directly or data can be synthesized from 3D graphics models in [ISET3D](https://github.com/ISET/iset3d/wiki), and then analyzed through optics, sensor capture, image processing algorithms, and display simulation in ISETCam.
+
+<p align="center">
+<img src="isetcam-overview-2.png" width="700" alt=" ISET3D to ISETCam computational pipeline overview">
+</p>
+
 
 Explore the pipeline stages: [scene radiance](Scene-radiance), [optics and optical images](Optics-and-Optical-Images), [sensors](Sensor), [image processing](Image-processing), and [displays](Display).
 
