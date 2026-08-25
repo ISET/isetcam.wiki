@@ -197,4 +197,6 @@ ISETCam incorporates an automated test suite:
 * **Example Tests (`ieExampleTest`)**: Validate applied `examples/s_*.m` scripts.
 * **Skipping Interactive Scripts**: Scripts requiring user interaction or long execution use the `% SkipFile` marker.
 
-For instructions on authoring tests and running repository validation, see the ISETCam source repository's `testing-workflow` skill.
+See [Testing](Testing) for the contributor workflow and the ISETCam source
+repository's [`testing-workflow` skill](https://github.com/ISET/isetcam/blob/main/.github/skills/testing-workflow/SKILL.md)
+for current operational details.

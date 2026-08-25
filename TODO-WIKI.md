@@ -1,6 +1,8 @@
 # ISETCam wiki update plan
 
-Status: in progress.
+Status: paused (2026-08-24). The core navigation and documentation
+infrastructure are in place. The next active section is Related Projects;
+wording, script, and link refinements remain an editorial follow-up.
 
 Implementation tracking (2026-08-23 / 2026-08-24):
 
@@ -19,6 +21,21 @@ Implementation tracking (2026-08-23 / 2026-08-24):
   added covering the noun-verb architecture, get/set philosophy, physical units, and style rules;
   `Programming-Examples.md` added with code walkthroughs from `t_sceneIntroduction`, `t_introduction2ISET`,
   and `t_SystemSimulate` plus `iePublish` documentation; testing referenced with full details deferred to developer section.
+- [x] 8. Testing — `Testing.md` added with the current `ieUnitTest`, `ieTutorialTest`,
+  `ieExampleTest`, focused component runners, `% SkipFile`, and `ieTestReport` workflow;
+  Programming pages and sidebar link to it.
+- [x] 4. Tutorials and Examples — landing pages and the five topic tutorial pages are in
+  place and linked from `_Sidebar.md`.
+- [x] 5. Core Pipeline — `Core-Pipeline.md` and the scene, optical-image, sensor,
+  image-processing, and display pages form the main pipeline route.
+- [x] 6. Supporting Concepts — Color Science, Metrics, and Camera Systems pages are
+  grouped under their sidebar landing page.
+- [ ] 9. Related Projects — review and revise `Related-projects.md` and its ISETBio/
+  ISET3D links next.
+- [ ] Deferred editorial pass — refine wording, scripts, and links throughout the
+  completed pages. The originally proposed `Resources.md` and `Legacy-Reference.md`
+  landing pages have not been created; decide later whether the existing topic pages
+  make either additional landing page worthwhile.
 
 Scope: reorganize the ISETCam wiki around a concise, welcoming Home page; a
 single new-user route; the current ISETCam computational pipeline; curated

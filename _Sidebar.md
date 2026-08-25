@@ -3,6 +3,7 @@
 * [Programming Overview](Programming)
   * [Programming Conventions](Programming-Conventions)
   * [Programming Examples](Programming-Examples)
+  * [Testing](Testing)
 * [Tutorials](Tutorials)
   * [First camera simulation](Tutorials-First-Camera-Simulation)
   * [Scenes and light](Tutorials-Scenes-and-Light)

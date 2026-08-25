@@ -97,7 +97,10 @@ ISETCam includes an automated testing framework to verify numerical accuracy, sc
 * **Example validations** (`ieExampleTest`) verifying example scripts (`examples/s_*.m`).
 * **Test reporting** (`ieTestReport`) summarizing results and execution times.
 
-Details of the testing architecture, authoring tests, and running validation suites are covered in the ISETCam source repository's `testing-workflow` skill and will be summarized in a wiki Testing page.
+For a contributor-facing workflow, including focused runners, smoke-test
+selections, skipped scripts, and reports, see [Testing](Testing). Detailed
+operational guidance remains in the ISETCam source repository's
+[`testing-workflow` skill](https://github.com/ISET/isetcam/blob/main/.github/skills/testing-workflow/SKILL.md).
 
 ---
 
@@ -105,4 +108,4 @@ Details of the testing architecture, authoring tests, and running validation sui
 
 * **[Programming Conventions](Programming-Conventions)** — Detailed style guide covering accessor methods, get/set philosophy, physical units, parameter normalization, and documentation standards.
 * **[Programming Examples](Programming-Examples)** — Code walkthroughs based on core tutorials (`t_introduction2ISET`, `t_sceneIntroduction`, `t_SystemSimulate`) illustrating complete system simulations and published HTML reports.
-
+* **[Testing](Testing)** — Focused and repository-wide checks for contributors.
