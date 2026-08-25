@@ -1,6 +1,6 @@
 * [Core Pipeline overview](Core-Pipeline)
 * [Sensor tutorials](Tutorials-Sensors-and-Camera-Systems)
-* [Built-in sensor models](Sensor-models-built-in)
+* [**Built-in sensor models**](Sensor-models-built-in)
 * [Color filter arrays](Sensor-color-filter-array)
 * [Sensor noise model](Sensor-noise-model)
 
@@ -92,6 +92,13 @@ you set, so that dependent properties never fall out of sync. See
 `sensor<TAB>` or `pixel<TAB>` at the MATLAB prompt lists the full set of
 sensor functions.
 
+## Built-in sensor models
+
+Start a simulation with a generic Bayer array, a calibrated vendor part, a
+multi-channel sensor, or another predefined configuration. See
+[**Built-in sensor models**](Sensor-models-built-in) for the available
+`sensorCreate` options and short descriptions of each model category.
+
 ## Recommended tutorials and examples
 
 * [Sensors and camera systems](Tutorials-Sensors-and-Camera-Systems) —
@@ -116,5 +123,4 @@ repositories until about 2023. Since the 2023-2024 refactor, ISETCam is
 the base and [ISETBio](https://github.com/ISETBIO/isetbio/wiki) is a
 specialization built on it: human visual calculations use ISETBio with
 both ISETCam and ISETBio on the MATLAB path, rather than the sensor
-structure's legacy `'human'` cone-mosaic option described in
-[Built-in sensor models](Sensor-models-built-in).
+structure's legacy `'human'` cone-mosaic option.

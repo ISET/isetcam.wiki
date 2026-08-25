@@ -35,7 +35,11 @@ Implementation tracking (2026-08-23 / 2026-08-24):
 - [ ] Deferred editorial pass — refine wording, scripts, and links throughout the
   completed pages. The originally proposed `Resources.md` and `Legacy-Reference.md`
   landing pages have not been created; decide later whether the existing topic pages
-  make either additional landing page worthwhile.
+  make either additional landing page worthwhile. The 29 non-instruction pages with
+  no incoming current-wiki links have been moved to `Unlinked-Pages/` for review;
+  decide later whether each should return as a linked child, a moved-page stub, or a
+  legacy-page entry. `Sensor-models-built-in.md` is already linked from `Sensor.md`,
+  `Sensor-color-filter-array.md`, and `Sensor-noise-model.md`.
 
 Scope: reorganize the ISETCam wiki around a concise, welcoming Home page; a
 single new-user route; the current ISETCam computational pipeline; curated
