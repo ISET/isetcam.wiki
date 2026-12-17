@@ -123,12 +123,12 @@ from a lens-design program such as Zemax or Code V; see
 [Zemax and Code V lens import](Zemax-and-Code-V). See
 [Ray trace optics](Optics-raytrace) for the calculation itself.
 
-## Recommended tutorials and examples
+## Recommended tutorials and samples
 
 * [Optics and optical images](Tutorials-Optics-and-Optical-Images) — optical
   image and wavefront tutorials, including `t_oiIntroduction` and
   `t_wvfOverview`.
-* [Examples](Examples) — `s_opticsMicrolens` models the microlens array
+* [Samples](Samples) — `s_opticsMicrolens` models the microlens array
   above a sensor, a practical camera-design calculation that builds on the
   optical image.
 

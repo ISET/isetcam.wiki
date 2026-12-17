@@ -62,7 +62,7 @@ learning path; and **drop** means no unique content remains after review.
 | `Spectral-Scene-Database:-2D-multispectral-scene-data` | Merge/redirect | Spectral Scene Data |
 | `Spectral-scene-database` | Keep/rewrite | Spectral Scene Data |
 | `Tutorial-and-scene-web-page-uploads` | Archive | Developer/legacy operational notes |
-| `Tutorials-and-scripts` | Merge/redirect | Tutorials and Examples |
+| `Tutorials-and-scripts` | Merge/redirect | Tutorials and Samples |
 | `Web-Image-Browser` | Archive | Legacy Reference |
 | `Web-Image-Explorer-Window` | Archive | Legacy Reference |
 | `Zemax-and-Code-V` | Keep/rewrite | Child of Optics and Optical Images |

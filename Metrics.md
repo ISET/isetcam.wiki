@@ -20,16 +20,16 @@ three groups: spatial, color, and noise.
   edge. `ISO12233` / `ieISO12233` compute it; `sceneCreate('slanted bar')`
   creates the target. See [GUI utilities](GUI-utilities#spatial-resolution-with-the-slanted-bar)
   for the interactive version, and `s_metricsMTFSlantedBar` in
-  [Examples](Examples) for a scripted one.
+  [Samples](Samples) for a scripted one.
 * **Acutance** — a perceptually weighted measure of edge sharpness,
   combining the MTF with a model of the human contrast sensitivity
   function (`ISOAcutance`, `cameraAcutance`). See `s_metricsAcutance` in
-  [Examples](Examples).
+  [Samples](Samples).
 * **SQRI** — Barten's Square Root Integral, a single-number spatial
   quality metric that integrates contrast sensitivity across spatial
   frequency (`ieSQRI`). See `t_metricsSQRI` in
   [Image processing, color, metrics, and displays](Tutorials-Image-Processing-Color-Metrics-and-Displays).
-* **SSIM** — the structural similarity index; `examples/metrics/s_metricsSSIM.m`
+* **SSIM** — the structural similarity index; `samples/metrics/s_metricsSSIM.m`
   shows ISETCam's usage pattern (SSIM itself is provided by MATLAB's Image
   Processing Toolbox).
 
@@ -41,7 +41,7 @@ three groups: spatial, color, and noise.
   complexity. `deltaEuv` computes the older CIE 1976 u'v' difference.
   `t_metricsCielab` (see
   [Tutorials](Tutorials-Image-Processing-Color-Metrics-and-Displays)) plots
-  these; `s_metricsMacbethDeltaE` (see [Examples](Examples)) is a complete
+  these; `s_metricsMacbethDeltaE` (see [Samples](Samples)) is a complete
   automated pipeline that renders a Macbeth Color Checker and evaluates its
   rendered color error.
 * **Spatial CIELAB (S-CIELAB)** — a spatial extension of CIELAB that
@@ -53,16 +53,16 @@ three groups: spatial, color, and noise.
 
 * **PSNR** (peak signal-to-noise ratio) — `iePSNR`.
 * **vSNR** (visible SNR) — a perceptually weighted SNR metric
-  (`cameraVSNR`, `xyz2vSNR`). See `s_metricsVSNR` in [Examples](Examples).
+  (`cameraVSNR`, `xyz2vSNR`). See `s_metricsVSNR` in [Samples](Samples).
 * Pixel- and sensor-level SNR (shot noise, read noise, DSNU, PRNU) are
   covered on the [Sensor noise model](Sensor-noise-model) page; `s_sensorSNR`
-  in [Examples](Examples) works through the underlying formula.
+  in [Samples](Samples) works through the underlying formula.
 
-## Recommended tutorials and examples
+## Recommended tutorials and samples
 
 * [Image processing, color, metrics, and displays](Tutorials-Image-Processing-Color-Metrics-and-Displays) —
   `t_metricsCielab`, `t_metricsColor`, and `t_metricsSQRI`.
-* [Examples](Examples) — `s_metricsMacbethDeltaE`, a fully automated
+* [Samples](Samples) — `s_metricsMacbethDeltaE`, a fully automated
   end-to-end color-error evaluation.
 
 ## Related FISE concepts

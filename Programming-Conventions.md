@@ -194,7 +194,7 @@ ISETCam functions include structured header documentation accessible via `help` 
 ISETCam incorporates an automated test suite:
 * **Unit Tests (`ieUnitTest`)**: Verify component functions and mathematical kernels.
 * **Tutorial Tests (`ieTutorialTest`)**: Ensure that all `tutorials/t_*.m` run to completion without errors.
-* **Example Tests (`ieExampleTest`)**: Validate applied `examples/s_*.m` scripts.
+* **Sample Tests (`ieSampleTest`)**: Validate applied `samples/s_*.m` scripts.
 * **Skipping Interactive Scripts**: Scripts requiring user interaction, external data, or special hardware use the `% SkipFile` marker.
 * **Slow Scripts**: Scripts that run unattended but are too slow for every pass use the `% SkipUnlessFull` marker and run only with `'mode', 'full'`.
 

@@ -8,7 +8,7 @@ and figures together, and a **source** link to the `.m` file in
 for running or adapting it yourself.
 
 For longer, adaptable workflows rather than short lessons, see
-**[Examples](Examples)**.
+**[Samples](Samples)**.
 
 ## A first path through the material
 

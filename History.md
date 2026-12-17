@@ -27,7 +27,7 @@ shared scene, optical-image, color, and related computations. ISETBio is now
 a specialization that requires ISETCam on the MATLAB path. ISET3D likewise
 builds on ISETCam while focusing on physics-based 3D scene construction and
 rendering. Current ISETCam testing uses the built-in `ieUnitTest`,
-`ieTutorialTest`, and `ieExampleTest` runners; older external test-toolbox and
+`ieTutorialTest`, and `ieSampleTest` runners; older external test-toolbox and
 runner instructions are historical rather than part of the normal user path.
 
 ## Learning and scientific context

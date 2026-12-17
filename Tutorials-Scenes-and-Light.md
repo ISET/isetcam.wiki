@@ -20,8 +20,8 @@ the conceptual page and **[Tutorials](Tutorials)** for the full topic index.
 
 For real measured scene datasets (hyperspectral, multispectral, and HDR),
 see **[Spectral Scene Data](Spectral-Scene-Data)**. For an adaptable
-longer example that reads multispectral scene files, see
-**[Examples](Examples)**.
+longer sample that reads multispectral scene files, see
+**[Samples](Samples)**.
 
 ## Next
 

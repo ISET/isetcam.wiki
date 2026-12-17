@@ -60,12 +60,12 @@ the full explanation and worked example, including how two different
 display models produce two different estimated scenes from the same image
 file.
 
-## Recommended tutorials and examples
+## Recommended tutorials and samples
 
 * [Image processing, color, metrics, and displays](Tutorials-Image-Processing-Color-Metrics-and-Displays) —
   `t_displayIntroduction` and `t_displayRendering` cover the display
   structure directly.
-* [Examples](Examples) — `s_ipSRGB` demonstrates the sRGB calculation and
+* [Samples](Samples) — `s_ipSRGB` demonstrates the sRGB calculation and
   its relationship to XYZ and linear RGB values.
 
 ## Related FISE concepts

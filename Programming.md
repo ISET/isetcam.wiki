@@ -94,7 +94,7 @@ ISETCam includes an automated testing framework to verify numerical accuracy, sc
 
 * **Unit tests** (`ieUnitTest`) in colocated `_tests_` directories.
 * **Tutorial smoke tests** (`ieTutorialTest`) executing tutorial scripts (`tutorials/t_*.m`).
-* **Example validations** (`ieExampleTest`) verifying example scripts (`examples/s_*.m`).
+* **Sample tests** (`ieSampleTest`) verifying sample scripts (`samples/s_*.m`).
 * **Test reporting** (`ieTestReport`) summarizing results and execution times.
 
 For a contributor-facing workflow, including focused runners, smoke-test

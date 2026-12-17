@@ -33,7 +33,7 @@ or `cameraCompute(camera,'sensor')` — so you can, for example, hold the
 optical image fixed while sweeping sensor or image-processing parameters
 without recomputing the optics each time.
 
-## Recommended tutorials and examples
+## Recommended tutorials and samples
 
 * [First camera simulation](Tutorials-First-Camera-Simulation) —
   `t_cameraIntroduction` walks through the camera object directly,

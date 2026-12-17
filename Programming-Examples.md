@@ -165,20 +165,20 @@ ipWindow(ip);
 
 ---
 
-## 4. Discovering Tutorials and Examples in MATLAB
+## 4. Discovering Tutorials and Samples in MATLAB
 
 * **Tutorials (`tutorials/t_*.m`)**: Focused teaching scripts explaining core concepts.
-* **Examples (`examples/s_*.m`)**: Applied workflow scripts and parameter sweeps designed to be adapted.
+* **Samples (`samples/s_*.m`)**: Applied workflow scripts and parameter sweeps designed to be adapted.
 
 ### Tab Completion
 In the MATLAB Command Window, use tab completion to explore available files:
 
 ```matlab
 t_<TAB>       % Lists all tutorial scripts
-s_<TAB>       % Lists all example scripts
-s_scene<TAB>  % Lists example scripts for scenes
-s_optics<TAB> % Lists example scripts for optics
-s_sensor<TAB> % Lists example scripts for sensors
+s_<TAB>       % Lists all sample scripts
+s_scene<TAB>  % Lists sample scripts for scenes
+s_optics<TAB> % Lists sample scripts for optics
+s_sensor<TAB> % Lists sample scripts for sensors
 ```
 
 ---
@@ -189,5 +189,5 @@ ISETCam includes a publication engine based on MATLAB's publishing framework:
 
 * The MATLAB script (`tutorials/.../t_*.m`) is the executable source of truth.
 * Running `iePublish('tutorials/introduction/t_introduction2ISET.m')` executes the script and embeds figures as inline base64 data within a standalone HTML file.
-* Batch scripts (`s_publishTutorials`, `s_publishExamples`) regenerate HTML files across `tutorials/` and `examples/`.
+* Batch scripts (`s_publishTutorials`, `s_publishSamples`) regenerate HTML files across `tutorials/` and `samples/`.
 * These rendered HTML files provide an interactive, illustrated counterpart to the code right from the wiki.

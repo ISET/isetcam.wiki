@@ -14,4 +14,4 @@ entry point.
 
 See [Core Pipeline](Core-Pipeline) for the scene/optics/sensor/image-processing/display
 stages these concepts apply to, and [Tutorials](Tutorials) /
-[Examples](Examples) for runnable code.
+[Samples](Samples) for runnable code.

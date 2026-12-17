@@ -74,6 +74,6 @@ pipeline. Modeling the light field more completely — light field cameras
 with microlens arrays above the sensor, multiple viewpoints, and related
 plenoptic-sampling designs — is handled by
 [ISET3D](https://github.com/ISET/iset3d/wiki), which simulates such
-cameras using physically based ray tracing. The `examples/optics/s_opticsMicrolens.m`
-example (see [Examples](Examples)) illustrates the microlens object ISETCam
+cameras using physically based ray tracing. The `samples/optics/s_opticsMicrolens.m`
+sample (see [Samples](Samples)) illustrates the microlens object ISETCam
 uses at the sensor surface in these designs.

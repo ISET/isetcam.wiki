@@ -99,12 +99,12 @@ multi-channel sensor, or another predefined configuration. See
 [**Built-in sensor models**](Sensor-models-built-in) for the available
 `sensorCreate` options and short descriptions of each model category.
 
-## Recommended tutorials and examples
+## Recommended tutorials and samples
 
 * [Sensors and camera systems](Tutorials-Sensors-and-Camera-Systems) —
   sensor tutorials covering color filters, exposure, noise, and spatial
   resolution.
-* [Examples](Examples) — `s_sensorSNR` works through the sensor SNR
+* [Samples](Samples) — `s_sensorSNR` works through the sensor SNR
   formula and how pixel and sensor parameters determine it.
 
 ## Related FISE concepts

@@ -30,8 +30,8 @@ compares these directly on the same sensor data.
 transform from sensor color channels into the `ip`'s internal color space
 (commonly XYZ). `'MCC Optimized'` fits this transform using a Macbeth
 Color Checker target — see [GUI utilities](GUI-utilities) for the MCC
-selection tools this relies on, and `examples/image/s_ipSensorConversion.m`
-(see [Examples](Examples)) for computing such a transform directly.
+selection tools this relies on, and `samples/image/s_ipSensorConversion.m`
+(see [Samples](Samples)) for computing such a transform directly.
 
 ## Illuminant correction
 

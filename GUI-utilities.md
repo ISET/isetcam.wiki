@@ -53,5 +53,5 @@ response (MTF) from an image of a slanted edge. `sceneCreate('slanted bar')`
 `ISO12233`/`ieISO12233` compute the MTF from an image of it. In the `ip`
 window, the same calculation is available from the pulldown menus:
 **Analyze > Create Slanted Bar**, then **Analyze > ISO12233**. See
-`s_sceneSlantedBar` and `s_metricsMTFSlantedBar` in [Examples](Examples)
+`s_sceneSlantedBar` and `s_metricsMTFSlantedBar` in [Samples](Samples)
 for scripted versions.

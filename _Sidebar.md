@@ -10,7 +10,7 @@
   * [Optics and optical images](Tutorials-Optics-and-Optical-Images)
   * [Sensors and camera systems](Tutorials-Sensors-and-Camera-Systems)
   * [Image processing, color, metrics, and displays](Tutorials-Image-Processing-Color-Metrics-and-Displays)
-* [Examples](Examples)
+* [Samples](Samples)
 * [Core Pipeline](Core-Pipeline)
   * [Scene Radiance](Scene-radiance)
   * [Optics and Optical Images](Optics-and-Optical-Images)

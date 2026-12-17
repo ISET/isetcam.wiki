@@ -22,9 +22,9 @@ Implementation tracking (2026-08-23 / 2026-08-24):
   `Programming-Examples.md` added with code walkthroughs from `t_sceneIntroduction`, `t_introduction2ISET`,
   and `t_SystemSimulate` plus `iePublish` documentation; testing referenced with full details deferred to developer section.
 - [x] 8. Testing — `Testing.md` added with the current `ieUnitTest`, `ieTutorialTest`,
-  `ieExampleTest`, focused component runners, `% SkipFile`, and `ieTestReport` workflow;
+  `ieSampleTest`, focused component runners, `% SkipFile`, and `ieTestReport` workflow;
   Programming pages and sidebar link to it.
-- [x] 4. Tutorials and Examples — landing pages and the five topic tutorial pages are in
+- [x] 4. Tutorials and Samples — landing pages and the five topic tutorial pages are in
   place and linked from `_Sidebar.md`.
 - [x] 5. Core Pipeline — `Core-Pipeline.md` and the scene, optical-image, sensor,
   image-processing, and display pages form the main pipeline route.
@@ -43,7 +43,7 @@ Implementation tracking (2026-08-23 / 2026-08-24):
 
 Scope: reorganize the ISETCam wiki around a concise, welcoming Home page; a
 single new-user route; the current ISETCam computational pipeline; curated
-tutorials and examples; and clearly separated historical or retired material.
+tutorials and samples; and clearly separated historical or retired material.
 The result should use the same basic organization as the ISETBio and ISET3D
 wikis and should become the shared foundation those wikis can reference for
 general scene, optics, sensor, image-processing, display, color, and metric
@@ -74,7 +74,7 @@ This plan was prepared by reviewing the three wiki repositories, the current
    material. Their Getting Started pages should identify ISETCam as a required
    dependency, not merely a related toolbox.
 5. Connect principles to runnable software by linking FISE concepts, curated
-   tutorials, `iePublish`-generated HTML output, and adaptable examples.
+   tutorials, `iePublish`-generated HTML output, and adaptable samples.
 6. Preserve the project's scientific and institutional history without making
    dated release notes the first thing a new user sees.
 7. Clearly label supported, advanced, experimental, historical, and retired
@@ -82,7 +82,7 @@ This plan was prepared by reviewing the three wiki repositories, the current
 
 ## Working principles
 
-- Treat `../isetcam` as the source of truth for APIs, tutorials, examples,
+- Treat `../isetcam` as the source of truth for APIs, tutorials, samples,
   data loading, repository layout, and tests. Its default branch is `main`.
 - Keep the Home page and sidebar concise, current, and task-oriented.
 - Keep durable user guidance in the wiki. Link to repository skills or source
@@ -103,7 +103,7 @@ This plan was prepared by reviewing the three wiki repositories, the current
 - Keep the wiki flat, as GitHub Wikis are, while using `_Sidebar.md` to express
   hierarchy and a learning path.
 - Use the repository's existing distinction between **tutorials** (short,
-  instructional `t_*.m` files) and **examples** (longer, adaptable `s_*.m`
+  instructional `t_*.m` files) and **samples** (longer, adaptable `s_*.m`
   analyses). Do not merge them into one undifferentiated list.
 
 ## Evidence from the current repositories
@@ -112,10 +112,10 @@ This plan was prepared by reviewing the three wiki repositories, the current
   instruction files. It contains valuable scientific explanations, but also
   many tiny stubs, overlapping pages, and old operational instructions.
 - The ISETCam source has 44 `t_*.m` tutorial scripts, 41 committed tutorial
-  HTML files, and 135 `s_*.m` examples. These are a much better basis for
+  HTML files, and 135 `s_*.m` samples. These are a much better basis for
   current tutorial indexes than the wiki's older handwritten lists.
 - Current repository-wide test entry points are `ieUnitTest`,
-  `ieTutorialTest`, and `ieExampleTest`, with `ieTestReport` for reporting.
+  `ieTutorialTest`, and `ieSampleTest`, with `ieTestReport` for reporting.
   ISETValidate remains relevant for broader validation, but the retired
   external UnitTestToolbox/ExampleTestToolbox workflow is not the current
   first-run path.
@@ -149,7 +149,7 @@ This plan was prepared by reviewing the three wiki repositories, the current
   (`ieRunTutorialsAll`, `ieRunScriptsAll`), old external example-test tools,
   and a dated plan to move tutorials elsewhere by early 2025.
 - `Tutorials-and-scripts.md` and its seven topic pages are hand-maintained
-  inventories that do not reflect the current `tutorials/` and `examples/`
+  inventories that do not reflect the current `tutorials/` and `samples/`
   organization or their different purposes.
 - `Scene-radiance.md`, `Scene-creation.md`, `OI-(optical-image).md`, and
   `Optics-Models.md` point to ISET3d-tiny and describe its status as of 2024.
@@ -200,7 +200,7 @@ Tutorials
   Optics and optical images
   Sensors and camera systems
   Image processing, color, metrics, and displays
-Examples
+Samples
 Core Pipeline
   Scene Radiance
   Optics and Optical Images
@@ -290,7 +290,7 @@ The new page should contain:
    an optical image and sensor response, processes the result, and displays
    it. `t_cameraIntroduction.m` and `t_SystemSimulate.m` are candidates, but
    they must be reviewed and run before selection.
-6. Explain where to go next: Tutorials for learning, Examples for adaptable
+6. Explain where to go next: Tutorials for learning, Samples for adaptable
    analyses, the core pipeline pages for concepts, and FISE for foundations.
 7. Put optional ISET3D/ISETBio installation for ISETCam users in a short
    “extend the system” section, linking to those projects' current Getting
@@ -300,10 +300,10 @@ The new page should contain:
 Keep contributor testing and external validation setup out of the new-user
 path.
 
-### 4. Tutorials and examples: curate from current source
+### 4. Tutorials and samples: curate from current source
 
 Replace `Tutorials-and-scripts.md` with separate `Tutorials.md` and
-`Examples.md` landing pages.
+`Samples.md` landing pages.
 
 For `Tutorials.md`:
 
@@ -321,12 +321,12 @@ For `Tutorials.md`:
   table of contents.
 - Keep GUI and specialized material below the primary learning path.
 
-For `Examples.md`:
+For `Samples.md`:
 
-- Explain that examples are longer workflows intended to be adapted.
-- Curate representative examples for scenes, optics, sensors, color, image
+- Explain that samples are longer workflows intended to be adapted.
+- Curate representative samples for scenes, optics, sensors, color, image
   processing, displays, metrics, human factors, and full camera systems.
-- Check `ieExampleTest` status and `% SkipFile` before recommending an example.
+- Check `ieSampleTest` status and `% SkipFile` before recommending a sample.
 - Label scripts requiring external data, optional hardware/toolboxes, manual
   interaction, or long runtimes.
 - Link the complete source directory for discovery without reproducing all 135
@@ -370,7 +370,7 @@ consistent page shape:
 2. Where it sits in the full pipeline and what comes before/after.
 3. The basic create/get/set/compute/plot/window calls.
 4. One small current code example.
-5. Recommended tutorials and examples.
+5. Recommended tutorials and samples.
 6. Related FISE concepts.
 7. Boundaries and integrations (for example, when to move from a planar ISETCam
    scene to ISET3D).
@@ -443,7 +443,7 @@ Split the current `Programming.md` into two focused pages:
   names, create/get/set/compute/plot/window conventions, object database and
   visualization patterns, and links to current source guidance.
 - `Testing.md`: contributor-facing summary of `ieUnitTest`,
-  `ieTutorialTest`, `ieExampleTest`, focused `_tests_` runners, `% SkipFile`,
+  `ieTutorialTest`, `ieSampleTest`, focused `_tests_` runners, `% SkipFile`,
   and `ieTestReport`. Link to the repository's `testing-workflow` skill for
   detailed operational guidance.
 
@@ -526,8 +526,8 @@ Keep changes reviewable and avoid breaking cross-wiki links mid-reorganization:
    incrementally rather than linking placeholders.
 5. **Published tutorials** — create the curated opening path and topic lists;
    run, publish, visually inspect, and verify every linked source/HTML pair.
-6. **Examples** — build the separate applied-workflow index from tested current
-   examples.
+6. **Samples** — build the separate applied-workflow index from tested current
+   samples.
 7. **Core pipeline** — update in dependency order: Scene -> Optics/OI -> Sensor
    -> Image Processing -> Display.
 8. **Supporting concepts** — Color -> Metrics -> Camera Systems.
@@ -543,7 +543,7 @@ Keep changes reviewable and avoid breaking cross-wiki links mid-reorganization:
     ISETCam dependency prominently, link to the new stable ISETCam pages and
     published tutorials, and remove generic duplication where appropriate.
 14. **Final validation** — check exact internal links, `blob/main`/`tree/main`
-    source links, images, anchors, page-name case, tutorial/example status, and
+    source links, images, anchors, page-name case, tutorial/sample status, and
     sidebar reachability.
 
 ## Decisions to make during implementation
@@ -573,7 +573,7 @@ The first major wiki-upgrade pass is complete when:
   FISE; historical material lives on `History.md`.
 - A new user can install ISETCam and complete one verified end-to-end camera
   computation from `Getting-Started.md`.
-- Tutorials and Examples are separate and curated; every recommended tutorial
+- Tutorials and Samples are separate and curated; every recommended tutorial
   has verified, visually inspected `iePublish` HTML linked as the primary
   experience, with executable source beside it.
 - The five pipeline stages have consistent, current pages with physical units,

@@ -65,11 +65,11 @@ ipPlot(ip,'horizontal line',[1 160]);
 
 ![image](https://github.com/ISET/isetcam/assets/1837145/339c92e8-59a6-4b05-8c68-7c610a30bfb8)
 
-## Recommended tutorials and examples
+## Recommended tutorials and samples
 
 * [Image processing, color, metrics, and displays](Tutorials-Image-Processing-Color-Metrics-and-Displays) —
   `t_ip` and `t_ipDemosaic` cover the pipeline directly.
-* [Examples](Examples) — `s_ipSRGB` demonstrates the sRGB display
+* [Samples](Samples) — `s_ipSRGB` demonstrates the sRGB display
   calculation, the last step before an image reaches the screen.
 * [GUI utilities](GUI-utilities) — Macbeth Color Checker (MCC) selection
   and other window tools frequently used alongside image-processing

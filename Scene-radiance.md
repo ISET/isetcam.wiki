@@ -73,7 +73,7 @@ on a calibrated display, and treats the display's white point as the scene
 illuminant. By default it uses a theoretical display
 (`data/displays/reflectance-display.mat`) calibrated so that RGB values are
 rendered under a D65 illuminant using the first three principal components
-of naturally occurring surface reflectances; `examples/display/s_displaySurfaceReflectance.m`
+of naturally occurring surface reflectances; `samples/display/s_displaySurfaceReflectance.m`
 explains how that calibration was built. Because the true scene depth and
 illuminant are unknown, scenes built this way are a useful approximation,
 not a physically precise reconstruction.
@@ -117,11 +117,11 @@ data; see [Scene spectral basis representations](Scene-basis-functions)
 for how that compression works and how `sceneFromBasis` reconstructs the
 radiance.
 
-## Recommended tutorials and examples
+## Recommended tutorials and samples
 
 * [Scenes and light](Tutorials-Scenes-and-Light) — the scene-object
   tutorials, including `t_sceneIntroduction`.
-* [Examples](Examples) — `s_sceneFromMultispectral` reads multispectral and
+* [Samples](Samples) — `s_sceneFromMultispectral` reads multispectral and
   hyperspectral scene files with `sceneFromFile`.
 
 ## Related FISE concepts

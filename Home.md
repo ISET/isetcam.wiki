@@ -55,7 +55,7 @@ Simulations that capture the physical device parameters, usually called a 'digit
 
 ## Learn the ideas and use the software
 
-The evolving online [Foundations of Image Systems Engineering](https://wandell.github.io/FISE-git/) (FISE) resource is a conceptual companion to ISETCam. Use it to develop the scientific picture, then use this wiki's tutorials and examples to run and adapt the software. FISE is a work in progress; the ISETCam source repository is the authority for current runnable workflows.
+The evolving online [Foundations of Image Systems Engineering](https://wandell.github.io/FISE-git/) (FISE) resource is a conceptual companion to ISETCam. Use it to develop the scientific picture, then use this wiki's tutorials and samples to run and adapt the software. FISE is a work in progress; the ISETCam source repository is the authority for current runnable workflows.
 
 ## A foundation for the ISET ecosystem
 

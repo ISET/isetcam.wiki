@@ -11,7 +11,7 @@ Scene (radiance) --oiCompute--> Optical Image (irradiance) --sensorCompute--> Se
 Each stage below has a consistent page shape: what the representation
 means physically (with units), where it sits in the pipeline, the basic
 `*Create`/`*Get`/`*Set`/`*Compute`/`*Plot`/`*Window` calls, a short current
-code example, and links to the relevant tutorials, examples, and FISE
+code example, and links to the relevant tutorials, samples, and FISE
 background.
 
 | Stage | Page | Covers |
@@ -25,7 +25,7 @@ background.
 If you haven't already, [Getting Started](Getting-Started) walks through a
 five-line script that runs all five stages once. For a hands-on tour
 instead of the conceptual pages above, see [Tutorials](Tutorials) and
-[Examples](Examples).
+[Samples](Samples).
 
 ## Supporting concepts
 

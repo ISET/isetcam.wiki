@@ -55,11 +55,11 @@ spaces ISETCam uses at different pipeline stages:
 transforms (for example, sensor-to-XYZ) used by the image processor's
 [sensor conversion methods](Image-Processing-Methods).
 
-## Recommended tutorials and examples
+## Recommended tutorials and samples
 
 * [Image processing, color, metrics, and displays](Tutorials-Image-Processing-Color-Metrics-and-Displays) —
   `t_colorMatching`, `t_colorChromaticity`, and `t_colorEnergyQuanta`.
-* [Examples](Examples) — `examples/color/` has further scripts, including
+* [Samples](Samples) — `samples/color/` has further scripts, including
   `s_srgbGamut` (display gamut) and `s_colorIlluminantTransforms`
   (blackbody illuminant correction).
 

@@ -54,7 +54,7 @@ and teaching: setting the noise flag to a lower value disables some or all
 noise sources so you can isolate one effect at a time — see `t_cameraNoise`
 and `t_sensorFPN` in
 [Sensors and camera systems](Tutorials-Sensors-and-Camera-Systems), and
-`s_sensorSNR` in [Examples](Examples) for how pixel and sensor parameters
+`s_sensorSNR` in [Samples](Samples) for how pixel and sensor parameters
 combine to determine overall SNR.
 
 Back to [Sensor](Sensor).
