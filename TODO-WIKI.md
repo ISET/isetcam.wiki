@@ -19,7 +19,7 @@ Implementation tracking (2026-08-23 / 2026-08-24):
   `ieWebGet`, `sceneSDR`, and physical units; older legacy data pages merged/redirected.
 - [x] 8. Programming — `Programming.md` rewritten as an overview page; `Programming-Conventions.md`
   added covering the noun-verb architecture, get/set philosophy, physical units, and style rules;
-  `Programming-Examples.md` added with code walkthroughs from `t_sceneIntroduction`, `t_introduction2ISET`,
+  `Introductory-Tutorial-Walkthroughs.md` added with code walkthroughs from `t_sceneIntroduction`, `t_introduction2ISET`,
   and `t_SystemSimulate` plus `iePublish` documentation; testing referenced with full details deferred to developer section.
 - [x] 8. Testing — `Testing.md` added with the current `ieUnitTest`, `ieTutorialTest`,
   `ieSampleTest`, focused component runners, `% SkipFile`, and `ieTestReport` workflow;

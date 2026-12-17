@@ -1,6 +1,6 @@
-# Programming Examples
+# Introductory Tutorial Walkthroughs
 
-This page provides runnable code walkthroughs and links to rendered HTML tutorials generated with `iePublish`. The examples illustrate how code is structured and executed across three foundational tutorials:
+This page provides runnable code walkthroughs and links to rendered HTML tutorials generated with `iePublish`. The walkthroughs illustrate how code is structured and executed across three foundational tutorials:
 
 1. **`t_introduction2ISET`**: A gentle, complete overview of the ISETCam computational flow.
 2. **`t_sceneIntroduction`**: In-depth exploration of the `scene` object, accessor methods (`*Create`, `*Get`, `*Set`, `*Plot`, `*Window`), parameter dependencies, and physical units.
