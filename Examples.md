@@ -45,7 +45,9 @@ Before relying on any example beyond the five above:
   so explicitly.
 * Check for a `% SkipFile` marker near the top, which means the script is
   excluded from automated `ieExampleTest` runs (often because it requires
-  user interaction, external data, or specific hardware).
+  user interaction, external data, or specific hardware). A
+  `% SkipUnlessFull` marker means it runs only in a full-mode run,
+  usually because it is slow.
 * Run it once yourself. `ieExampleTest` runs the full suite; see the
   source repository's `testing-workflow` skill for how to run a single
   file.

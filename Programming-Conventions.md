@@ -195,7 +195,8 @@ ISETCam incorporates an automated test suite:
 * **Unit Tests (`ieUnitTest`)**: Verify component functions and mathematical kernels.
 * **Tutorial Tests (`ieTutorialTest`)**: Ensure that all `tutorials/t_*.m` run to completion without errors.
 * **Example Tests (`ieExampleTest`)**: Validate applied `examples/s_*.m` scripts.
-* **Skipping Interactive Scripts**: Scripts requiring user interaction or long execution use the `% SkipFile` marker.
+* **Skipping Interactive Scripts**: Scripts requiring user interaction, external data, or special hardware use the `% SkipFile` marker.
+* **Slow Scripts**: Scripts that run unattended but are too slow for every pass use the `% SkipUnlessFull` marker and run only with `'mode', 'full'`.
 
 See [Testing](Testing) for the contributor workflow and the ISETCam source
 repository's [`testing-workflow` skill](https://github.com/ISET/isetcam/blob/main/.github/skills/testing-workflow/SKILL.md)

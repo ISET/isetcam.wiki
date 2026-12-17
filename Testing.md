@@ -52,6 +52,45 @@ tutorialRun = ieTutorialTest('start', 't_cameraIntroduction');
 or example directory, or full path. Use `'start'` after correcting a failure
 in a long suite; it begins a new run rather than resuming an old one.
 
+### Core and full runs
+
+The runners have two modes. Core mode, the default, runs every script except
+those marked as too slow or heavy for routine use. Full mode runs those as
+well:
+
+```matlab
+tutorialRun = ieTutorialTest('mode', 'full');
+exampleRun  = ieExampleTest('mode', 'full', 'start', 's_metricsSPD');
+```
+
+`'mode'` can be combined with `'selection'` or `'start'`. See
+[Scripts that run only in full mode](#scripts-that-run-only-in-full-mode)
+for how a script is marked.
+
+### Figure windows
+
+A whole-suite or `'start'` run does not open any figure or ISETCam app
+window, so you can keep working while it runs. The scripts execute in a
+second MATLAB process started with `-noFigureWindows`. Its output appears in
+your command window and the run record is returned as usual. Starting the
+second process adds some seconds to the run.
+
+A `'selection'` run executes the script in your own session with its figures
+showing, since you are usually checking that one script.
+
+Pass `'visible'` to override either default:
+
+```matlab
+% Run the whole suite in this session, with figures showing.
+tutorialRun = ieTutorialTest('visible', true);
+
+% Check one script without opening any windows.
+run = ieTutorialTest('selection', 't_cameraIntroduction', 'visible', false);
+```
+
+Because a windowless run happens in another process, the scripts' variables
+are not in your workspace afterward. Use a visible run to debug a script.
+
 ## Scripts that cannot run unattended
 
 If a tutorial or example genuinely needs unavailable data or hardware, manual
@@ -63,9 +102,26 @@ marker on its own line in the script:
 ```
 
 Use it sparingly and document why the script is unsuitable for automated
-smoke testing. Scripts that create or refresh repository data should instead
-use the `data_*.m` naming convention; they are not tutorial or example smoke
-tests.
+smoke testing. A script with this marker is skipped in both modes, and also
+when it is named with `'selection'`. Scripts that create or refresh
+repository data should instead use the `data_*.m` naming convention; they
+are not tutorial or example smoke tests.
+
+## Scripts that run only in full mode
+
+If a tutorial or example works unattended but is too slow or heavy to run on
+every pass, mark it with this comment instead:
+
+```matlab
+% SkipUnlessFull
+```
+
+The runners skip it in core mode and run it with `'mode', 'full'`. Naming
+the script with `'selection'` also runs it, without needing full mode.
+
+Scripts under some directories, including `data`, `development`, and
+`deprecated`, are excluded by path. They are never run by the runners,
+whatever marker they carry and whichever mode is used.
 
 ## Read the results
 
